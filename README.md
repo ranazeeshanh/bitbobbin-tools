@@ -5,10 +5,11 @@ A searchable directory of creative, development and business tools, branded for 
 ## Run locally
 
 ```sh
+python3 scripts/package-releases.py
 python3 -m http.server 4333 --bind 127.0.0.1 --directory dist
 ```
 
-Open http://127.0.0.1:4333. No npm installation or build step is required.
+Open http://127.0.0.1:4333. No npm installation or framework build is required. The packaging command creates the source download links locally.
 
 ## Update the catalogue
 
