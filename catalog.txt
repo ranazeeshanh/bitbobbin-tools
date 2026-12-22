@@ -109,7 +109,7 @@ Spring Bones|A bone animation resource. Exact add on pending.||Unconfirmed
 Disarray|A Blender resource named in the collection. Exact capabilities pending.||Unconfirmed
 Animax|A Blender animation resource named in the collection. Exact source pending.||Unconfirmed
 @Business & SEO
-Document Sorter|Sort invoice, quote and credit note text locally, review suggestions and export a filing register.|https://github.com/ranazeeshanh/bitbobbin-tools/tree/main/editions/bitbobbin-document-sorter|Open source
+Document Sorter|Read PDFs, scans and text locally. Review supplier, date, reference and totals, then export your checked register.|https://github.com/ranazeeshanh/bitbobbin-tools/tree/main/editions/bitbobbin-document-sorter|Open source
 Sellbird|Research prospects, prepare personal outreach and manage replies with an agent.|https://github.com/ethanplusai/sellbird|Open source
 RaisedHand|Presented as finding buying signals in LinkedIn posts and comments. Source and access need checking.||Unconfirmed
 LibreDesk|Manage customer conversations in a support desk.|https://github.com/abhinavxd/libredesk|Open source

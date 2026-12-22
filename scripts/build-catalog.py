@@ -10,7 +10,7 @@ for line in (root/'catalog.txt').read_text().splitlines():
  slug=re.sub(r'[^a-z0-9]+','-',name.lower()).strip('-')
  rows.append(dict(id=slug,name=name,description=description,category=category,url=url or None,licence=licence,tested=False,featured=False,notes='',checked='2026-12-22'))
 proof={
- 'Document Sorter':'Sample tested: eight automated checks cover classification, ambiguous fields, packaged source parity and CSV. Browser review, overrides, CSV and JSON downloads, reset and mobile layout checked. English text only; no OCR or accounting verification.',
+ 'Document Sorter':'Sample tested: 26 automated checks and 14 browser reader checks cover PDFs, English OCR, PKR fields, review and exports. Native file selection automation is blocked by extension permissions. No accounting verification.',
  'Unslop Anything':'Sample tested: detected five planted source issues. The corrected control had zero findings. This does not establish runtime usability or accessibility.',
  'Agentation':'Sample tested: select, create, copy, edit, retain after refresh and clear annotations. The production build excluded the toolbar. Internal use and commercial redistribution have different terms.',
  'FFmpeg':'Sample tested: encode, resize, metadata, full decoding and overwrite protection. Compression results vary with the footage.',

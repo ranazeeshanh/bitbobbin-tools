@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-22",
+  "version": "0.2.0",
+  "automated": {
+    "passed": 26,
+    "failed": 0
+  },
+  "browser_readers": {
+    "passed": 14,
+    "failed": 0,
+    "environment": "Chrome on macOS",
+    "fixtures": "Bundled fictional files, real PDF.js and Tesseract readers"
+  },
+  "workflows": [
+    "Four file batch",
+    "Mandatory individual review",
+    "Edits invalidate approval",
+    "CSV and JSON disk contents inspected",
+    "CSV formula prefix neutralized",
+    "Register and queue reset",
+    "Stop then retry OCR",
+    "Correct extracted text",
+    "Ambiguous dates and conflicting totals remain blank",
+    "390px and 320px without horizontal overflow",
+    "Image preview object-fit contain"
+  ],
+  "unverified": [
+    "OS file picker: Chrome extension file access permission missing",
+    "Drag and drop UI",
+    "Windows launcher",
+    "Other operating systems and browsers"
+  ],
+  "limits": "Sample evidence only, no accounting accuracy claim",
+  "packaged_browser_readers": {
+    "passed": 14,
+    "failed": 0,
+    "method": "Extracted release ZIP and started its bundled HTTP launcher on port 4333"
+  },
+  "catalogue_tests": {
+    "passed": 11,
+    "failed": 0
+  },
+  "package_and_media_tests": {
+    "passed": 3,
+    "skipped": 1,
+    "reason": "Unrelated historical Interface Design browser download missing"
+  },
+  "dependency_notes": [
+    "Official unmodified Liberation Sans 2.1.5 OFL fonts replace older PDF.js bundled fonts; fallback rendering and OCR checked."
+  ]
+}

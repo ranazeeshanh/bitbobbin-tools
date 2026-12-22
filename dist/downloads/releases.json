@@ -1,11 +1,11 @@
 {
-  "version": "0.6.0",
+  "version": "0.7.0",
   "released": "2026-12-22",
   "archives": [
     {
-      "file": "bitbobbin-document-sorter-0.1.0.zip",
-      "bytes": 55382,
-      "sha256": "38347b20102468e2a85ce7a2be95d6e306d28c59ab47df1342601598034633ed"
+      "file": "bitbobbin-document-sorter-0.2.0.zip",
+      "bytes": 15038029,
+      "sha256": "95811428c6dfe17d4376b40fee3ebf9926fe9e502f50b6143a94a61a8ad5b151"
     },
     {
       "file": "Bitbobbin_UI_Review_0.1.0_Source.zip",
@@ -149,8 +149,8 @@
     },
     {
       "file": "Bitbobbin_Tools_Source.zip",
-      "bytes": 21638762,
-      "sha256": "bb743db2f43e837900ee52f4188257a842b67bf734559c88ffece5387b396efc"
+      "bytes": 21641016,
+      "sha256": "1d8669c641b4ea5349493f49a2e1f0b2c89ead8a2756922ec4436ae909e39fc2"
     }
   ]
 }

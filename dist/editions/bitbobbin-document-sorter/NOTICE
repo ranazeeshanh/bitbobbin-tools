@@ -1,9 +1,41 @@
-Bitbobbin Document Sorter
-Copyright 2026 Bitbobbin.
+Bitbobbin Document Sorter 0.2.0
+Copyright 2026 Bitbobbin. Application source: MIT.
+Bitbobbin name and brand artwork are reserved.
 
-The classifier and labelled examples were extracted from Bitbobbin's own
+The classifier and 15 labelled examples originated in Bitbobbin's own
 Document Sorter, verified against production on 22 December 2026.
-The standalone interface, export controls and tests are Bitbobbin additions.
-Application source is MIT licensed. Bitbobbin brand artwork is reserved.
-The included Hanken Grotesk font uses the SIL Open Font License in brand/.
-No third party classification engine, model weights or client documents are included.
+Bitbobbin added the standalone interface, PDF/OCR integration, field
+extraction, review controls, export, launchers and tests. Fictional test
+fixtures contain no client documents.
+
+PDF rendering and text extraction:
+PDF.js / pdfjs-dist 6.5.438, Mozilla and contributors.
+https://github.com/mozilla/pdf.js
+Apache-2.0: vendor/licenses/PDFjs-Apache-2.0.txt
+Additional font and WASM notices are retained in vendor/pdf/standard_fonts/
+and vendor/pdf/wasm/.
+The four Liberation Sans fonts were replaced with unmodified 2.1.5 files
+from https://github.com/liberationfonts/liberation-fonts/releases/tag/2.1.5
+Copyright Google and Red Hat. SIL OFL-1.1 is retained as
+vendor/pdf/standard_fonts/LICENSE_LIBERATION. This replacement uses the
+newer OFL font release, not the older GPL font files bundled by PDF.js.
+
+OCR integration:
+Tesseract.js 7.0.0, https://github.com/naptha/tesseract.js
+Tesseract.js-core 7.0.0, https://github.com/naptha/tesseract.js-core
+Apache-2.0: vendor/licenses/Tesseractjs-Apache-2.0.txt and
+vendor/licenses/Tesseract-core-Apache-2.0.txt
+Bundled JavaScript licence comments and third party notices are retained.
+
+English OCR model:
+Tesseract tessdata_fast 4.1.0, English eng.traineddata.
+https://github.com/tesseract-ocr/tessdata_fast/tree/4.1.0
+Apache-2.0: vendor/licenses/Tesseract-English-model-Apache-2.0.txt
+The original model is gzip compressed for transport, without modifying its
+contents. Its decompressed SHA256 is recorded in vendor/dependencies.json.
+
+Hanken Grotesk font: SIL Open Font License, brand/Hanken-OFL.txt.
+
+Dependency packages came from the official npm registry. The English model
+came from the official Tesseract repository. Runtime assets are bundled
+locally and do not require a third party document service.

@@ -28,6 +28,19 @@ class EditionPackages(unittest.TestCase):
       for link in re.findall(r'\]\((upstream/[^)]+)\)',router):self.assertIn(prefix+link,names)
       for info in z.infolist():
        if z.read(info)[:2]==b'#!':self.assertTrue((info.external_attr>>16)&stat.S_IXUSR,info.filename)
+ def test_sorter_includes_complete_local_readers(self):
+  import gzip
+  e=next(x for x in json.loads((ROOT/'dist/editions.json').read_text())['editions'] if x['id']=='bitbobbin-document-sorter')
+  with zipfile.ZipFile(ROOT/'dist'/e['download']) as z:
+   prefix='bitbobbin-document-sorter/'
+   for n in ['start.mjs','Start.command','Start-Windows.cmd','vendor/pdf/pdf.min.mjs','vendor/pdf/pdf.worker.min.mjs','vendor/ocr/tesseract.min.js','vendor/ocr/worker.min.js','vendor/ocr/lang/eng.traineddata.gz']:
+    self.assertIn(prefix+n,z.namelist())
+   for line in z.read(prefix+'vendor/SHA256SUMS.txt').decode().splitlines():
+    digest,name=line.split('  ',1);self.assertEqual(hashlib.sha256(z.read(prefix+'vendor/'+name)).hexdigest(),digest,name)
+   model=next(x for x in json.loads(z.read(prefix+'vendor/dependencies.json')) if x['name']=='tessdata_fast English')
+   self.assertEqual(hashlib.sha256(gzip.decompress(z.read(prefix+'vendor/ocr/lang/eng.traineddata.gz'))).hexdigest(),model['sha256'])
+   self.assertEqual(len([n for n in z.namelist() if '/ocr/core/' in n and n.endswith('.wasm.js')]),6)
+   self.assertTrue((z.getinfo(prefix+'Start.command').external_attr>>16)&stat.S_IXUSR)
  def test_downloaded_sample_matches_release(self):
   p=Path(os.environ.get('BITBOBBIN_DOWNLOADED_SAMPLE','/nonexistent/bitbobbin-interface-design.zip'))
   if not p.exists():self.skipTest('Browser download is not present on this machine')

@@ -46,8 +46,8 @@ test('register CSV round trip handles empty fields, commas, quotes and newlines'
 });
 test('standalone app does not send or store input',()=>{
  const app=readFileSync(new URL('../app.js',`file://${__filename}`),'utf8');
- assert.doesNotMatch(app,/\b(fetch|XMLHttpRequest|WebSocket|sendBeacon|localStorage|sessionStorage)\b/);
+ assert.doesNotMatch(app,/\b(XMLHttpRequest|WebSocket|sendBeacon|localStorage|sessionStorage)\b/);
  assert.doesNotMatch(app,/\.innerHTML\s*=/);
  const page=readFileSync(new URL('../index.html',`file://${__filename}`),'utf8');
- assert.match(page,/connect-src 'none'/);assert.match(page,/maxlength="4000"/);
+ assert.match(page,/connect-src 'self'/);assert.match(page,/maxlength="20000"/);
 });

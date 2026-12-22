@@ -5,7 +5,7 @@ root=Path(__file__).resolve().parent.parent
 dist=root/'dist'; release=dist/'downloads'; release.mkdir(exist_ok=True)
 manifest=json.loads((root/'editions/manifest.json').read_text())
 def include(p):
- return p.is_file() and not p.is_symlink() and not any(x in {'.git','.openai','node_modules','__pycache__','.DS_Store'} for x in p.parts) and p.suffix not in {'.pyc','.zip','.gz'}
+ return p.is_file() and not p.is_symlink() and not any(x in {'.git','.openai','node_modules','__pycache__','.DS_Store'} for x in p.parts) and p.suffix not in {'.pyc','.zip'} and (p.suffix != '.gz' or p.name.endswith('.traineddata.gz'))
 def archive(path,files):
  with zipfile.ZipFile(path,'w',zipfile.ZIP_DEFLATED,compresslevel=9) as z:
   for source,name in files:

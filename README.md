@@ -61,4 +61,4 @@ Version 0.3.0 uses Bitbobbin purple and yellow throughout a bold marketplace des
 
 ## Document Sorter
 
-The original Bitbobbin text classifier is available as a standalone, offline browser edition. It includes human review, a temporary filing register and CSV or JSON exports. Open `editions/bitbobbin-document-sorter/index.html`. Run its tests with `node --test editions/bitbobbin-document-sorter/tests/*.test.cjs`. Read the edition README for input limits.
+Document Sorter 0.2 reads batches of PDFs, scans and text using bundled local PDF.js and English OCR. Review the supplier, date, reference and total before adding each document to a temporary register. Export CSV or JSON. For local use, run `node editions/bitbobbin-document-sorter/start.mjs`. Run automated checks with `node --test editions/bitbobbin-document-sorter/tests/*.test.cjs`. Read the edition README for limits and licence credits.

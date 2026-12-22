@@ -1,5 +1,5 @@
 {
-  "version": "0.6.0",
+  "version": "0.7.0",
   "released": "2026-12-22",
   "editions": [
     {
@@ -8,19 +8,19 @@
       "catalogIds": [
         "document-sorter"
       ],
-      "version": "0.1.0",
+      "version": "0.2.0",
       "kind": "browser",
-      "description": "Sort invoice, quote and credit note text. Review each suggestion and export your filing register.",
-      "requirements": "A modern browser. Works offline after download. English text only, with no PDF or image OCR.",
-      "verification": "Eight automated tests passed. Browser review, overrides, conflicting totals, CSV and JSON download events, clear and mobile layouts checked.",
+      "description": "Read PDFs, scans and text locally. Review supplier, date, reference and totals, then export your checked register.",
+      "requirements": "A current browser. English OCR. Downloaded PDF and image reading uses the included Node.js 18+ local launcher.",
+      "verification": "26 automated checks and 13 real browser reader checks passed. Review, edit, CSV/JSON contents and mobile layouts checked. Automated native file selection is blocked by browser extension permissions.",
       "upstream": "Bitbobbin original",
-      "licence": "MIT",
-      "archive": "bitbobbin-document-sorter-0.1.0.zip",
+      "licence": "MIT; bundled Apache-2.0 readers and model",
+      "archive": "bitbobbin-document-sorter-0.2.0.zip",
       "verificationStatus": "sample_passed",
       "verificationReport": "document-sorter-tests.html",
-      "download": "downloads/bitbobbin-document-sorter-0.1.0.zip",
-      "bytes": 55382,
-      "sha256": "38347b20102468e2a85ce7a2be95d6e306d28c59ab47df1342601598034633ed",
+      "download": "downloads/bitbobbin-document-sorter-0.2.0.zip",
+      "bytes": 15038029,
+      "sha256": "95811428c6dfe17d4376b40fee3ebf9926fe9e502f50b6143a94a61a8ad5b151",
       "source": "https://github.com/ranazeeshanh/bitbobbin-tools/tree/main/editions/bitbobbin-document-sorter",
       "open": "editions/bitbobbin-document-sorter/"
     },

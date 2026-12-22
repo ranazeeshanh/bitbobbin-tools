@@ -1262,13 +1262,13 @@
   {
     "id": "document-sorter",
     "name": "Document Sorter",
-    "description": "Sort invoice, quote and credit note text locally, review suggestions and export a filing register.",
+    "description": "Read PDFs, scans and text locally. Review supplier, date, reference and totals, then export your checked register.",
     "category": "Business & SEO",
     "url": "https://github.com/ranazeeshanh/bitbobbin-tools/tree/main/editions/bitbobbin-document-sorter",
     "licence": "Open source",
     "tested": true,
     "featured": true,
-    "notes": "Sample tested: eight automated checks cover classification, ambiguous fields, packaged source parity and CSV. Browser review, overrides, CSV and JSON downloads, reset and mobile layout checked. English text only; no OCR or accounting verification.",
+    "notes": "Sample tested: 26 automated checks and 14 browser reader checks cover PDFs, English OCR, PKR fields, review and exports. Native file selection automation is blocked by extension permissions. No accounting verification.",
     "checked": "2026-12-22"
   },
   {

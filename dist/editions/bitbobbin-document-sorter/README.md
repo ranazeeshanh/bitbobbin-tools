@@ -1,17 +1,39 @@
-# Bitbobbin Document Sorter
+# Bitbobbin Document Sorter 0.2.0
 
-Open `index.html` in a modern browser. No installation, account, API key or internet connection is needed. The same app is available on the Bitbobbin tools site.
+Read invoices, quotes and credit notes in your browser. Add PDFs, PNG/JPG/WebP images or UTF-8 text files. The app suggests a type, reference, supplier, document date, currency and total. Check the original and confirm each document before exporting a CSV or JSON register. Original files are never changed.
 
-Choose an example, paste up to 4,000 characters or open a UTF-8 `.txt` file. Sort the text, review the suggested type and extracted fields, then confirm the filing type. Export your confirmed register as CSV or JSON. Original files are never moved or changed.
+## Start
 
-The classifier compares English text with 15 examples written by Bitbobbin. It suggests Invoice, Quote or Credit note. Weak and conflicting matches require a human choice. Conflicting references or totals remain unconfirmed. Suggestions are not accounting advice or verified records.
+Use the hosted app on the Bitbobbin tools site. No account or API key is required.
 
-This is a small local text tool. It does not read PDFs, images or spreadsheets, perform OCR, call an AI service, or connect to accounting software. Reference fields must have an explicit label. Total extraction supports GBP, USD, EUR and the £, $ and € symbols with a decimal point. Other formats remain unconfirmed.
+For the downloadable edition, extract the whole ZIP. Install Node.js 18 or newer from its official site if needed. Run `node start.mjs` in the extracted folder, or use `Start.command` on macOS and `Start-Windows.cmd` on Windows. Open `http://127.0.0.1:4332` in a current browser. The server listens only on this computer. Stop it with Control+C. You can choose another port with `BITBOBBIN_SORTER_PORT`.
 
-Your input and register stay in this browser tab's memory. Reloading or closing the tab clears them. Export before leaving if you want to keep the register. Exports contain confirmed types and extracted fields, not the original document text. The application makes no network requests and uses locally bundled fonts.
+All reader assets are bundled, so the local server works without internet access. Directly opening `index.html` supports pasted text, but PDF and image readers require the local server. This is a browser application with a local launcher, not a signed desktop installer. The Windows launcher and other operating systems have not been run in this release's test environment.
+
+## Workflow
+
+1. Choose documents or try the four fictional sample files.
+2. Select a document in the queue. PDF text is read directly. Pages with little text and all images use local English OCR.
+3. Check each field against the original. Correct any mistakes. Leave uncertain fields empty.
+4. Tick the review checkbox and confirm the document. Editing a confirmed document removes it from exports until it is confirmed again.
+5. Export the checked register as CSV or JSON before closing the tab.
+
+Clearing the queue preserves the checked register. Clearing the register removes its records and requires confirmation again. Your documents and register live only in tab memory. Reloading or closing clears them. Reader files are fetched from this app's own origin; documents are not uploaded. No external OCR or AI service, analytics, document storage or accounting connection is used.
+
+## Limits
+
+A queue holds 20 files, at most 10 MB each and 50 MB together. PDFs may contain up to 20 pages. Text extraction allows 100,000 characters per file; pasted text allows 20,000. Images may contain up to 20 million pixels. A register holds 200 confirmed records.
+
+Clear, upright English print works best. OCR can misread characters, and complex layouts, handwriting or mixed scanned/text pages may need manual correction. Password protected, damaged or unreadable PDFs are rejected. Unsupported formats need conversion outside this app. Blank PDF pages cause an error rather than being silently skipped.
+
+The original classifier uses 15 fictional examples. Explicit document titles take precedence. Fields need supported labels, such as `Supplier:`, `Invoice no:`, `Date:` and `Total:`. Ambiguous dates and conflicting values stay empty. Totals support PKR, GBP, USD and EUR, decimal points and standard comma groups. Bare `$` and `Rs` remain unconfirmed because they do not identify a currency reliably. There is no currency conversion or accounting accuracy verification.
+
+CSV cells that could start spreadsheet formulas receive a leading apostrophe. JSON keeps the original reviewed field values. Both formats export only confirmed records, without the full extracted text or original files.
 
 ## Source and checks
 
-`src/model.ts` is the original classifier source from Bitbobbin's main website. `model.js` is its standalone JavaScript build. `app.js` and `styles.css` provide the standalone interface. A Node.js 22 or newer development installation can run `node --test tests/*.test.cjs`.
+`src/model.ts` is the original Bitbobbin classifier; `model.js` is its standalone build. `document-core.js` handles field extraction and review validation. `readers.js` loads the bundled PDF.js and Tesseract readers. `vendor/dependencies.json`, licence files and `SHA256SUMS.txt` record the dependencies.
 
-MIT licence applies to application source. See `NOTICE` and the font licence in `brand/`. The Bitbobbin name and brand artwork are not licensed for impersonation or endorsement.
+Run `node --test tests/*.test.cjs` with Node.js 22 or newer. For real browser reader tests, start the server and visit `/tests/browser.html`. Its fixtures are fictional, including intentionally damaged and oversized page count PDFs. The report on the Bitbobbin tools site distinguishes browser checks, automated checks and unverified platforms.
+
+Application code uses MIT. Bundled reader components use Apache-2.0 and accompanying permissive notices; Hanken Grotesk uses SIL OFL. See `NOTICE`, `vendor/licenses/`, PDF font/WASM notices and `brand/Hanken-OFL.txt`. Bitbobbin brand artwork is reserved and does not grant endorsement or impersonation rights.

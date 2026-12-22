@@ -1,0 +1,7 @@
+INVOICE
+Reference: BB-409
+Supplier: Demo Print
+Date: 03/04/2026
+Total: PKR 100.00
+Total: PKR 200.00
+Payment is now due.
