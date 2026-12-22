@@ -1,5 +1,9 @@
 # Bitbobbin Lottie Player
 
+[Open Lottie Player on Bitbobbin](https://bitbobbin.com/tools/lottie-player/) · [Watch the 12 second example](../../docs/examples/lottie-player.mp4)
+
+Load the included animation, pause it at frame 30 and compare with [the still frame](../../docs/examples/frame30.svg).
+
 A local browser edition built with Lottie Web 5.13.0. Original authors and licence are preserved. This is a focused Bitbobbin application built on the upstream engine, not a rebranding of its entire project.
 
 ## Run

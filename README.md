@@ -1,6 +1,22 @@
 # Bitbobbin Tools
 
-A searchable directory of creative, development and business tools, branded for Bitbobbin.
+[Browse Bitbobbin Tools](https://bitbobbin.com/tools/) for free browser apps, project files and source downloads.
+
+## Five examples to try
+
+1. [Document Sorter](https://bitbobbin.com/tools/document-sorter/)  Check the total on sample invoice BB-510 and compare your export with [register.csv](docs/examples/register.csv).
+
+2. [Vector Studio](https://bitbobbin.com/tools/vector-studio/)  Open [badge.json](docs/examples/badge.json) as a project. Change the text, then compare with [the SVG](docs/examples/badge.svg).
+
+3. [Lottie Player](https://bitbobbin.com/tools/lottie-player/)  Load the included animation, pause it at frame 30 and compare with [the still frame](docs/examples/frame30.svg).
+
+4. [Motion Studio](https://bitbobbin.com/tools/motion-studio/)  Import the [slide preset](docs/examples/slide.json) and compare the [CSS export](docs/examples/slide.css).
+
+5. [Board](https://bitbobbin.com/tools/board/)  Open [the two step diagram](docs/examples/idea.excalidraw). Save an editable board before sharing a PNG.
+
+The examples use fictional data. Each app runs in your browser. The hosted guides and download pages have optional analytics. The apps themselves have none.
+
+Run `node --test tests/guide-examples.test.mjs` from this repository to compare the samples with the extraction rules, shapes, animation settings and board structure. These checks cover the sample files. They do not establish an accuracy rate for other documents.
 
 ## Run locally
 

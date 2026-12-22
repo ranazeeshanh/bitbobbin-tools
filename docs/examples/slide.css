@@ -1,0 +1,4 @@
+/* Bitbobbin Motion Studio. CSS uses ease-in-out as a portable approximation. */
+.bitbobbin-motion { animation: bitbobbin-motion 1200ms linear infinite alternate; background: #713ab0; }
+@keyframes bitbobbin-motion { from { transform: translateX(-60px); } to { transform: translateX(60px); } }
+@media (prefers-reduced-motion: reduce) { .bitbobbin-motion { animation: none; } }

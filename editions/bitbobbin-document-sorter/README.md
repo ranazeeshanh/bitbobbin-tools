@@ -1,5 +1,9 @@
 # Bitbobbin Document Sorter 0.2.0
 
+[Open Document Sorter on Bitbobbin](https://bitbobbin.com/tools/document-sorter/) · [Watch the 12 second example](../../docs/examples/document-sorter.mp4)
+
+Check the total on sample invoice BB-510 and compare your export with [register.csv](../../docs/examples/register.csv).
+
 Read invoices, quotes and credit notes in your browser. Add PDFs, PNG/JPG/WebP images or UTF-8 text files. The app suggests a type, reference, supplier, document date, currency and total. Check the original and confirm each document before exporting a CSV or JSON register. Original files are never changed.
 
 ## Start

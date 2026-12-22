@@ -1,5 +1,9 @@
 # Bitbobbin Motion Studio
 
+[Open Motion Studio on Bitbobbin](https://bitbobbin.com/tools/motion-studio/) · [Watch the 12 second example](../../docs/examples/motion-studio.mp4)
+
+Import the [slide preset](../../docs/examples/slide.json) and compare the [CSS export](../../docs/examples/slide.css).
+
 A local browser edition built with Anime.js 5.1.0. Original authors and licence are preserved. This is a focused Bitbobbin application built on the upstream engine, not a rebranding of its entire project.
 
 ## Run

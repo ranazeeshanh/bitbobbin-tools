@@ -1,5 +1,9 @@
 # Bitbobbin Board
 
+[Open Board on Bitbobbin](https://bitbobbin.com/tools/board/) · [Watch the 12 second example](../../docs/examples/board.mp4)
+
+Open [the two step diagram](../../docs/examples/idea.excalidraw). Save an editable board before sharing a PNG.
+
 A local whiteboard powered by Excalidraw 0.18.1. Draw diagrams, add text and images, save an editable board, export PNG, and resume a draft in the same browser.
 
 ## Run

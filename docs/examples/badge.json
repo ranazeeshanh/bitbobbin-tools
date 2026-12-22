@@ -1,0 +1,36 @@
+{
+  "format": "bitbobbin-vector",
+  "version": 1,
+  "shapes": [
+    {
+      "id": "layer-1",
+      "type": "rect",
+      "x": 85,
+      "y": 90,
+      "width": 790,
+      "height": 360,
+      "fill": "#713ab0",
+      "text": ""
+    },
+    {
+      "id": "layer-2",
+      "type": "ellipse",
+      "x": 655,
+      "y": 190,
+      "width": 160,
+      "height": 160,
+      "fill": "#fff064",
+      "text": ""
+    },
+    {
+      "id": "layer-3",
+      "type": "text",
+      "x": 130,
+      "y": 226,
+      "width": 390,
+      "height": 64,
+      "fill": "#ffffff",
+      "text": "Ready to ship"
+    }
+  ]
+}

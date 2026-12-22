@@ -1,0 +1,10 @@
+{
+  "format": "bitbobbin-motion",
+  "version": 1,
+  "preset": "slide",
+  "duration": 1200,
+  "distance": 60,
+  "ease": "linear",
+  "label": "Ready",
+  "fill": "#713ab0"
+}
