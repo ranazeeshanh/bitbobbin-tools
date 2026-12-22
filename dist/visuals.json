@@ -1,0 +1,1043 @@
+{
+  "unslop-anything": {
+    "id": "unslop-anything",
+    "source": "https://github.com/erkamyaman/unslop-anything",
+    "cover": "assets/projects/unslop-anything-cover.optimized.webp",
+    "coverSource": "https://raw.githubusercontent.com/erkamyaman/unslop-anything/main/docs/before-after.png",
+    "fit": "cover"
+  },
+  "agentation": {
+    "id": "agentation",
+    "source": "https://www.agentation.com/",
+    "cover": "assets/projects/agentation-cover.optimized.webp",
+    "coverSource": "https://agentation.com/og-image.png",
+    "icon": "assets/projects/agentation-icon.png",
+    "iconSource": "https://www.agentation.com/icon.png?43c2594924e1f8c3",
+    "fit": "cover"
+  },
+  "penpot": {
+    "id": "penpot",
+    "source": "https://penpot.app/",
+    "cover": "assets/projects/penpot-cover.webp",
+    "coverSource": "https://site-assets.plasmic.app/bd5cdab7f749bba987c8de1f2cbdff60.webp",
+    "fit": "cover"
+  },
+  "openpencil": {
+    "id": "openpencil",
+    "source": "https://github.com/open-pencil/open-pencil",
+    "cover": "assets/projects/openpencil-cover.optimized.webp",
+    "coverSource": "https://raw.githubusercontent.com/open-pencil/open-pencil/master/packages/docs/public/screenshot.png",
+    "fit": "cover"
+  },
+  "opendesign": {
+    "id": "opendesign",
+    "source": "https://github.com/nexu-io/open-design",
+    "cover": "assets/projects/opendesign-cover.optimized.webp",
+    "coverSource": "https://repository-images.githubusercontent.com/1223170290/77c7d9e3-c082-47b5-9061-c485cab6d710",
+    "fit": "cover"
+  },
+  "orbkit": {
+    "id": "orbkit",
+    "source": "https://github.com/zzzzshawn/orbkit",
+    "cover": "assets/projects/orbkit-cover.png",
+    "coverSource": "https://opengraph.githubassets.com/644af832ffdbe799d79a2adccb65033c67874a321a71484c6b51f02e6a9245a9/zzzzshawn/orbkit",
+    "fit": "contain"
+  },
+  "graphite": {
+    "id": "graphite",
+    "source": "https://graphite.art/",
+    "cover": "assets/projects/graphite-cover.png",
+    "coverSource": "https://static.graphite.art/logos/splash.png",
+    "fit": "contain"
+  },
+  "krita": {
+    "id": "krita",
+    "source": "https://krita.org/en/"
+  },
+  "excalidraw": {
+    "id": "excalidraw",
+    "source": "https://github.com/excalidraw/excalidraw",
+    "cover": "assets/projects/excalidraw-cover.svg",
+    "coverSource": "https://raw.githubusercontent.com/excalidraw/excalidraw/master/.github/assets/vercel.svg",
+    "fit": "cover"
+  },
+  "pixelorama": {
+    "id": "pixelorama",
+    "source": "https://pixelorama.org/",
+    "icon": "assets/projects/pixelorama-icon.ico",
+    "iconSource": "https://pixelorama.org/img/favicon.ico"
+  },
+  "upscayl": {
+    "id": "upscayl",
+    "source": "https://upscayl.org/",
+    "cover": "assets/projects/upscayl-cover.webp",
+    "coverSource": "https://upscayl.org/og-image.webp",
+    "icon": "assets/projects/upscayl-icon.png",
+    "iconSource": "https://upscayl.org/logo/64x64.png",
+    "fit": "cover"
+  },
+  "rembg": {
+    "id": "rembg",
+    "source": "https://github.com/danielgatis/rembg",
+    "cover": "assets/projects/rembg-cover.optimized.webp",
+    "coverSource": "https://raw.githubusercontent.com/danielgatis/rembg/main/logo.png",
+    "fit": "contain"
+  },
+  "visi": {
+    "id": "visi",
+    "source": "https://github.com/joshkim456/visi",
+    "cover": "assets/projects/visi-cover.gif",
+    "coverSource": "https://raw.githubusercontent.com/joshkim456/visi/main/.github/readme/visi.gif",
+    "fit": "cover"
+  },
+  "tweakcn": {
+    "id": "tweakcn",
+    "source": "https://tweakcn.com/",
+    "cover": "assets/projects/tweakcn-cover.optimized.webp",
+    "coverSource": "https://tweakcn.com/og-image.v050725.png",
+    "icon": "assets/projects/tweakcn-icon.ico",
+    "iconSource": "https://tweakcn.com/favicon.ico?favicon.e16e062b.ico",
+    "fit": "cover"
+  },
+  "shadcn-ui": {
+    "id": "shadcn-ui",
+    "source": "https://ui.shadcn.com/",
+    "cover": "assets/projects/shadcn-ui-cover.png",
+    "coverSource": "https://ui.shadcn.com/og?title=The%20Foundation%20for%20your%20Design%20System&description=Composable%2C%20accessible%20components%20with%20thoughtful%20defaults.%20Build%20your%20own%20component%20library%20with%20code%20you%20can%20customize%2C%20extend%2C%20and%20make%20your%20own.",
+    "icon": "assets/projects/shadcn-ui-icon.png",
+    "iconSource": "https://ui.shadcn.com/favicon-16x16.png",
+    "fit": "cover"
+  },
+  "react-bits": {
+    "id": "react-bits",
+    "source": "https://reactbits.dev/",
+    "cover": "assets/projects/react-bits-cover.jpg",
+    "coverSource": "https://reactbits.dev/og.jpg",
+    "icon": "assets/projects/react-bits-icon.png",
+    "iconSource": "https://reactbits.dev/favicon-16x16.png",
+    "fit": "cover"
+  },
+  "motion-primitives": {
+    "id": "motion-primitives",
+    "source": "https://motion-primitives.com/",
+    "icon": "assets/projects/motion-primitives-icon.ico",
+    "iconSource": "https://motion-primitives.com/icon.ico?71bbcdb60d31e7d3"
+  },
+  "magic-ui": {
+    "id": "magic-ui",
+    "source": "https://magicui.design/",
+    "cover": "assets/projects/magic-ui-cover.png",
+    "coverSource": "https://magicui.design/og",
+    "icon": "assets/projects/magic-ui-icon.png",
+    "iconSource": "https://magicui.design/favicon.ico?favicon.2i_1dllw8049l.ico",
+    "fit": "cover"
+  },
+  "aceternity-ui": {
+    "id": "aceternity-ui",
+    "source": "https://ui.aceternity.com/",
+    "cover": "assets/projects/aceternity-ui-cover.optimized.webp",
+    "coverSource": "https://ui.aceternity.com/banner.png",
+    "icon": "assets/projects/aceternity-ui-icon.png",
+    "iconSource": "https://ui.aceternity.com/apple-icon.png?2deb28af3ac52d4d",
+    "fit": "cover"
+  },
+  "uiverse": {
+    "id": "uiverse",
+    "source": "https://uiverse.io/"
+  },
+  "21st-dev": {
+    "id": "21st-dev",
+    "source": "https://21st.dev/",
+    "cover": "assets/projects/21st-dev-cover.optimized.webp",
+    "coverSource": "https://21st.dev/opengraph-image.png",
+    "icon": "assets/projects/21st-dev-icon.png",
+    "iconSource": "https://21st.dev/apple-touch-icon.png",
+    "fit": "cover"
+  },
+  "mapcn": {
+    "id": "mapcn",
+    "source": "https://www.mapcn.dev/",
+    "cover": "assets/projects/mapcn-cover.optimized.webp",
+    "coverSource": "https://mapcn.dev/banner.png",
+    "icon": "assets/projects/mapcn-icon.svg",
+    "iconSource": "https://www.mapcn.dev/icon.svg",
+    "fit": "cover"
+  },
+  "shadergradient": {
+    "id": "shadergradient",
+    "source": "https://www.shadergradient.co/"
+  },
+  "open-peeps": {
+    "id": "open-peeps",
+    "source": "https://www.openpeeps.com/",
+    "cover": "assets/projects/open-peeps-cover.optimized.webp",
+    "coverSource": "https://cdn.prod.website-files.com/5e51b3b0337309d672efd94c/5e51ce05258ffe802886ef21_cover-1.png",
+    "icon": "assets/projects/open-peeps-icon.png",
+    "iconSource": "https://cdn.prod.website-files.com/5e51b3b0337309d672efd94c/5e51ce488c34f8b713499e29_icon32w.png",
+    "fit": "cover"
+  },
+  "3dicons": {
+    "id": "3dicons",
+    "source": "https://3dicons.co/",
+    "cover": "assets/projects/3dicons-cover.jpg",
+    "coverSource": "https://3dicons.co/opengraph-image.jpg",
+    "icon": "assets/projects/3dicons-icon.png",
+    "iconSource": "https://3dicons.co/favicons/android-icon-192x192.png",
+    "fit": "contain"
+  },
+  "undraw": {
+    "id": "undraw",
+    "source": "https://undraw.co/",
+    "cover": "assets/projects/undraw-cover.png",
+    "coverSource": "https://cdn.undraw.co/static/ud24ogimage.png",
+    "icon": "assets/projects/undraw-icon.png",
+    "iconSource": "https://undraw.co/apple-touch-icon.png",
+    "fit": "cover"
+  },
+  "motion": {
+    "id": "motion",
+    "source": "https://motion.dev/",
+    "cover": "assets/projects/motion-cover.optimized.webp",
+    "coverSource": "https://motion.dev/brand-lab/home-og.png",
+    "icon": "assets/projects/motion-icon.svg",
+    "iconSource": "https://motion.dev/favicon.svg",
+    "fit": "cover"
+  },
+  "anime-js": {
+    "id": "anime-js",
+    "source": "https://animejs.com/",
+    "cover": "assets/projects/anime-js-cover.optimized.webp",
+    "coverSource": "https://animejs.com/media/pages/home/92ed4c3715-1797414369/generated-og-image.en.png",
+    "icon": "assets/projects/anime-js-icon.png",
+    "iconSource": "https://animejs.com/assets/images/favicon.png",
+    "fit": "cover"
+  },
+  "gsap": {
+    "id": "gsap",
+    "source": "https://gsap.com/",
+    "cover": "assets/projects/gsap-cover.png",
+    "coverSource": "https://gsap.com/GSAP-share-image.png",
+    "icon": "assets/projects/gsap-icon.png",
+    "iconSource": "https://gsap.com/apple-touch-icon.png",
+    "fit": "cover"
+  },
+  "lottie": {
+    "id": "lottie",
+    "source": "https://github.com/airbnb/lottie-web",
+    "cover": "assets/projects/lottie-cover.gif",
+    "coverSource": "https://raw.githubusercontent.com/airbnb/lottie-web/master/gifs/Example1.gif",
+    "fit": "cover"
+  },
+  "lottiefiles": {
+    "id": "lottiefiles",
+    "source": "https://lottiefiles.com/"
+  },
+  "three-js": {
+    "id": "three-js",
+    "source": "https://threejs.org/",
+    "cover": "assets/projects/three-js-cover.optimized.webp",
+    "coverSource": "https://threejs.org/files/share.png",
+    "icon": "assets/projects/three-js-icon.ico",
+    "iconSource": "https://threejs.org/files/favicon_white.ico",
+    "fit": "cover"
+  },
+  "react-three-fiber": {
+    "id": "react-three-fiber",
+    "source": "https://r3f.docs.pmnd.rs/getting-started/introduction",
+    "cover": "assets/projects/react-three-fiber-cover.optimized.webp",
+    "coverSource": "https://github.com/pmndrs/react-three-fiber/raw/master/docs/logo.jpg",
+    "icon": "assets/projects/react-three-fiber-icon.svg",
+    "iconSource": "https://r3f.docs.pmnd.rs/icon.svg",
+    "fit": "contain"
+  },
+  "theatre-js": {
+    "id": "theatre-js",
+    "source": "https://www.theatrejs.com/",
+    "cover": "assets/projects/theatre-js-cover.optimized.webp",
+    "coverSource": "https://www.theatrejs.com/images/op.jpg",
+    "icon": "assets/projects/theatre-js-icon.svg",
+    "iconSource": "https://www.theatrejs.com/logo-white.svg",
+    "fit": "cover"
+  },
+  "svg-js": {
+    "id": "svg-js",
+    "source": "https://svgjs.dev/"
+  },
+  "motion-canvas": {
+    "id": "motion-canvas",
+    "source": "https://motioncanvas.io/",
+    "cover": "assets/projects/motion-canvas-cover.png",
+    "coverSource": "https://motion-canvas.github.io/img/banner.png",
+    "icon": "assets/projects/motion-canvas-icon.ico",
+    "iconSource": "https://motioncanvas.io/img/favicon.ico",
+    "fit": "cover"
+  },
+  "manim": {
+    "id": "manim",
+    "source": "https://www.manim.community/",
+    "cover": "assets/projects/manim-cover.png",
+    "coverSource": "https://www.manim.community/banner.png",
+    "icon": "assets/projects/manim-icon.png",
+    "iconSource": "https://www.manim.community/apple-touch-icon.png",
+    "fit": "cover"
+  },
+  "friction": {
+    "id": "friction",
+    "source": "https://friction.graphics/",
+    "cover": "assets/projects/friction-cover.png",
+    "coverSource": "https://friction.graphics/assets/opengraph.png",
+    "icon": "assets/projects/friction-icon.ico",
+    "iconSource": "https://friction.graphics/assets/favicon.ico",
+    "fit": "cover"
+  },
+  "cavalry": {
+    "id": "cavalry",
+    "source": "https://cavalry.studio/en/",
+    "cover": "assets/projects/cavalry-cover.png",
+    "coverSource": "https://cavalry.studio/assets/images/og-image.png",
+    "icon": "assets/projects/cavalry-icon.svg",
+    "iconSource": "https://cavalry.studio/favicon.svg",
+    "fit": "cover"
+  },
+  "unicorn-studio": {
+    "id": "unicorn-studio",
+    "source": "https://www.unicorn.studio/",
+    "cover": "assets/projects/unicorn-studio-cover.optimized.webp",
+    "coverSource": "https://www.unicorn.studio/images/og_home.png?v=3",
+    "icon": "assets/projects/unicorn-studio-icon.png",
+    "iconSource": "https://www.unicorn.studio/favicon.png",
+    "fit": "cover"
+  },
+  "swash": {
+    "id": "swash",
+    "source": "https://swashmotion.com/",
+    "cover": "assets/projects/swash-cover.optimized.webp",
+    "coverSource": "https://swashmotion.com/og.png?v=3",
+    "icon": "assets/projects/swash-icon.svg",
+    "iconSource": "https://swashmotion.com/favicon.svg",
+    "fit": "cover"
+  },
+  "shotreel": {
+    "id": "shotreel",
+    "source": "https://shotreel.app/",
+    "cover": "assets/projects/shotreel-cover.optimized.webp",
+    "coverSource": "https://shotreel.app/opengraph-image.png?opengraph-image.29qt7y2v3hote.png",
+    "icon": "assets/projects/shotreel-icon.svg",
+    "iconSource": "https://shotreel.app/icon.svg?icon.3af-g_pn4a7_6.svg",
+    "fit": "cover"
+  },
+  "remotion": {
+    "id": "remotion",
+    "source": "https://www.remotion.dev/",
+    "cover": "assets/projects/remotion-cover.png",
+    "coverSource": "https://www.remotion.dev/img/social-preview.png",
+    "icon": "assets/projects/remotion-icon.png",
+    "iconSource": "https://www.remotion.dev/img/favicon.png",
+    "fit": "contain"
+  },
+  "hyperframes": {
+    "id": "hyperframes",
+    "source": "https://github.com/heygen-com/hyperframes",
+    "cover": "assets/projects/hyperframes-cover.optimized.webp",
+    "coverSource": "https://repository-images.githubusercontent.com/1177402105/22efe22c-0a60-4b45-90ef-316575d95375",
+    "fit": "cover"
+  },
+  "ffmpeg": {
+    "id": "ffmpeg",
+    "source": "https://ffmpeg.org/download.html",
+    "icon": "assets/projects/ffmpeg-icon.ico",
+    "iconSource": "https://ffmpeg.org/favicon.ico"
+  },
+  "losslesscut": {
+    "id": "losslesscut",
+    "source": "https://github.com/mifi/lossless-cut",
+    "cover": "assets/projects/losslesscut-cover.svg",
+    "coverSource": "https://raw.githubusercontent.com/mifi/lossless-cut/master/donate.svg",
+    "fit": "cover"
+  },
+  "auto-editor": {
+    "id": "auto-editor",
+    "source": "https://auto-editor.com/"
+  },
+  "whisper": {
+    "id": "whisper",
+    "source": "https://github.com/openai/whisper",
+    "cover": "assets/projects/whisper-cover.optimized.webp",
+    "coverSource": "https://raw.githubusercontent.com/openai/whisper/main/approach.png",
+    "fit": "cover"
+  },
+  "whisperx": {
+    "id": "whisperx",
+    "source": "https://github.com/m-bain/whisperX",
+    "cover": "assets/projects/whisperx-cover.optimized.webp",
+    "coverSource": "https://raw.githubusercontent.com/m-bain/whisperX/refs/heads/main/figures/pipeline.png",
+    "fit": "cover"
+  },
+  "yt-dlp": {
+    "id": "yt-dlp",
+    "source": "https://github.com/yt-dlp/yt-dlp",
+    "cover": "assets/projects/yt-dlp-cover.png",
+    "coverSource": "https://repository-images.githubusercontent.com/307260205/b6a8d716-9c7b-40ec-bc44-6422d8b741a0",
+    "fit": "cover"
+  },
+  "cap": {
+    "id": "cap",
+    "source": "https://github.com/CapSoftware/Cap",
+    "cover": "assets/projects/cap-cover.svg",
+    "coverSource": "https://railway.com/button.svg",
+    "fit": "cover"
+  },
+  "openwhispr": {
+    "id": "openwhispr",
+    "source": "https://github.com/OpenWhispr/openwhispr",
+    "cover": "assets/projects/openwhispr-cover.optimized.webp",
+    "coverSource": "https://repository-images.githubusercontent.com/1004647857/4bc04d99-18c9-4667-b11f-9cd497d2bc63",
+    "fit": "cover"
+  },
+  "rea-video": {
+    "id": "rea-video",
+    "source": "https://reavideo.ai/"
+  },
+  "freevideo": {
+    "id": "freevideo",
+    "source": "https://github.com/FlashML-org/FreeVideo",
+    "cover": "assets/projects/freevideo-cover.svg",
+    "coverSource": "https://raw.githubusercontent.com/FlashML-org/FreeVideo/main/web/assets/freevideo-light.svg",
+    "fit": "cover"
+  },
+  "motionclone": {
+    "id": "motionclone",
+    "source": "https://github.com/LPengYang/MotionClone",
+    "cover": "assets/projects/motionclone-cover.svg",
+    "coverSource": "https://cdn-static.openxlab.org.cn/app-center/openxlab_app.svg",
+    "fit": "cover"
+  },
+  "lapoz": {
+    "id": "lapoz",
+    "source": "https://lapoz.app/"
+  },
+  "higgsfield-happy-wan": {
+    "id": "higgsfield-happy-wan",
+    "source": "https://higgsfield.ai/",
+    "cover": "assets/projects/higgsfield-happy-wan-cover.optimized.webp",
+    "coverSource": "https://static.higgsfield.ai/public/thumbnail/default.jpg",
+    "icon": "assets/projects/higgsfield-happy-wan-icon.png",
+    "iconSource": "https://higgsfield.ai/icon.png",
+    "fit": "cover"
+  },
+  "opentoonz": {
+    "id": "opentoonz",
+    "source": "https://opentoonz.github.io/e/",
+    "cover": "assets/projects/opentoonz-cover.jpg",
+    "coverSource": "https://opentoonz.github.io/e/img/ogp_e.jpg",
+    "icon": "assets/projects/opentoonz-icon.ico",
+    "iconSource": "https://opentoonz.github.io/e/img/favicon.ico",
+    "fit": "cover"
+  },
+  "synfig-studio": {
+    "id": "synfig-studio",
+    "source": "https://www.synfig.org/"
+  },
+  "pencil2d": {
+    "id": "pencil2d",
+    "source": "https://www.pencil2d.org/",
+    "cover": "assets/projects/pencil2d-cover.png",
+    "coverSource": "https://www.pencil2d.org/images/pencil_icon.png",
+    "icon": "assets/projects/pencil2d-icon.png",
+    "iconSource": "https://www.pencil2d.org/apple-touch-icon.png?v=almN0Wkzb6",
+    "fit": "contain"
+  },
+  "natron": {
+    "id": "natron",
+    "source": "https://natrongithub.github.io/",
+    "cover": "assets/projects/natron-cover.jpg",
+    "coverSource": "https://natrongithub.github.io/img/social-preview.jpg",
+    "icon": "assets/projects/natron-icon.svg",
+    "iconSource": "https://natrongithub.github.io/favicon.svg",
+    "fit": "cover"
+  },
+  "effekseer": {
+    "id": "effekseer",
+    "source": "https://effekseer.github.io/en/"
+  },
+  "freemocap": {
+    "id": "freemocap",
+    "source": "https://freemocap.org/",
+    "cover": "assets/projects/freemocap-cover.png",
+    "coverSource": "https://freemocap.org/assets/logos/fmc-logo-3-4-22.png",
+    "icon": "assets/projects/freemocap-icon.png",
+    "iconSource": "https://freemocap.org/assets/favicons/favicon-black.png",
+    "fit": "contain"
+  },
+  "openvdb": {
+    "id": "openvdb",
+    "source": "https://www.openvdb.org/",
+    "icon": "assets/projects/openvdb-icon.png",
+    "iconSource": "https://www.openvdb.org/images/favicon.png"
+  },
+  "blender": {
+    "id": "blender",
+    "source": "https://www.blender.org/"
+  },
+  "spline": {
+    "id": "spline",
+    "source": "https://spline.design/",
+    "cover": "assets/projects/spline-cover.png",
+    "coverSource": "https://spline.design/_next/static/immutable/media/spline_og.41onuyn8l-00s.png",
+    "icon": "assets/projects/spline-icon.png",
+    "iconSource": "https://spline.design/images/icon_favicon16x16.png",
+    "fit": "cover"
+  },
+  "opengame": {
+    "id": "opengame",
+    "source": "https://github.com/nexu-io/opengame",
+    "cover": "assets/projects/opengame-cover.optimized.webp",
+    "coverSource": "https://repository-images.githubusercontent.com/1471624301/e913bd79-c296-47cb-a727-ff4124bedcf2",
+    "fit": "cover"
+  },
+  "blenderkit": {
+    "id": "blenderkit",
+    "source": "https://www.blendkit.com/",
+    "icon": "assets/projects/blenderkit-icon.png",
+    "iconSource": "https://www.blendkit.com/static/favicon/apple-touch-icon.a05efb9ccaa5.png"
+  },
+  "sellbird": {
+    "id": "sellbird",
+    "source": "https://github.com/ethanplusai/sellbird",
+    "cover": "assets/projects/sellbird-cover.optimized.webp",
+    "coverSource": "https://repository-images.githubusercontent.com/1179388779/b77265fd-58b6-4840-94e8-32f7f5d93c4f",
+    "fit": "cover"
+  },
+  "libredesk": {
+    "id": "libredesk",
+    "source": "https://github.com/abhinavxd/libredesk",
+    "cover": "assets/projects/libredesk-cover.optimized.webp",
+    "coverSource": "https://repository-images.githubusercontent.com/799527113/d21af0b8-e510-4dc9-becd-5f8ae3cefa4e",
+    "fit": "cover"
+  },
+  "chatwoot": {
+    "id": "chatwoot",
+    "source": "https://github.com/chatwoot/chatwoot",
+    "cover": "assets/projects/chatwoot-cover.optimized.webp",
+    "coverSource": "https://repository-images.githubusercontent.com/202291859/bd7a45e0-9a03-4a0b-8ab9-146e55911702",
+    "fit": "cover"
+  },
+  "mailflare": {
+    "id": "mailflare",
+    "source": "https://github.com/coworkinc/mailflare",
+    "cover": "assets/projects/mailflare-cover.svg",
+    "coverSource": "https://deploy.workers.cloudflare.com/button",
+    "fit": "cover"
+  },
+  "openwa": {
+    "id": "openwa",
+    "source": "https://github.com/rmyndharis/OpenWA",
+    "cover": "assets/projects/openwa-cover.optimized.webp",
+    "coverSource": "https://repository-images.githubusercontent.com/1147961398/14eda86e-f6e4-411e-8cd5-51abc9000d4e",
+    "fit": "cover"
+  },
+  "appflowy": {
+    "id": "appflowy",
+    "source": "https://github.com/AppFlowy-IO/AppFlowy",
+    "cover": "assets/projects/appflowy-cover.optimized.webp",
+    "coverSource": "https://repository-images.githubusercontent.com/377496562/64db13a4-eee1-47ee-94c9-bd6672cb478f",
+    "fit": "cover"
+  },
+  "cal-com-cal-diy": {
+    "id": "cal-com-cal-diy",
+    "source": "https://github.com/calcom/cal.diy",
+    "cover": "assets/projects/cal-com-cal-diy-cover.svg",
+    "coverSource": "https://gitpod.io/button/open-in-gitpod.svg",
+    "fit": "cover"
+  },
+  "openproject": {
+    "id": "openproject",
+    "source": "https://github.com/opf/openproject",
+    "cover": "assets/projects/openproject-cover.jpg",
+    "coverSource": "https://repository-images.githubusercontent.com/6899875/8080e3ed-fedc-4a77-ba7c-d0cfc3025aca",
+    "fit": "cover"
+  },
+  "itsaplan": {
+    "id": "itsaplan",
+    "source": "https://github.com/croffasia/itsaplan",
+    "cover": "assets/projects/itsaplan-cover.png",
+    "coverSource": "https://repository-images.githubusercontent.com/1300991151/0ab563c5-52ae-48ff-8dae-8c7da9993170",
+    "fit": "cover"
+  },
+  "every-app-open-seo": {
+    "id": "every-app-open-seo",
+    "source": "https://github.com/every-app/open-seo",
+    "cover": "assets/projects/every-app-open-seo-cover.optimized.webp",
+    "coverSource": "https://raw.githubusercontent.com/every-app/open-seo/main/docs/images/openseo-keyword-research.png",
+    "fit": "cover"
+  },
+  "contra": {
+    "id": "contra",
+    "source": "https://contra.com/",
+    "cover": "assets/projects/contra-cover.optimized.webp",
+    "coverSource": "https://contra.com/static/opengraph-assets/v2/fallbacks/contra-fallback-open-graph-image.png",
+    "icon": "assets/projects/contra-icon.png",
+    "iconSource": "https://contra.com/static/media/apple-touch-icon.png",
+    "fit": "cover"
+  },
+  "braintrust": {
+    "id": "braintrust",
+    "source": "https://www.usebraintrust.com/",
+    "cover": "assets/projects/braintrust-cover.png",
+    "coverSource": "https://www.usebraintrust.com/og-image.png",
+    "icon": "assets/projects/braintrust-icon.png",
+    "iconSource": "https://www.usebraintrust.com/icon.png?icon.2pteu7pih72c8.png",
+    "fit": "cover"
+  },
+  "arc-dev": {
+    "id": "arc-dev",
+    "source": "https://arc.dev/",
+    "cover": "assets/projects/arc-dev-cover.png",
+    "coverSource": "https://cdn.arc.dev/arc-next-landing/images/client/og.png",
+    "icon": "assets/projects/arc-dev-icon.png",
+    "iconSource": "https://assets.arc.dev/icons/apple-touch-icon.png",
+    "fit": "cover"
+  },
+  "lemon-io": {
+    "id": "lemon-io",
+    "source": "https://lemon.io/",
+    "cover": "assets/projects/lemon-io-cover.png",
+    "coverSource": "https://lemon.io/wp-content/media/2026/07/Frame-1321318191-2.png",
+    "icon": "assets/projects/lemon-io-icon.svg",
+    "iconSource": "https://lemon.io/wp-content/themes/lemonn/assets/favicon/favicon.svg",
+    "fit": "cover"
+  },
+  "malt": {
+    "id": "malt",
+    "source": "https://www.malt.com/"
+  },
+  "codeable": {
+    "id": "codeable",
+    "source": "https://www.codeable.io/",
+    "cover": "assets/projects/codeable-cover.jpg",
+    "coverSource": "https://www.codeable.io/wp-content-new/uploads/2020/01/social-featured-1200x630.jpg",
+    "icon": "assets/projects/codeable-icon.png",
+    "iconSource": "https://www.codeable.io/wp-content-new/uploads/2019/10/Logomark-150x150_546c3d16de98d33c4edd6af4ac62ac67.png",
+    "fit": "cover"
+  },
+  "dribbble": {
+    "id": "dribbble",
+    "source": "https://dribbble.com/"
+  },
+  "paperclip": {
+    "id": "paperclip",
+    "source": "https://github.com/paperclipai/paperclip",
+    "cover": "assets/projects/paperclip-cover.optimized.webp",
+    "coverSource": "https://raw.githubusercontent.com/paperclipai/paperclip/master/doc/assets/banner.jpg",
+    "fit": "cover"
+  },
+  "happier": {
+    "id": "happier",
+    "source": "https://github.com/happier-dev/happier",
+    "cover": "assets/projects/happier-cover.optimized.webp",
+    "coverSource": "https://repository-images.githubusercontent.com/1117388084/0c2159e5-d6bc-45b7-9284-82aa6441aae0",
+    "fit": "cover"
+  },
+  "agent-browser": {
+    "id": "agent-browser",
+    "source": "https://github.com/vercel-labs/agent-browser",
+    "cover": "assets/projects/agent-browser-cover.png",
+    "coverSource": "https://opengraph.githubassets.com/e2429be556844c511d322e3bce76e9083a3109a17e4bfcf0ba9892e34012c752/vercel-labs/agent-browser",
+    "fit": "contain"
+  },
+  "json-render": {
+    "id": "json-render",
+    "source": "https://github.com/vercel-labs/json-render",
+    "cover": "assets/projects/json-render-cover.png",
+    "coverSource": "https://opengraph.githubassets.com/a0bfa36de5f0de11a71eb002ea520be349f786a696054c38672171535379ce12/vercel-labs/json-render",
+    "fit": "contain"
+  },
+  "reverse-api-engineer": {
+    "id": "reverse-api-engineer",
+    "source": "https://github.com/kalil0321/reverse-api-engineer",
+    "cover": "assets/projects/reverse-api-engineer-cover.optimized.webp",
+    "coverSource": "https://repository-images.githubusercontent.com/1121759870/52eb0174-31b0-4dd8-9ed2-bff1705fa959",
+    "fit": "cover"
+  },
+  "api-anything": {
+    "id": "api-anything",
+    "source": "https://github.com/goodnight000/api-anything",
+    "cover": "assets/projects/api-anything-cover.svg",
+    "coverSource": "https://cursor.com/deeplink/mcp-install-dark.svg",
+    "fit": "cover"
+  },
+  "phone-harness": {
+    "id": "phone-harness",
+    "source": "https://github.com/phone-harness/phone-harness",
+    "cover": "assets/projects/phone-harness-cover.svg",
+    "coverSource": "https://raw.githubusercontent.com/phone-harness/media/main/phone-harness/logo-animated.svg?v=6f742c0",
+    "fit": "contain"
+  },
+  "mobile-agent-testers": {
+    "id": "mobile-agent-testers",
+    "source": "https://github.com/pierridotite/mobile-agent-testers",
+    "cover": "assets/projects/mobile-agent-testers-cover.optimized.webp",
+    "coverSource": "https://repository-images.githubusercontent.com/1460452633/e9e71cf3-4c59-4b76-bd47-c15c7010b355",
+    "fit": "cover"
+  },
+  "fingerprintjs": {
+    "id": "fingerprintjs",
+    "source": "https://github.com/fingerprintjs/fingerprintjs",
+    "cover": "assets/projects/fingerprintjs-cover.optimized.webp",
+    "coverSource": "https://repository-images.githubusercontent.com/30638861/69d68700-6af9-11eb-93e9-1437548bbdae",
+    "fit": "cover"
+  },
+  "obscura": {
+    "id": "obscura",
+    "source": "https://github.com/h4ckf0r0day/obscura",
+    "cover": "assets/projects/obscura-cover.png",
+    "coverSource": "https://raw.githubusercontent.com/h4ckf0r0day/obscura/main/assets/icon.png",
+    "fit": "contain"
+  },
+  "magnitude": {
+    "id": "magnitude",
+    "source": "https://github.com/magnitudedev/magnitude",
+    "cover": "assets/projects/magnitude-cover.svg",
+    "coverSource": "https://raw.githubusercontent.com/magnitudedev/magnitude/main/assets/brand/icon-light.svg",
+    "fit": "contain"
+  },
+  "locally-uncensored": {
+    "id": "locally-uncensored",
+    "source": "https://github.com/PurpleDoubleD/locally-uncensored",
+    "cover": "assets/projects/locally-uncensored-cover.optimized.webp",
+    "coverSource": "https://repository-images.githubusercontent.com/1191052193/1485cb5b-17b3-4cb9-8ad8-6591a5ce5227",
+    "fit": "cover"
+  },
+  "ollama": {
+    "id": "ollama",
+    "source": "https://ollama.com/",
+    "cover": "assets/projects/ollama-cover.png",
+    "coverSource": "https://ollama.com/public/og.png",
+    "icon": "assets/projects/ollama-icon.png",
+    "iconSource": "https://ollama.com/public/icon-16x16.png",
+    "fit": "cover"
+  },
+  "lm-studio": {
+    "id": "lm-studio",
+    "source": "https://lmstudio.ai/",
+    "cover": "assets/projects/lm-studio-cover.jpg",
+    "coverSource": "https://lmstudio.ai/assets/marketing/bionic/homepage-metallic-icon-light.jpg",
+    "icon": "assets/projects/lm-studio-icon.png",
+    "iconSource": "https://lmstudio.ai/assets/marketing/logo-192x192.png",
+    "fit": "contain"
+  },
+  "minimind": {
+    "id": "minimind",
+    "source": "https://github.com/jingyaogong/minimind",
+    "cover": "assets/projects/minimind-cover.optimized.webp",
+    "coverSource": "https://raw.githubusercontent.com/jingyaogong/minimind/master/images/logo.png",
+    "fit": "contain"
+  },
+  "openmaic": {
+    "id": "openmaic",
+    "source": "https://github.com/THU-MAIC/OpenMAIC",
+    "cover": "assets/projects/openmaic-cover.optimized.webp",
+    "coverSource": "https://raw.githubusercontent.com/THU-MAIC/OpenMAIC/main/assets/logo-horizontal.png",
+    "fit": "contain"
+  },
+  "gemini-and-google-colab": {
+    "id": "gemini-and-google-colab",
+    "source": "https://colab.research.google.com/",
+    "cover": "assets/projects/gemini-and-google-colab-cover.png",
+    "coverSource": "https://colab.research.google.com/img/colab_favicon_256px.png",
+    "icon": "assets/projects/gemini-and-google-colab-icon.ico",
+    "iconSource": "https://ssl.gstatic.com/colaboratory-static/common/67435152e9df7e728fd4c78fd731e654/img/favicon.ico",
+    "fit": "contain"
+  },
+  "kaggle-tpu-resources": {
+    "id": "kaggle-tpu-resources",
+    "source": "https://www.kaggle.com/",
+    "cover": "assets/projects/kaggle-tpu-resources-cover.optimized.webp",
+    "coverSource": "https://www.kaggle.com/static/images/kaggle-wordmark-gradient.png",
+    "icon": "assets/projects/kaggle-tpu-resources-icon.png",
+    "iconSource": "https://www.kaggle.com/static/images/kaggle-k-gradient-192.png",
+    "fit": "cover"
+  },
+  "localsend": {
+    "id": "localsend",
+    "source": "https://localsend.org/",
+    "icon": "assets/projects/localsend-icon.png",
+    "iconSource": "https://localsend.org/apple-touch-icon.png"
+  },
+  "scrcpy": {
+    "id": "scrcpy",
+    "source": "https://github.com/Genymobile/scrcpy",
+    "cover": "assets/projects/scrcpy-cover.jpg",
+    "coverSource": "https://raw.githubusercontent.com/Genymobile/scrcpy/master/assets/screenshot-debian-600.jpg",
+    "fit": "cover"
+  },
+  "arcane": {
+    "id": "arcane",
+    "source": "https://github.com/getarcaneapp/arcane",
+    "cover": "assets/projects/arcane-cover.png",
+    "coverSource": "https://repository-images.githubusercontent.com/968905557/41c6a985-ef5a-4ec5-b20d-04ce885cc6ac",
+    "fit": "cover"
+  },
+  "clearcam": {
+    "id": "clearcam",
+    "source": "https://github.com/roryclear/clearcam",
+    "cover": "assets/projects/clearcam-cover.png",
+    "coverSource": "https://raw.githubusercontent.com/roryclear/clearcam/main/images/logo.png",
+    "fit": "contain"
+  },
+  "ruview": {
+    "id": "ruview",
+    "source": "https://github.com/ruvnet/RuView",
+    "cover": "assets/projects/ruview-cover.optimized.webp",
+    "coverSource": "https://repository-images.githubusercontent.com/997737944/2860500f-6e90-47c1-a59a-1c83e376e5cf",
+    "fit": "cover"
+  },
+  "god-s-eye-view": {
+    "id": "god-s-eye-view",
+    "source": "https://github.com/bilawalsidhu/gods-eye-view",
+    "cover": "assets/projects/god-s-eye-view-cover.webp",
+    "coverSource": "https://raw.githubusercontent.com/bilawalsidhu/gods-eye-view/main/docs/media/site/hero.webp",
+    "fit": "cover"
+  },
+  "hop": {
+    "id": "hop",
+    "source": "https://github.com/Arjun-Ingole/hop",
+    "cover": "assets/projects/hop-cover.svg",
+    "coverSource": "https://raw.githubusercontent.com/Arjun-Ingole/hop/main/assets/brand/hop-lockup-light.svg",
+    "fit": "cover"
+  },
+  "mimik": {
+    "id": "mimik",
+    "source": "https://github.com/westpoint-io/mimik",
+    "cover": "assets/projects/mimik-cover.svg",
+    "coverSource": "https://raw.githubusercontent.com/westpoint-io/mimik/dev/apps/extension/public/mascot.svg",
+    "fit": "contain"
+  },
+  "interface-design": {
+    "id": "interface-design",
+    "source": "https://github.com/Dammyjay93/interface-design",
+    "cover": "assets/projects/interface-design-cover.png",
+    "coverSource": "https://opengraph.githubassets.com/ece791e93bde3b027ebc92e5d0e73d4ee40b1975fd794a790a5104eb0082a847/Dammyjay93/interface-design",
+    "fit": "contain"
+  },
+  "design-for-ai": {
+    "id": "design-for-ai",
+    "source": "https://github.com/ryanthedev/design-for-ai",
+    "cover": "assets/projects/design-for-ai-cover.png",
+    "coverSource": "https://opengraph.githubassets.com/e6aaebce1e4e1a95b244bf01da5b4d40d9cc2830c88b2b945bdbf3e65e3aeae7/ryanthedev/design-for-ai",
+    "fit": "contain"
+  },
+  "oil-ui": {
+    "id": "oil-ui",
+    "source": "https://github.com/oil-oil/oil-ui",
+    "cover": "assets/projects/oil-ui-cover.webp",
+    "coverSource": "https://raw.githubusercontent.com/oil-oil/oil-ui/main/assets/readme/hero.en.webp",
+    "fit": "cover"
+  },
+  "emil-kowalski-skills": {
+    "id": "emil-kowalski-skills",
+    "source": "https://github.com/emilkowalski/skills",
+    "cover": "assets/projects/emil-kowalski-skills-cover.png",
+    "coverSource": "https://github.com/user-attachments/assets/84fca9a6-0b2b-4927-8f48-f3ce194a5c47",
+    "fit": "cover"
+  },
+  "getdesign-md": {
+    "id": "getdesign-md",
+    "source": "https://getdesign.md/",
+    "cover": "assets/projects/getdesign-md-cover.png",
+    "coverSource": "https://getdesign.md/og/default-v5.png",
+    "icon": "assets/projects/getdesign-md-icon.svg",
+    "iconSource": "https://getdesign.md/favicon.svg?v=3",
+    "fit": "cover"
+  },
+  "diagram-design": {
+    "id": "diagram-design",
+    "source": "https://github.com/cathrynlavery/diagram-design",
+    "cover": "assets/projects/diagram-design-cover.webp",
+    "coverSource": "https://raw.githubusercontent.com/cathrynlavery/diagram-design/main/docs/screenshots/thumbs/import-drawio.webp",
+    "fit": "cover"
+  },
+  "anthropic-skill-creator": {
+    "id": "anthropic-skill-creator",
+    "source": "https://github.com/anthropics/skills/tree/main/skills/skill-creator",
+    "cover": "assets/projects/anthropic-skill-creator-cover.png",
+    "coverSource": "https://opengraph.githubassets.com/c0ffef942bef53cc214d511ea72bc2db4c333c7d8766eaf5ece8cffbee2398a2/anthropics/skills",
+    "fit": "contain"
+  },
+  "official-remotion-skills": {
+    "id": "official-remotion-skills",
+    "source": "https://www.remotion.dev/docs/ai/skills"
+  },
+  "ffmpeg-skill": {
+    "id": "ffmpeg-skill",
+    "source": "https://github.com/kajisho5/ffmpeg-skill",
+    "cover": "assets/projects/ffmpeg-skill-cover.optimized.webp",
+    "coverSource": "https://repository-images.githubusercontent.com/1356077516/f66b5343-33ba-4d7f-b3cc-72c5eab733f0",
+    "fit": "cover"
+  },
+  "claude-ffmpeg-skill": {
+    "id": "claude-ffmpeg-skill",
+    "source": "https://github.com/ychoi-kr/claude-ffmpeg-skill",
+    "cover": "assets/projects/claude-ffmpeg-skill-cover.png",
+    "coverSource": "https://opengraph.githubassets.com/1cf2e08f5a99b8d77203048216967cf4d78465570f71e643b43acfaa4eff383c/ychoi-kr/claude-ffmpeg-skill",
+    "fit": "contain"
+  },
+  "claude-shorts": {
+    "id": "claude-shorts",
+    "source": "https://github.com/AgriciDaniel/claude-shorts",
+    "cover": "assets/projects/claude-shorts-cover.optimized.webp",
+    "coverSource": "https://raw.githubusercontent.com/AgriciDaniel/claude-shorts/main/claude-shorts-header.jpeg",
+    "fit": "cover"
+  },
+  "ghost-editor": {
+    "id": "ghost-editor",
+    "source": "https://github.com/kurbaitaev/ghost-editor",
+    "cover": "assets/projects/ghost-editor-cover.png",
+    "coverSource": "https://opengraph.githubassets.com/b9b1f29b6b28961b49e133db2f53dabda5beb5e8f4d6a92b13e2d7c32f1d85c3/kurbaitaev/ghost-editor",
+    "fit": "contain"
+  },
+  "motion-skills": {
+    "id": "motion-skills",
+    "source": "https://github.com/iart-ai/motion-skills",
+    "cover": "assets/projects/motion-skills-cover.gif",
+    "coverSource": "https://raw.githubusercontent.com/iart-ai/motion-skills/master/iart-showcase.gif",
+    "fit": "cover"
+  },
+  "motion-graphics-skills": {
+    "id": "motion-graphics-skills",
+    "source": "https://github.com/charlie947/motion-graphics-skills",
+    "cover": "assets/projects/motion-graphics-skills-cover.optimized.webp",
+    "coverSource": "https://raw.githubusercontent.com/charlie947/motion-graphics-skills/main/assets/readme/hero-light.png",
+    "fit": "cover"
+  },
+  "barty-bart-motion-graphics": {
+    "id": "barty-bart-motion-graphics",
+    "source": "https://github.com/Barty-Bart/motion-graphics",
+    "cover": "assets/projects/barty-bart-motion-graphics-cover.gif",
+    "coverSource": "https://raw.githubusercontent.com/Barty-Bart/motion-graphics/main/docs/demo-cutaway.gif",
+    "fit": "cover"
+  },
+  "mattypark-motion-graphics": {
+    "id": "mattypark-motion-graphics",
+    "source": "https://github.com/mattypark/Motion-graphics-skill",
+    "cover": "assets/projects/mattypark-motion-graphics-cover.gif",
+    "coverSource": "https://raw.githubusercontent.com/mattypark/Motion-graphics-skill/main/assets/hero.gif",
+    "fit": "cover"
+  },
+  "threejs-skills": {
+    "id": "threejs-skills",
+    "source": "https://github.com/CloudAI-X/threejs-skills",
+    "cover": "assets/projects/threejs-skills-cover.png",
+    "coverSource": "https://opengraph.githubassets.com/e46268bb9459f08082c904f67b213f74c2573d9f27c6aa00d6cfa098f4d029b7/CloudAI-X/threejs-skills",
+    "fit": "contain"
+  },
+  "three-js-claude-skill-package": {
+    "id": "three-js-claude-skill-package",
+    "source": "https://github.com/FreekHeijting/Three.js-Claude-Skill-Package",
+    "cover": "assets/projects/three-js-claude-skill-package-cover.png",
+    "coverSource": "https://repository-images.githubusercontent.com/1187305715/aec513e6-6f0c-44f8-9bd1-f7c24f33091a",
+    "fit": "cover"
+  },
+  "awesome-claude-video-skills": {
+    "id": "awesome-claude-video-skills",
+    "source": "https://github.com/zhuyansen/awesome-claude-video-skills",
+    "cover": "assets/projects/awesome-claude-video-skills-cover.optimized.webp",
+    "coverSource": "https://agentskillshub.top/best-runs/video/films.jpg",
+    "fit": "cover"
+  },
+  "code-with-beto-skills": {
+    "id": "code-with-beto-skills",
+    "source": "https://github.com/Code-with-Beto/skills",
+    "cover": "assets/projects/code-with-beto-skills-cover.png",
+    "coverSource": "https://opengraph.githubassets.com/cf54f6ece4dcc243b7ec4cbd82e7290e7b617fe10a8e343814c09dfee5991667/Code-with-Beto/skills",
+    "fit": "contain"
+  },
+  "swift-ios-skills": {
+    "id": "swift-ios-skills",
+    "source": "https://github.com/dpearson2699/swift-ios-skills",
+    "cover": "assets/projects/swift-ios-skills-cover.optimized.webp",
+    "coverSource": "https://github.com/AnthonyJrWTF.png",
+    "fit": "cover"
+  },
+  "aso-skills": {
+    "id": "aso-skills",
+    "source": "https://github.com/appeeky/aso-skills",
+    "cover": "assets/projects/aso-skills-cover.gif",
+    "coverSource": "https://raw.githubusercontent.com/appeeky/aso-skills/main/.github/assets/cover.gif",
+    "fit": "cover"
+  },
+  "swiftui-agent-skill": {
+    "id": "swiftui-agent-skill",
+    "source": "https://github.com/twostraws/SwiftUI-Agent-Skill",
+    "cover": "assets/projects/swiftui-agent-skill-cover.svg",
+    "coverSource": "https://raw.githubusercontent.com/twostraws/SwiftUI-Agent-Skill/main/assets/logo.svg",
+    "fit": "contain"
+  },
+  "expo-skills": {
+    "id": "expo-skills",
+    "source": "https://github.com/expo/skills",
+    "cover": "assets/projects/expo-skills-cover.optimized.webp",
+    "coverSource": "https://raw.githubusercontent.com/expo/skills/main/assets/expo-skills.png",
+    "fit": "cover"
+  },
+  "android-skills": {
+    "id": "android-skills",
+    "source": "https://github.com/android/skills",
+    "cover": "assets/projects/android-skills-cover.png",
+    "coverSource": "https://opengraph.githubassets.com/e336654192464b47b86a66938d7bd40db3a4324dd56ad354ec79f7d3767c63d2/android/skills",
+    "fit": "contain"
+  },
+  "artex": {
+    "id": "artex",
+    "source": "https://github.com/BaaRai/ARTEX",
+    "cover": "assets/projects/artex-cover.optimized.webp",
+    "coverSource": "https://raw.githubusercontent.com/BaaRai/ARTEX/main/screenshots/tasks.png",
+    "fit": "cover"
+  },
+  "60fps-design": {
+    "id": "60fps-design",
+    "source": "https://60fps.design/",
+    "cover": "assets/projects/60fps-design-cover.gif",
+    "coverSource": "https://framerusercontent.com/images/ICYS2f0rsJ9iOphXyUh94ULRS8Y.gif",
+    "icon": "assets/projects/60fps-design-icon.png",
+    "iconSource": "https://framerusercontent.com/images/MH0qBokQNWpSkheyfyMq1iiHdM.png",
+    "fit": "cover"
+  },
+  "refero-styles": {
+    "id": "refero-styles",
+    "source": "https://refero.design/",
+    "cover": "assets/projects/refero-styles-cover.optimized.webp",
+    "coverSource": "https://refero.design/open-graph-5-1200x630.png",
+    "icon": "assets/projects/refero-styles-icon.png",
+    "iconSource": "https://refero.design/apple-icon-57x57.png",
+    "fit": "cover"
+  },
+  "mobbin": {
+    "id": "mobbin",
+    "source": "https://mobbin.com/",
+    "cover": "assets/projects/mobbin-cover.optimized.webp",
+    "coverSource": "https://mobbin.com/mobbin-marketing-pages/images/og/mobbin.png",
+    "icon": "assets/projects/mobbin-icon.svg",
+    "iconSource": "https://mobbin.com/mobbin-marketing-pages/images/favicon.svg",
+    "fit": "cover"
+  },
+  "httpster": {
+    "id": "httpster",
+    "source": "https://httpster.net/",
+    "icon": "assets/projects/httpster-icon.svg",
+    "iconSource": "https://httpster.net/assets/public/favicon.ZJLjcd.svg"
+  },
+  "land-book": {
+    "id": "land-book",
+    "source": "https://land-book.com/"
+  },
+  "component-gallery": {
+    "id": "component-gallery",
+    "source": "https://component.gallery/",
+    "cover": "assets/projects/component-gallery-cover.optimized.webp",
+    "coverSource": "https://component.gallery/open-graph/default.png",
+    "icon": "assets/projects/component-gallery-icon.png",
+    "iconSource": "https://component.gallery/favicon-96x96.png",
+    "fit": "cover"
+  }
+}

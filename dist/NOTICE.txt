@@ -27,3 +27,12 @@ local sample tests in the initial catalogue. Listed means discovered, not
 security audited or approved for all production uses.
 
 Updated: 22 December 2026
+
+Project imagery: images and icons are reproduced to identify and illustrate the
+listed projects. They remain the property of their original authors and are not
+covered by this directory's MIT licence. Original page and image URLs are
+recorded in assets/IMAGE_CREDITS.json. Some images are resized and compressed for
+fast loading without changing the depicted project.
+
+Category artwork: generated for Bitbobbin as illustrations. These are labelled
+as category artwork and are not presented as actual product screenshots.

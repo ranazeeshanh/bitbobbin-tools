@@ -1,0 +1,24 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="151" height="151" viewBox="0 0 151 151" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Mark/Overlap">
+<g id="Vector" filter="url(#filter0_i_0_7)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M22.65 5.03333H72.9833C75.9578 5.03333 78.9031 5.61919 81.6511 6.75746C84.3991 7.89573 86.896 9.56412 88.9993 11.6674C91.1025 13.7706 92.7709 16.2675 93.9092 19.0155C95.0475 21.7636 95.6333 24.7089 95.6333 27.6833V98.15C95.6333 101.124 95.0475 104.07 93.9092 106.818C92.7709 109.566 91.1025 112.063 88.9993 114.166C86.896 116.269 84.3991 117.938 81.6511 119.076C78.9031 120.214 75.9578 120.8 72.9833 120.8H22.65C16.6428 120.8 10.8817 118.414 6.63403 114.166C2.38633 109.918 0 104.157 0 98.15L0 27.6833C0 21.6762 2.38633 15.9151 6.63403 11.6674C10.8817 7.41966 16.6428 5.03333 22.65 5.03333ZM78.0167 30.2H128.35C134.357 30.2 140.118 32.5863 144.366 36.834C148.614 41.0817 151 46.8428 151 52.85V123.317C151 129.324 148.614 135.085 144.366 139.333C140.118 143.58 134.357 145.967 128.35 145.967H78.0167C72.0095 145.967 66.2484 143.58 62.0007 139.333C57.753 135.085 55.3667 129.324 55.3667 123.317V52.85C55.3667 46.8428 57.753 41.0817 62.0007 36.834C66.2484 32.5863 72.0095 30.2 78.0167 30.2Z" fill="url(#paint0_linear_0_7)"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_i_0_7" x="0" y="5.03333" width="151" height="144.933" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="2"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 0.25 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_0_7"/>
+</filter>
+<linearGradient id="paint0_linear_0_7" x1="22" y1="-42.9999" x2="191.26" y2="51.7724" gradientUnits="userSpaceOnUse">
+<stop stop-color="#F3A9B0"/>
+<stop offset="0.46" stop-color="#D92233"/>
+<stop offset="1" stop-color="#A80010"/>
+</linearGradient>
+</defs>
+</svg>

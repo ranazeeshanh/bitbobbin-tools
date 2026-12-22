@@ -1,15 +1,17 @@
-# Bitbobbin Tools
+# Bitbobbin visual directory, revision 2
 
-This directory extends the existing Bitbobbin brand, inspected at bitbobbin.com on 22 December 2026.
+The original text cards and large decorative logo did not meet the user's expectations. This revision makes the actual tool imagery the most important part of the page.
 
-Palette: aubergine #241038, violet #6335ad, soft violet #ede7f6, bright yellow #fff064, paper #f8f7f3, ink #1a1026.
+Palette: white #ffffff, soft lavender #f4f1f8, aubergine #241038, violet #6335ad, yellow #fff064, ink #20172c. Keep the established yellow and purple Bitbobbin identity but use white for the collection.
 
-Typography: the existing Hanken Grotesk font for interface and display copy. The original vector wordmark is used in the header. Body text is at least 16px.
+Type: Hanken Grotesk, 64px display at desktop, 40px mobile, 16px descriptions, 14px labels. Strong headings with short readable descriptions.
 
-Layout: a compact branded header, a purple introduction with a prominent search field, then a category rail beside a searchable tool grid. The tool drawer shows source links, licence classification and test evidence. Mobile stacks the filters and keeps controls easy to tap.
+Layout: restrained dark brand navigation, a compact visual introduction, original Bitbobbin releases with direct downloads, then a full width catalogue of image led cards. Filters live in a horizontal category rail with search and licence controls beside it. The page should show useful products early and avoid a large decorative hero.
 
-The directory is the main task. Avoid a giant decorative landing page, fake popularity metrics, invented ratings or universal open source claims. Unknown sources stay visible without fabricated download links. Official sites and repositories own distribution; Bitbobbin does not mirror binaries. Preserve author attribution.
+Imagery: real project images and project icons from original publishers where retrieved successfully. Original illustrative category artwork covers unresolved entries and is labelled as illustration. Every entry has a cover. Never pass an illustration off as a screenshot or invent a project's logo.
 
-Only four sample workflows have been tested. Source availability, licence classification and functional testing are separate facts. No original private message contents or personal items are published. The excluded password cracking item is not distributed or linked.
+Product distinction: Bitbobbin editions have direct downloadable source. Catalogue entries link to the original publisher with the explicit action 'Original project'. They show that a Bitbobbin edition is not released. Existing functionality, licence labels, upstream credit, local saved lists, CSV export and exact test evidence remain intact.
 
-Shortlists stay in the visitor's browser. No account, analytics, tracking cookies or server database is required.
+Critique: remove the floating logo, arbitrary monogram tiles, repeated giant paragraphs and the narrow sidebar. Let project covers supply variety. Keep one consistent card structure so graphics remain easy to compare.
+
+Private message contents and account data remain excluded. Slack work stays paused until the user approves this website.

@@ -39,3 +39,16 @@ test('external URL validation rejects executable URLs and credentials',()=>{
  assert.equal(safeUrl('https://example.org/'),'https://example.org/');
  assert.equal(escapeHtml('<img src="x">'), '&lt;img src=&quot;x&quot;&gt;');
 });
+
+test('visual records and fallback artwork refer to real local assets',()=>{
+ const visuals=JSON.parse(readFileSync(new URL('../dist/visuals.json',import.meta.url)));
+ assert.equal(Object.values(visuals).filter(v=>v.cover).length,121);
+ assert.ok(readFileSync(new URL('../dist/assets/category-art.webp',import.meta.url)).length>0);
+ for(const v of Object.values(visuals)){
+  assert.ok(tools.some(t=>t.id===v.id));
+  for(const k of ['cover','icon'])if(v[k]){
+   assert.match(v[k],/^assets\/projects\/[a-z0-9.-]+$/);
+   assert.ok(readFileSync(new URL('../dist/'+v[k],import.meta.url)).length>0);
+  }
+ }
+});
