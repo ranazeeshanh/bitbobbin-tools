@@ -18,8 +18,8 @@
   "penpot": {
     "id": "penpot",
     "source": "https://penpot.app/",
-    "cover": "assets/projects/penpot-cover.webp",
-    "coverSource": "https://site-assets.plasmic.app/bd5cdab7f749bba987c8de1f2cbdff60.webp",
+    "cover": "assets/projects/penpot-editor.webp",
+    "coverSource": "https://img.plasmic.app/i/72b71a7302cd1476867d124e9fe46817.webp?q=75",
     "fit": "cover"
   },
   "openpencil": {

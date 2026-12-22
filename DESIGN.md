@@ -1,17 +1,11 @@
-# Bitbobbin visual directory, revision 2
+# Bitbobbin tool marketplace
 
-The original text cards and large decorative logo did not meet the user's expectations. This revision makes the actual tool imagery the most important part of the page.
+Direction: a bold, colourful marketplace in Bitbobbin colours, as requested by Zeeshan. Use deep purple, electric violet, sunny yellow, lavender and white. Keep original publisher image colours intact; all Bitbobbin interface and category artwork uses the brand palette.
 
-Palette: white #ffffff, soft lavender #f4f1f8, aubergine #241038, violet #6335ad, yellow #fff064, ink #20172c. Keep the established yellow and purple Bitbobbin identity but use white for the collection.
+Structure: desktop category sidebar, prominent search, a compact yellow headline panel, a clear Bitbobbin release bar and a three column product grid. Mobile uses horizontal categories. Tools are visible on the first screen.
 
-Type: Hanken Grotesk, 64px display at desktop, 40px mobile, 16px descriptions, 14px labels. Strong headings with short readable descriptions.
+Cards: large publisher previews or clearly labelled category artwork, strong titles, compact descriptions, licence badges, save controls and an internal detail view. Original project links live in those details. Do not imply that every entry is a Bitbobbin fork.
 
-Layout: restrained dark brand navigation, a compact visual introduction, original Bitbobbin releases with direct downloads, then a full width catalogue of image led cards. Filters live in a horizontal category rail with search and licence controls beside it. The page should show useful products early and avoid a large decorative hero.
+Preserve the full catalogue, filtering, sorting, local saved lists, CSV export and direct source downloads. Verify desktop and mobile visually, check console errors, and run catalogue plus release tests.
 
-Imagery: real project images and project icons from original publishers where retrieved successfully. Original illustrative category artwork covers unresolved entries and is labelled as illustration. Every entry has a cover. Never pass an illustration off as a screenshot or invent a project's logo.
-
-Product distinction: Bitbobbin editions have direct downloadable source. Catalogue entries link to the original publisher with the explicit action 'Original project'. They show that a Bitbobbin edition is not released. Existing functionality, licence labels, upstream credit, local saved lists, CSV export and exact test evidence remain intact.
-
-Critique: remove the floating logo, arbitrary monogram tiles, repeated giant paragraphs and the narrow sidebar. Let project covers supply variety. Keep one consistent card structure so graphics remain easy to compare.
-
-Private message contents and account data remain excluded. Slack work stays paused until the user approves this website.
+Wassi Slack work remains paused until the user approves this work.

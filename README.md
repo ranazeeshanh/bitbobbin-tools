@@ -44,3 +44,7 @@ Tool edition: https://github.com/ranazeeshanh/bitbobbin-ui-review
 Every entry has a cover. `dist/visuals.json` maps 121 entries to locally hosted project imagery. Other entries use original illustrative category artwork. The 53 available publisher icons are used where present. Original page and asset URLs are recorded in `dist/assets/IMAGE_CREDITS.json`. Third party visuals are not covered by the directory MIT licence.
 
 The top section contains released Bitbobbin editions and direct source downloads. Collection cards explicitly label external links as Original project and show whether a Bitbobbin edition exists.
+
+## Marketplace layout
+
+Version 0.3.0 uses Bitbobbin purple and yellow throughout a bold marketplace design. It puts the catalogue on the first desktop screen, with sidebar categories, a compact Bitbobbin download banner and product previews. Cards open details inside the library. Publisher links and licence notes remain available in each detail view. Category artwork is illustrative, not a screenshot of the named product.
