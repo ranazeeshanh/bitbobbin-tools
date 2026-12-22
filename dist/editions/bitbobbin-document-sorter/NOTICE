@@ -1,0 +1,9 @@
+Bitbobbin Document Sorter
+Copyright 2026 Bitbobbin.
+
+The classifier and labelled examples were extracted from Bitbobbin's own
+Document Sorter, verified against production on 22 December 2026.
+The standalone interface, export controls and tests are Bitbobbin additions.
+Application source is MIT licensed. Bitbobbin brand artwork is reserved.
+The included Hanken Grotesk font uses the SIL Open Font License in brand/.
+No third party classification engine, model weights or client documents are included.

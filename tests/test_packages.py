@@ -4,7 +4,7 @@ ROOT=Path(__file__).resolve().parent.parent
 class EditionPackages(unittest.TestCase):
  def test_downloads_are_complete_and_match_checksums(self):
   public=json.loads((ROOT/'dist/editions.json').read_text())['editions']
-  self.assertEqual(len(public),28);self.assertEqual(len({e['id'] for e in public}),28)
+  self.assertEqual(len(public),29);self.assertEqual(len({e['id'] for e in public}),29)
   catalog={t['id'] for t in json.loads((ROOT/'dist/catalog.json').read_text())}
   for e in public:
    with self.subTest(edition=e['id']):
@@ -17,7 +17,9 @@ class EditionPackages(unittest.TestCase):
      if e['kind']=='browser':
       for n in ['index.html','app.js','brand/Hanken-OFL.txt']:self.assertIn(prefix+n,names)
       self.assertTrue((ROOT/'dist'/e['open']/'index.html').exists())
-      self.assertTrue(prefix+'vendor/LICENSE.txt' in names or prefix+'licenses/Excalidraw-MIT.txt' in names)
+      if e['upstream']=='Bitbobbin original':
+       self.assertIn('Bitbobbin', z.read(prefix+'NOTICE').decode());self.assertIn(prefix+'src/model.ts',names)
+      else:self.assertTrue(prefix+'vendor/LICENSE.txt' in names or prefix+'licenses/Excalidraw-MIT.txt' in names)
      if e['kind']=='skills':
       for n in ['SKILL.md','upstream.json','UPSTREAM-LICENSE.txt','VERIFICATION.md']:self.assertIn(prefix+n,names)
       self.assertIn(e['verificationStatus'],['sample_passed','partial','blocked'])

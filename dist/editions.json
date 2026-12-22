@@ -1,7 +1,29 @@
 {
-  "version": "0.5.0",
+  "version": "0.6.0",
   "released": "2026-12-22",
   "editions": [
+    {
+      "id": "bitbobbin-document-sorter",
+      "name": "Bitbobbin Document Sorter",
+      "catalogIds": [
+        "document-sorter"
+      ],
+      "version": "0.1.0",
+      "kind": "browser",
+      "description": "Sort invoice, quote and credit note text. Review each suggestion and export your filing register.",
+      "requirements": "A modern browser. Works offline after download. English text only, with no PDF or image OCR.",
+      "verification": "Eight automated tests passed. Browser review, overrides, conflicting totals, CSV and JSON download events, clear and mobile layouts checked.",
+      "upstream": "Bitbobbin original",
+      "licence": "MIT",
+      "archive": "bitbobbin-document-sorter-0.1.0.zip",
+      "verificationStatus": "sample_passed",
+      "verificationReport": "document-sorter-tests.html",
+      "download": "downloads/bitbobbin-document-sorter-0.1.0.zip",
+      "bytes": 55382,
+      "sha256": "38347b20102468e2a85ce7a2be95d6e306d28c59ab47df1342601598034633ed",
+      "source": "https://github.com/ranazeeshanh/bitbobbin-tools/tree/main/editions/bitbobbin-document-sorter",
+      "open": "editions/bitbobbin-document-sorter/"
+    },
     {
       "id": "bitbobbin-ui-review",
       "name": "Bitbobbin UI Review",

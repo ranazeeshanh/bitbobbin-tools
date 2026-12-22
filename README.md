@@ -58,3 +58,7 @@ The top section contains released Bitbobbin editions and direct source downloads
 ## Marketplace layout
 
 Version 0.3.0 uses Bitbobbin purple and yellow throughout a bold marketplace design. It puts the catalogue on the first desktop screen, with sidebar categories, a compact Bitbobbin download banner and product previews. Cards open details inside the library. Publisher links and licence notes remain available in each detail view. Category artwork is illustrative, not a screenshot of the named product.
+
+## Document Sorter
+
+The original Bitbobbin text classifier is available as a standalone, offline browser edition. It includes human review, a temporary filing register and CSV or JSON exports. Open `editions/bitbobbin-document-sorter/index.html`. Run its tests with `node --test editions/bitbobbin-document-sorter/tests/*.test.cjs`. Read the edition README for input limits.

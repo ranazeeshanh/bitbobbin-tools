@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Sort invoices, quotes and credit notes privately in your browser. Review every suggestion and export a filing register.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Document Sorter | Bitbobbin</title>
+  <link rel="icon" href="brand/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="model.js" defer></script><script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#workspace">Skip to document sorter</a>
+<header class="mast"><a class="brand" href="https://bitbobbin-tools.well-cloud-8405.chatgpt.site/?editions=1" aria-label="Bitbobbin tools"><img src="brand/wordmark.svg" alt="Bitbobbin" width="164" height="40"></a><span class="privacy">On your device · No account needed</span><a class="library" href="https://bitbobbin-tools.well-cloud-8405.chatgpt.site/?editions=1">All tools</a></header>
+<main id="workspace">
+  <section class="intro"><div><p class="eyebrow">THE EVERYDAY PAPERWORK, SORTED</p><h1>Document<br><span>Sorter.</span></h1><p class="lede">An invoice, a quote, or a credit note?<br>Get a suggestion. Check the details. You decide where it goes.</p></div><aside class="intro-note"><span class="note-mark" aria-hidden="true">✓</span><strong>Your files stay yours.</strong><p>Everything runs in this tab. Your originals stay untouched. Export the register before you close it.</p><a href="#method">How it works</a></aside></section>
+  <noscript><p class="notice">Enable JavaScript to use the sorter. It runs entirely on this device.</p></noscript>
+  <div class="station">
+    <section class="intake" aria-labelledby="input-title"><div class="section-head"><span class="step" aria-hidden="true">01</span><h2 id="input-title">Choose a document</h2></div><div class="samples" role="group" aria-label="Sample documents" id="samples"></div>
+      <form id="sort-form"><div class="paper"><div class="paper-label"><label for="document-text">Document text</label><span id="character-count">0 / 4,000</span></div><textarea id="document-text" required maxlength="4000" rows="9" spellcheck="false" aria-describedby="input-help" placeholder="Paste a sample invoice, quote or credit note"></textarea></div><p id="input-help" class="hint">English text only. PDF and image files are not supported.</p><div class="input-actions"><button class="primary" id="sort-button" type="submit">Sort document</button><label class="file-button" for="text-file">Open a .txt file<input id="text-file" type="file" accept=".txt,text/plain"></label></div><p id="input-error" role="alert"></p></form>
+    </section>
+    <section class="review" aria-labelledby="review-title"><div class="section-head"><span class="step" aria-hidden="true">02</span><h2 id="review-title" tabindex="-1">Review the suggestion</h2></div><div class="slip"><p class="eyebrow" id="result-label">FILING SLIP</p><h3 id="suggestion">Ready when you are.</h3><p id="reason">Sort your document to see its suggested type, reference and total.</p><dl id="fields" hidden><div><dt>Reference</dt><dd id="reference"></dd></div><div><dt>Total</dt><dd id="amount"></dd></div></dl><details id="evidence" hidden><summary>Why this result?</summary><p>Closest labelled example</p><blockquote id="example"></blockquote><p id="matches"></p></details></div><form id="file-form" hidden><label for="filing-kind">Confirm filing type</label><p class="hint">Keep the suggestion or choose a different type. Unconfirmed fields need your review.</p><div class="decision"><select id="filing-kind" required><option value="">Choose a type</option><option>Invoice</option><option>Quote</option><option>Credit note</option></select><button class="primary" type="submit" id="file-button">Add to register</button></div></form><p id="filing-status" class="status" role="status" aria-live="polite"></p></section>
+  </div>
+  <section class="register" aria-labelledby="register-title"><div class="register-header"><div class="section-head"><span class="step" aria-hidden="true">03</span><h2 id="register-title" tabindex="-1">Your filing register</h2><span class="count" id="record-count">0 documents</span></div><div class="exports"><button id="export-csv" class="secondary" disabled>Export CSV</button><button id="export-json" class="secondary" disabled>Export JSON</button><button id="clear-register" class="text-button" disabled>Clear register</button></div></div><p id="empty-register" class="empty">Your confirmed documents will appear here.</p><ol id="records" class="records"></ol><button id="another" class="secondary" hidden>Sort another document</button><p class="hint">This register clears when you reload or close the page. Up to 200 entries per session.</p></section>
+  <section id="method" class="method"><h2>A little help.<br>Your final call.</h2><div><p>The local classifier compares your text with 15 examples written by Bitbobbin. Distinctive shared words carry more weight. Weak or conflicting matches go to you for review.</p><p>It copies a reference and total only when each has one clear, explicitly labelled value. Try <strong>Two totals</strong> to see how it handles a conflict.</p><p>This is a text classification tool, with no OCR, cloud AI or accounting connection. It does not verify the accuracy of a document.</p></div></section>
+</main><footer><span>Made by Bitbobbin. Source included.</span><a href="README.md">Read the guide</a><a href="LICENSE">MIT licence</a></footer>
+</body></html>

@@ -1,5 +1,6 @@
 // Every released edition has a distinct illustration. Coordinates select a tile without duplicating image downloads.
 export const editionArt = {
+  "bitbobbin-document-sorter": {"image":"assets/document-sorter.png","description":"Three reviewed documents above a violet sorting tray"},
   "bitbobbin-ui-review": {
     "sheet": "assets/edition-objects.webp",
     "column": 0,

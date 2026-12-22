@@ -1260,6 +1260,18 @@
     "checked": "2026-12-22"
   },
   {
+    "id": "document-sorter",
+    "name": "Document Sorter",
+    "description": "Sort invoice, quote and credit note text locally, review suggestions and export a filing register.",
+    "category": "Business & SEO",
+    "url": "https://github.com/ranazeeshanh/bitbobbin-tools/tree/main/editions/bitbobbin-document-sorter",
+    "licence": "Open source",
+    "tested": true,
+    "featured": true,
+    "notes": "Sample tested: eight automated checks cover classification, ambiguous fields, packaged source parity and CSV. Browser review, overrides, CSV and JSON downloads, reset and mobile layout checked. English text only; no OCR or accounting verification.",
+    "checked": "2026-12-22"
+  },
+  {
     "id": "sellbird",
     "name": "Sellbird",
     "description": "Research prospects, prepare personal outreach and manage replies with an agent.",

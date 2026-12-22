@@ -1,7 +1,12 @@
 {
-  "version": "0.5.0",
+  "version": "0.6.0",
   "released": "2026-12-22",
   "archives": [
+    {
+      "file": "bitbobbin-document-sorter-0.1.0.zip",
+      "bytes": 55382,
+      "sha256": "38347b20102468e2a85ce7a2be95d6e306d28c59ab47df1342601598034633ed"
+    },
     {
       "file": "Bitbobbin_UI_Review_0.1.0_Source.zip",
       "bytes": 191287,
@@ -144,8 +149,8 @@
     },
     {
       "file": "Bitbobbin_Tools_Source.zip",
-      "bytes": 20715946,
-      "sha256": "38c09957513150ba063b8209cdc28b966caeb05cf5be75ebab7f24efc9d560d9"
+      "bytes": 21638762,
+      "sha256": "bb743db2f43e837900ee52f4188257a842b67bf734559c88ffece5387b396efc"
     }
   ]
 }

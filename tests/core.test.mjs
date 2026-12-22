@@ -5,10 +5,10 @@ import {filterTools,csv,safeUrl,escapeHtml} from '../dist/core.mjs';
 const tools=JSON.parse(readFileSync(new URL('../dist/catalog.json',import.meta.url)));
 const base={q:'',category:'',licence:'',status:'',sort:'featured',saved:false};
 const find=state=>filterTools(tools,{...base,...state});
-test('catalogue has complete, unique entries and exactly four evidenced sample tests',()=>{
- assert.equal(tools.length,238);assert.equal(new Set(tools.map(t=>t.id)).size,238);
+test('catalogue has complete, unique entries and exactly five evidenced sample tests',()=>{
+ assert.equal(tools.length,239);assert.equal(new Set(tools.map(t=>t.id)).size,239);
  assert.equal(new Set(tools.map(t=>t.category)).size,12);
- assert.deepEqual(tools.filter(t=>t.tested).map(t=>t.name).sort(),['Agentation','FFmpeg','Remotion','Unslop Anything']);
+ assert.deepEqual(tools.filter(t=>t.tested).map(t=>t.name).sort(),['Agentation','Document Sorter','FFmpeg','Remotion','Unslop Anything']);
  for(const t of tools){assert.ok(t.name&&t.description&&t.notes&&t.category&&t.licence);if(t.url)assert.equal(safeUrl(t.url),t.url)}
 });
 test('search is case insensitive and requires every word',()=>{
