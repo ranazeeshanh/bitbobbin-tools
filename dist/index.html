@@ -5,32 +5,48 @@
 <title>Bitbobbin Tools | Big ideas. Better tools</title>
 <meta name="description" content="A useful library for people who build. Browse creative and developer tools, save your favourites and download Bitbobbin releases.">
 <meta name="theme-color" content="#251536"><meta property="og:title" content="Bitbobbin Tools"><meta property="og:description" content="Big ideas. Better tools. A library for people who build."><meta property="og:type" content="website">
-<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="preload" href="assets/hanken.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="styles.css?v=0.5.0"><script type="module" src="app.mjs?v=0.5.0"></script>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="preload" href="assets/hanken.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="styles.css?v=0.5.1"><script type="module" src="app.mjs?v=0.5.1"></script>
 </head>
 <body>
 <a class="skip" href="#directory">Skip to tools</a>
-<div class="app-shell">
-<aside class="sidebar">
-<a class="brand" href="./" aria-label="Bitbobbin Tools home"><img src="assets/wordmark.svg" width="161" height="32" alt="Bitbobbin"><span>THE TOOL LIBRARY</span></a>
-<div class="sidebar-label">YOUR WORKSPACE</div>
-<button id="saved-nav" class="saved-nav" aria-pressed="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4Z"/></svg>Saved tools <span id="saved-count">0</span></button>
-<button id="editions-nav" class="saved-nav editions-nav" aria-pressed="false">Bitbobbin editions <span id="editions-count">28</span></button>
-<div class="sidebar-label category-label">EXPLORE</div>
-<nav id="categories" class="category-list" aria-label="Tool categories"></nav>
-<div class="sidebar-bottom"><a href="https://github.com/ranazeeshanh/bitbobbin-tools" target="_blank" rel="noopener noreferrer" class="sidebar-link"><span aria-hidden="true">{ }</span> Get the source</a><button id="review-info" class="sidebar-link"><span aria-hidden="true">ⓘ</span> About this library</button><a href="https://bitbobbin.com/" target="_blank" rel="noopener noreferrer" class="studio-link">A project by Bitbobbin <span aria-hidden="true">↗</span></a></div>
-</aside>
-<div class="workspace">
-<header class="topbar"><span class="breadcrumb">Bitbobbin <span>/</span> Tools</span><form id="search-form" class="search-box" role="search"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><label class="sr-only" for="search">Search tools</label><input id="search" type="search" autocomplete="off" placeholder="Find a tool, an idea, a better way…"><button type="submit" aria-label="Submit search">↵</button></form><a class="github-link" href="https://github.com/ranazeeshanh/bitbobbin-tools" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></header>
-<main id="directory" class="library" aria-labelledby="directory-title">
-<div class="library-heading"><div><p class="eyebrow">THE GOOD STUFF, COLLECTED</p><h1 id="directory-title">Big ideas. Better tools.</h1><p class="library-intro" id="library-intro">Discover, save and build with tools worth knowing.</p></div><a class="download-list" href="Bitbobbin_Tools.csv" download><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 15v5h14v-5"/></svg>Download full list</a></div>
-<section id="editions" class="release-bar" aria-label="Bitbobbin editions"><span class="release-mark" aria-hidden="true">✳</span><div class="release-copy"><h2>Your tools. Our touch. <span>28 editions</span></h2><p>Seven tools and 21 Skills bundles. Check each edition for test results.</p></div><button id="browse-editions" class="release-download">Explore Bitbobbin editions</button></section>
+<header class="site-header">
+  <a class="brand" href="./" aria-label="Bitbobbin Tools home"><img src="assets/wordmark-dark.svg" width="174" height="34" alt="Bitbobbin"><span>Tools for makers</span></a>
+  <nav class="main-nav" aria-label="Main navigation">
+    <button id="all-nav" aria-pressed="true">Explore</button>
+    <button id="editions-nav" aria-pressed="false">Our editions <span id="editions-count">28</span></button>
+    <button id="saved-nav" aria-pressed="false"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M6 4h12v17l-6-4-6 4Z"/></svg>Saved <span id="saved-count">0</span></button>
+  </nav>
+  <a class="github-link" href="https://github.com/ranazeeshanh/bitbobbin-tools" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.86c-2.78.61-3.37-1.18-3.37-1.18-.46-1.15-1.11-1.46-1.11-1.46-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.64-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.99 1.03-2.69-.1-.26-.45-1.28.1-2.66 0 0 .84-.27 2.75 1.02A9.6 9.6 0 0 1 12 6.81c.85 0 1.71.11 2.51.34 1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.66.64.7 1.03 1.6 1.03 2.69 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg><span>View source</span></a>
+</header>
+<main>
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-copy">
+    <p class="eyebrow">The Bitbobbin tool collection</p>
+    <h1 id="hero-title">Your creative<br>toolbox.</h1>
+    <p class="hero-intro">A home for useful tools, fresh ideas and the things you’ll make next.</p>
+    <div class="hero-actions"><button id="browse-editions" class="hero-button">Discover our editions <span>28</span></button><a href="#directory" class="hero-link">Explore the library</a></div>
+  </div>
+  <div class="hero-art" aria-hidden="true">
+    <div class="art-window"><div class="art-window-bar"><span class="window-dots"><i></i><i></i><i></i></span><span>Vector Studio</span><span>by Bitbobbin</span></div><div class="art-canvas"><div class="art-tools"><span>＋</span><span>□</span><span>○</span><span>T</span></div><svg viewBox="0 0 380 220" fill="none"><path d="M60 145C97 28 210 208 319 48" stroke="#bba3d3" stroke-width="2"/><path d="m190 24 17 56 55-16-32 49 48 32-58 5-4 58-33-48-47 33 15-56-56-18 56-17Z" fill="#fff064" stroke="#32164e" stroke-width="2"/><rect x="93" y="22" width="189" height="189" stroke="#7945bc" stroke-dasharray="5 5"/><g fill="white" stroke="#7945bc" stroke-width="2"><rect x="89" y="18" width="8" height="8"/><rect x="278" y="18" width="8" height="8"/><rect x="89" y="207" width="8" height="8"/><rect x="278" y="207" width="8" height="8"/></g><path d="m270 166 5 29 8-10 12-1Z" fill="#32164e" stroke="white" stroke-width="2"/></svg><div class="canvas-caption">A little idea. Endless possibilities.</div></div></div>
+    <div class="art-note"><span>Made to make.</span><svg width="45" height="45" viewBox="0 0 50 50" fill="none"><path d="M25 3v44M3 25h44M9 9l32 32M9 41 41 9" stroke="currentColor" stroke-width="6"/></svg></div>
+    <div class="art-chip"><span>◆</span> Yours to explore</div>
+  </div>
+</section>
+<div class="collection-line"><span>Find your next favourite.</span><div><span>Creative tools</span><i></i><span>Developer essentials</span><i></i><span>Agent Skills</span></div></div>
+<div class="catalog-shell" id="directory">
+  <aside class="browse-rail" aria-label="Browse the library">
+    <h2>Browse by category</h2>
+    <nav id="categories" class="category-list" aria-label="Tool categories"></nav>
+    <div class="rail-note"><span class="rail-mark" aria-hidden="true">✳</span><strong>Make it your own.</strong><p>Explore our editions, with source, credits and direct downloads.</p><a href="verification.html">See our test notes</a></div>
+    <div class="rail-links"><button id="review-info">About this collection</button><a href="Bitbobbin_Tools.csv" download>Download full list</a></div>
+  </aside>
+  <section class="library" aria-labelledby="directory-title">
+    <div class="catalog-heading"><div><p class="section-kicker">The collection</p><h2 id="directory-title">All tools</h2><p id="library-intro" class="library-intro">Find something worth making with.</p></div><form id="search-form" class="search-box" role="search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><label class="sr-only" for="search">Search tools</label><input id="search" type="search" autocomplete="off" placeholder="Find your next tool"><button type="submit" aria-label="Submit search">Search</button></form></div>
 <div class="filters"><p id="result-count" role="status" aria-live="polite">Loading tools…</p><div class="filter-controls"><label class="sr-only" for="licence">Licence</label><select id="licence"><option value="">All licences</option><option>Open source</option><option>Source available</option><option>Mixed licence</option><option>Custom licence</option><option>Commercial / mixed</option><option>Reference</option><option>Unconfirmed</option></select><label class="sr-only" for="status">Review</label><select id="status"><option value="">All reviews</option><option value="linked">Source link available</option><option value="tested">Sample tested</option><option value="pending">Source pending</option></select><label class="sr-only" for="sort">Sort tools</label><select id="sort"><option value="featured">Featured first</option><option value="name">Name A to Z</option><option value="category">Category</option></select></div></div>
 <div class="active-toolbar" id="active-toolbar" hidden><div id="active-filters" class="active-filters"></div><button id="reset" class="text-button">Clear all</button></div>
 <div id="grid" class="tool-grid"></div>
-<div id="empty" class="empty" hidden><h2>No tools found.</h2><p>Try a broader search or clear a filter.</p><button id="empty-reset" class="primary">Show all tools</button></div><div class="load-more"><button id="load-more" class="secondary" hidden>Show more tools <span aria-hidden="true">↓</span></button><span id="page-count"></span></div>
+<div id="empty" class="empty" hidden><h2>No tools found.</h2><p>Try a broader search or clear a filter.</p><button id="empty-reset" class="primary">Show all tools</button></div><div class="load-more"><button id="load-more" class="secondary" hidden>Show more tools</button><span id="page-count"></span></div>
 <div id="saved-actions" hidden><button id="export-saved" class="secondary">Download saved list</button><p>Your saved list stays in this browser.</p></div>
-<footer class="library-footer"><div><strong>A useful collection. An open project.</strong><p>Original projects keep their credits. Bitbobbin editions are labelled.</p></div><div><button id="source-info" class="text-button">Get the source</button><button id="how-reviewed" class="text-button">Our review notes</button><a href="verification.html">Test results</a><a href="build-status.html">Build status</a><a href="NOTICE.txt">Credits</a></div></footer>
-</main>
-</div></div>
-<dialog id="detail" aria-labelledby="detail-title"><button class="close-dialog" aria-label="Close details">×</button><div id="detail-content"></div></dialog><div id="toast" class="toast" role="status" aria-live="polite"></div><noscript><p>Enable JavaScript to explore the library, or <a href="Bitbobbin_Tools.csv">download the full list</a>.</p></noscript>
+</section></div><footer class="library-footer"><div><strong>Good tools. Shared openly.</strong><p>Original projects keep their credits. Bitbobbin editions are labelled.</p></div><div><button id="source-info" class="text-button">Get the source</button><button id="how-reviewed" class="text-button">Review notes</button><a href="verification.html">Test results</a><a href="build-status.html">Build status</a><a href="NOTICE.txt">Credits</a></div></footer>
+</main><dialog id="detail" aria-labelledby="detail-title"><button class="close-dialog" aria-label="Close details">×</button><div id="detail-content"></div></dialog><div id="toast" class="toast" role="status" aria-live="polite"></div><noscript><p>Enable JavaScript to explore the library, or <a href="Bitbobbin_Tools.csv">download the full list</a>.</p></noscript>
 </body></html>

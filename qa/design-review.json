@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-22",
+  "siteDesignVersion": "0.5.1",
+  "browser": "Chrome",
+  "mobileViewport": {
+    "width": 390,
+    "height": 844
+  },
+  "checks": {
+    "desktopLayout": "pass",
+    "mobileLayout": "pass",
+    "mobileHorizontalPageOverflow": false,
+    "search": "pass",
+    "categoryFilter": "pass",
+    "nameSort": "pass",
+    "saveAndRemove": "pass",
+    "emptyState": "pass",
+    "detailDialog": "pass",
+    "browserEditionLaunch": "pass",
+    "directDownloadChecksum": "pass",
+    "editionIllustrations": 28,
+    "svgParse": "pass",
+    "existingNodeChecks": 11,
+    "browserErrors": 0,
+    "browserWarnings": 0
+  },
+  "scope": "Website presentation and browsing. Tool runtime release status is unchanged."
+}
