@@ -1,0 +1,250 @@
+@Design
+Unslop Anything|Review generic interface patterns, navigation and accessibility in website and app source.|https://github.com/erkamyaman/unslop-anything|Open source
+Agentation|Select an element on a page and turn your feedback into a precise instruction for a coding agent.|https://www.agentation.com/|Source available
+Penpot|Design interfaces, prototypes and shared design systems with your team.|https://penpot.app/|Open source
+OpenPencil|An AI assisted design editor for working with editable interface files.|https://github.com/open-pencil/open-pencil|Open source
+OpenDesign|Create and refine prototypes, design systems and visual assets with coding agents.|https://github.com/nexu-io/open-design|Open source
+Orbkit|WebGL shader orbs for listening, thinking and other AI interface states.|https://github.com/zzzzshawn/orbkit|Mixed licence
+Graphite|Create vector artwork and procedural graphics with layers and nodes.|https://graphite.art/|Open source
+Krita|Digital painting, illustration and concept art.|https://krita.org/en/|Open source
+Excalidraw|Sketch diagrams, wireframes and plans on a collaborative whiteboard.|https://github.com/excalidraw/excalidraw|Open source
+Pixelorama|Draw pixel art, game sprites and frame animations.|https://pixelorama.org/|Open source
+Upscayl|Enlarge small images using AI image enhancement.|https://upscayl.org/|Open source
+rembg|Remove backgrounds from images with a reusable processing tool.|https://github.com/danielgatis/rembg|Open source
+Visi|A React character component with emotions and gestures for AI interfaces.|https://github.com/joshkim456/visi|Unconfirmed
+Dembrandt|A design workflow resource. Detailed capabilities still need review.||Unconfirmed
+tweakcn|A visual theme editor for shadcn interfaces.|https://tweakcn.com/|Unconfirmed
+Optical Glass UI|A refractive glass effect for HTML elements. The original source link remains unresolved.||Unconfirmed
+Unlimited SVG|Presented as converting images into editable SVG with a Baidu model. Exact model and requirements need confirmation.||Unconfirmed
+Swarm Rebuild|A browser extension shown recreating a website's visible design. Exact source remains unresolved.||Unconfirmed
+MotionSites|A reference driven website design and screenshot review workflow.||Unconfirmed
+Reanimate|Presented as recreating animation in code and comparing it with a visual reference.||Unconfirmed
+Meta Asterisk|A claimed component and theme system with agent integration. Official source remains unconfirmed.||Unconfirmed
+Pika|Named in a design collection. The exact product is still unclear.||Unconfirmed
+Meltkit|A design product promoted in a collection. Source and features still need checking.||Unconfirmed
+72pt|A font application mentioned alongside creative tools. Exact source still needs checking.||Unconfirmed
+@Components
+shadcn/ui|Reusable interface components that you can adapt inside your own project.|https://ui.shadcn.com/|Open source
+React Bits|React components and visual effects for interactive websites.|https://reactbits.dev/|Unconfirmed
+Motion Primitives|Animated components and interaction patterns for web interfaces.|https://motion-primitives.com/|Unconfirmed
+Magic UI|Website components and animated presentation effects.|https://magicui.design/|Unconfirmed
+Aceternity UI|Visual components and effects for websites and applications.|https://ui.aceternity.com/|Mixed licence
+Uiverse|Community interface elements including buttons, cards and controls.|https://uiverse.io/|Unconfirmed
+21st.dev|Discover interface components and design resources.|https://21st.dev/|Mixed licence
+mapcn|Map components for web interfaces.|https://mapcn.dev/|Unconfirmed
+ShaderGradient|Animated gradient backgrounds for creative web projects.|https://www.shadergradient.co/|Unconfirmed
+Open Peeps|Character illustrations for websites and presentations.|https://www.openpeeps.com/|Unconfirmed
+3dicons|A collection of 3D icons for interfaces and presentations.|https://3dicons.co/|Unconfirmed
+unDraw|Illustrations for websites, applications and presentations.|https://undraw.co/|Custom licence
+Glassmorphism Folder Cards|An interface example shared through a component collection. Exact component link is pending.||Reference
+Warp Carousel|A carousel interaction example. Exact component link is pending.||Reference
+Tilted Grid Hero|A tilted grid layout example. Exact component link is pending.||Reference
+Liquid Glass Logo Reveal|A logo animation example. Exact component link is pending.||Reference
+Peak Chart|A chart component example. Exact component link is pending.||Reference
+Fuzzy Critter Footer|A playful footer component example. Exact component link is pending.||Reference
+@Motion
+Motion|Animate JavaScript and React interfaces.|https://motion.dev/|Open source
+Anime.js|Create JavaScript animations for elements and graphics.|https://animejs.com/|Open source
+GSAP|Coordinate complex web animations and timelines.|https://gsap.com/|Custom licence
+Lottie|Play exported vector animations in websites and applications.|https://github.com/airbnb/lottie-web|Open source
+LottieFiles|Find, create and manage Lottie animations.|https://lottiefiles.com/|Commercial / mixed
+Three.js|Create interactive 3D graphics in a web browser.|https://threejs.org/|Open source
+React Three Fiber|Build Three.js scenes using React components.|https://r3f.docs.pmnd.rs/getting-started/introduction|Open source
+Theatre.js|A visual animation toolbox for web projects.|https://www.theatrejs.com/|Unconfirmed
+SVG.js|Create and manipulate SVG graphics with JavaScript.|https://svgjs.dev/|Open source
+Motion Canvas|Create animated explanations in TypeScript and coordinate them with audio.|https://motioncanvas.io/|Open source
+Manim|Create mathematical and technical animations in Python.|https://www.manim.community/|Open source
+Friction|Animation software included in the creative tools collection.|https://friction.graphics/|Unconfirmed
+Cavalry|Create motion graphics in a visual application.|https://cavalry.studio/|Commercial / mixed
+Unicorn Studio|Build interactive visual effects for websites.|https://www.unicorn.studio/|Commercial / mixed
+Swash|A motion design product. Full features have not been reviewed.|https://swashmotion.com/|Unconfirmed
+Shotreel|A video and motion product. Full features have not been reviewed.|https://shotreel.app/|Unconfirmed
+@Video & audio
+Remotion|Create videos using React. The browser exporter passed our complete sample render.|https://www.remotion.dev/|Source available
+HyperFrames|Create and edit videos with HTML and coding agents, then export MP4.|https://github.com/heygen-com/hyperframes|Open source
+FFmpeg|Convert, compress, resize and process video and audio files.|https://ffmpeg.org/download.html|Open source
+LosslessCut|Trim video and audio while avoiding unnecessary reencoding.|https://github.com/mifi/lossless-cut|Open source
+Auto Editor|Automate video edits using audio loudness, motion and subtitles.|https://auto-editor.com/|Open source
+Whisper|Turn speech into text with multilingual recognition.|https://github.com/openai/whisper|Open source
+WhisperX|A transcription workflow for precise timing and speaker processing.|https://github.com/m-bain/whisperX|Unconfirmed
+yt-dlp|Download supported online media where access and permissions allow.|https://github.com/yt-dlp/yt-dlp|Open source
+Cap|Record and share your screen for walkthroughs and explanations.|https://github.com/CapSoftware/Cap|Mixed licence
+OpenWhispr|Dictate text using local or cloud speech models.|https://github.com/OpenWhispr/openwhispr|Unconfirmed
+VoiceStudio|Presented as voice creation and processing software. Several projects share this name.||Unconfirmed
+REA Video|Presented as analysing editing patterns in reference videos.|https://reavideo.ai/|Unconfirmed
+FreeVideo|Run AI video generation locally on supported hardware.|https://github.com/FlashML-org/FreeVideo|Unconfirmed
+MotionClone|A research implementation for reference motion transfer in generated video.|https://github.com/LPengYang/MotionClone|Unconfirmed
+video-use|Named in the video collection. Exact project identity remains unresolved.||Unconfirmed
+Lapoz|An editing application whose full features remain unreviewed.|https://lapoz.app/|Unconfirmed
+Higgsfield / Happy Wan|AI media services mentioned in the creative workflow collection.|https://higgsfield.ai/|Commercial / mixed
+@3D & games
+OpenToonz|Produce 2D animation with an open animation toolkit.|https://opentoonz.github.io/e/|Open source
+Synfig Studio|Create 2D animation using vector and bitmap artwork.|https://www.synfig.org/|Open source
+Pencil2D|Draw traditional frame animation.|https://www.pencil2d.org/|Open source
+Natron|Composite footage and visual effects through nodes.|https://natrongithub.github.io/|Open source
+Effekseer|Create particle effects for games and films.|https://effekseer.github.io/en/|Open source
+FreeMoCap|Capture human motion without physical tracking markers.|https://freemocap.org/|Open source
+OpenVDB|A technical library for working with volumetric data in 3D and effects.|https://www.openvdb.org/|Open source
+Blender|Create 3D models, animation and renders.|https://www.blender.org/|Open source
+Blender to Web|A workflow for placing interactive Blender models on websites. Specific tooling remains unresolved.||Reference
+Spline|Create interactive 3D scenes in a visual editor.|https://spline.design/|Commercial / mixed
+Forma|Presented as a Rust engine for headless 3D geometry. Exact project source is pending.||Unconfirmed
+OpenGame|Game templates and agent workflows for games and playable ads.|https://github.com/nexu-io/opengame|Unconfirmed
+Scenario 3D OS|Presented as agent workflows for modelling, animation, lighting and assets. Exact setup remains unverified.||Unconfirmed
+Craft Anything|Presented as recreating websites, games and applications in Rust with visual comparison.||Unconfirmed
+Game development skill router|A collection advertised as covering multiple game engines. Exact repository remains gated.||Unconfirmed
+BlenderKit|A Blender asset resource mentioned in the add on collection.|https://www.blenderkit.com/|Commercial / mixed
+HardOps / BoxCutter|Blender modelling tools from the shared collection. Exact edition and licence need checking.||Commercial / mixed
+Quick Fur|A fur workflow from the Blender collection. Exact source pending.||Unconfirmed
+DECALmachine|A Blender decal workflow from the shared collection.||Commercial / mixed
+UVPackmaster 3|A Blender UV packing tool from the shared collection.||Commercial / mixed
+Mesh Machine|A Blender modelling add on from the shared collection. Exact edition pending.||Commercial / mixed
+Curvy 3D|A 3D creation tool named in the shared collection.||Unconfirmed
+MACHIN3tools|A Blender workflow toolset named in the collection.||Mixed licence
+Node Wrangler|A Blender node workflow toolset.||Open source
+KIT OPS Lite|A Blender asset and modelling workflow named in the collection.||Mixed licence
+Lighter|A Blender lighting resource. Exact identity pending.||Unconfirmed
+Simply Cloth|A Blender cloth workflow from the collection.||Commercial / mixed
+Spring Bones|A bone animation resource. Exact add on pending.||Unconfirmed
+Disarray|A Blender resource named in the collection. Exact capabilities pending.||Unconfirmed
+Animax|A Blender animation resource named in the collection. Exact source pending.||Unconfirmed
+@Business & SEO
+Sellbird|Research prospects, prepare personal outreach and manage replies with an agent.|https://github.com/ethanplusai/sellbird|Open source
+RaisedHand|Presented as finding buying signals in LinkedIn posts and comments. Source and access need checking.||Unconfirmed
+LibreDesk|Manage customer conversations in a support desk.|https://github.com/abhinavxd/libredesk|Open source
+Chatwoot|A shared inbox for customer support across connected channels.|https://github.com/chatwoot/chatwoot|Open source
+Mailflare|Email and a collaborative workspace for teams.|https://github.com/coworkinc/mailflare|Open source
+OpenWA|A WhatsApp API gateway for your own server. Review platform terms and compatibility before connecting accounts.|https://github.com/rmyndharis/OpenWA|Unconfirmed
+AppFlowy|Bring documents, projects and team knowledge together.|https://github.com/AppFlowy-IO/AppFlowy|Open source
+Cal.com / Cal.diy|Appointment scheduling. The public source repository is now Cal.diy.|https://github.com/calcom/cal.diy|Mixed licence
+OpenProject|Manage projects, issues, timelines and time tracking.|https://github.com/opf/openproject|Open source
+Itsaplan|Project and issue management for people and agents.|https://github.com/croffasia/itsaplan|Open source
+every-app/open-seo|An SEO project presented as an alternative to established research platforms. Data coverage remains untested.|https://github.com/every-app/open-seo|Unconfirmed
+OpenSEO|A separately named SEO project whose exact identity is still unresolved.||Unconfirmed
+FewChat|Presented as social comment to message automation. Exact project pending.||Unconfirmed
+post2all|A content publishing service mentioned alongside agent skills.||Commercial / mixed
+Contra|A platform for presenting freelance work and finding opportunities.|https://contra.com/|Commercial / mixed
+Braintrust|A talent and freelance work platform.|https://www.usebraintrust.com/|Commercial / mixed
+Arc.dev|A platform for finding development work and talent.|https://arc.dev/|Commercial / mixed
+Lemon.io|A platform connecting developers with work opportunities.|https://lemon.io/|Commercial / mixed
+Malt|A freelance services marketplace.|https://www.malt.com/|Commercial / mixed
+Codeable|A platform for WordPress development work.|https://www.codeable.io/|Commercial / mixed
+Dribbble|A design portfolio and work discovery platform.|https://dribbble.com/|Commercial / mixed
+@Agents & development
+Paperclip|Manage agents and their work from one application.|https://github.com/paperclipai/paperclip|Open source
+Happier|Manage coding agent sessions from web, desktop and mobile clients.|https://github.com/happier-dev/happier|Unconfirmed
+agent-browser|Browser automation commands designed for AI agents.|https://github.com/vercel-labs/agent-browser|Open source
+json-render|Build interfaces from structured descriptions.|https://github.com/vercel-labs/json-render|Open source
+jev-ultrafast|Presented as a browser agent using structured page elements. Exact source pending.||Unconfirmed
+Reverse API Engineer|Presented as creating integrations from observed website behaviour. Access claims are unverified.|https://github.com/kalil0321/reverse-api-engineer|Unconfirmed
+API Anything|Presented as generating API clients from observed requests.|https://github.com/goodnight000/api-anything|Unconfirmed
+phone-harness|Agent workflows for controlling physical Android and iPhone devices.|https://github.com/phone-harness/phone-harness|Unconfirmed
+Mobile Agent Testers|Agents that exercise mobile apps and report broken flows and interface problems.|https://github.com/pierridotite/mobile-agent-testers|Unconfirmed
+FingerprintJS|Browser visitor identification, distinct from biometric login.|https://github.com/fingerprintjs/fingerprintjs|Mixed licence
+Obscura|A browser automation project with unverified performance claims.|https://github.com/h4ckf0r0day/obscura|Unconfirmed
+T3 Code|A coding tool named in the collection. Exact source pending.||Unconfirmed
+n8n Nod|An automation project named in the collection. Exact identity pending.||Unconfirmed
+MausBot|An agent project whose exact source remains unresolved.||Unconfirmed
+OpenMausBot|An agent project whose exact source remains unresolved.||Unconfirmed
+Magpie|An agent tool named in several posts. Exact identity remains unresolved.||Unconfirmed
+Hallmark|A named repository whose purpose and source need confirmation.||Unconfirmed
+Sherlock|A named repository with several possible identities. Exact source pending.||Unconfirmed
+VIctory|A named project whose current repository could not be verified.||Unconfirmed
+@Local AI
+Magnitude|Run models across GPU memory, system memory and storage on supported computers.|https://github.com/magnitudedev/magnitude|Open source
+Locally Uncensored|A local model studio presented with Ollama and LM Studio integration.|https://github.com/PurpleDoubleD/locally-uncensored|Unconfirmed
+Ollama|Run supported language models locally.|https://ollama.com/|Open source
+LM Studio|A desktop application for working with local language models.|https://lmstudio.ai/|Commercial / mixed
+MiniMind|Learn to train small language models.|https://github.com/jingyaogong/minimind|Open source
+Runpod Claude plugin|A workflow connecting coding agents with rented GPU resources. Rental costs apply.||Unconfirmed
+OpenMAIC|Turn topics and documents into interactive AI learning experiences.|https://github.com/THU-MAIC/OpenMAIC|Open source
+Open Generative AI|A name from an alternatives collection. Exact project remains unresolved.||Unconfirmed
+Gemini and Google Colab|A post claimed included GPU access. Subscription entitlement and quotas were not verified.|https://colab.research.google.com/|Commercial / mixed
+Kaggle TPU resources|A computing resource claim from the collection. Current quotas and eligibility need checking.|https://www.kaggle.com/|Commercial / mixed
+@Devices & utilities
+LocalSend|Move files between nearby computers and phones over your local network.|https://localsend.org/|Open source
+scrcpy|Display and control your Android device from a computer.|https://github.com/Genymobile/scrcpy|Open source
+Arcane|Manage Docker containers and related resources.|https://github.com/getarcaneapp/arcane|Open source
+HomeDroid|Presented as turning an Android phone into a home server. Exact source pending.||Unconfirmed
+WinDock|Presented as using an Android phone as a Windows dock, keyboard and touchpad.||Unconfirmed
+Twin|Presented as sharing a mouse, keyboard and clipboard between computers. Exact project pending.||Unconfirmed
+CleanYourTV|A TV cleanup utility named in the collection. Supported actions remain unchecked.||Unconfirmed
+wifi-optimizer|A network optimisation resource. Exact implementation remains unresolved.||Unconfirmed
+ClearCam|Camera object detection and notifications.|https://github.com/roryclear/clearcam|Unconfirmed
+RuView|A research project using WiFi signals for presence and spatial sensing. Hardware and accuracy need evaluation.|https://github.com/ruvnet/RuView|Unconfirmed
+God's Eye View|A 3D globe combining spatial information and live data sources.|https://github.com/bilawalsidhu/gods-eye-view|Mixed licence
+Hop|Install Linux alongside Windows without a USB stick. Review device requirements before use.|https://github.com/Arjun-Ingole/hop|Unconfirmed
+Mimik|Turn browser actions into guides with annotated screenshots.|https://github.com/westpoint-io/mimik|Open source
+@Skills
+Interfaces Skills|Interface design guidance. Exact source remains unresolved.||Unconfirmed
+interface-design|Agent instructions for interface design.|https://github.com/Dammyjay93/interface-design|Unconfirmed
+design-for-ai|Design guidance for AI coding workflows.|https://github.com/ryanthedev/design-for-ai|Unconfirmed
+oil-ui|A UI resource named in the design workflow collection.|https://github.com/oil-oil/oil-ui|Unconfirmed
+Emil Kowalski skills|Design and engineering instructions for coding agents.|https://github.com/emilkowalski/skills|Unconfirmed
+Impeccable|A design resource named in a repository collection. Exact version pending.||Unconfirmed
+Awards Skill|An Awwwards inspired website design and audit workflow. Exact repository pending.||Unconfirmed
+Logo Design skill|A logo creation workflow. Exact source pending.||Unconfirmed
+pixelfx|A design skill named alongside Unslop. Exact source pending.||Unconfirmed
+getdesign.md|A design instruction resource for agents.|https://getdesign.md/|Unconfirmed
+awesome-design-md|A collection of design instructions. Exact repository pending.||Unconfirmed
+diagram-design|Create editorial style diagrams using HTML and SVG.|https://github.com/cathrynlavery/diagram-design|Unconfirmed
+Instagram Agent Skill|Advertised scripts, hooks, profiles and planning workflows by Jake Schincariol. Exact repository pending.||Unconfirmed
+Corey Haines Marketing Skills|Marketing instructions for agents. The specific shared collection has not been reviewed.||Unconfirmed
+LinkedIn Agent Skill|Advertised post, comment, profile and content repurposing workflows. Exact repository pending.||Unconfirmed
+Anthropic Skill Creator|A workflow for creating and improving reusable agent skills.|https://github.com/anthropics/skills/tree/main/skills/skill-creator|Unconfirmed
+Official Remotion skills|Agent guidance for producing videos with Remotion.|https://www.remotion.dev/docs/ai/skills|Unconfirmed
+Claude Remotion Skill|An additional Remotion workflow whose exact repository is pending.||Unconfirmed
+remocn|A Remotion related resource. Exact source remains unresolved.||Unconfirmed
+ffmpeg-skill|Agent instructions for processing media with FFmpeg.|https://github.com/kajisho5/ffmpeg-skill|Unconfirmed
+claude-ffmpeg-skill|Another FFmpeg workflow for coding agents.|https://github.com/ychoi-kr/claude-ffmpeg-skill|Unconfirmed
+claude-shorts|Turn longer videos into short clips with captions and segment selection.|https://github.com/AgriciDaniel/claude-shorts|Unconfirmed
+ghost-editor|A video editing skill for Claude Code and Codex.|https://github.com/kurbaitaev/ghost-editor|Open source
+motion-skills|Motion related instructions for coding agents.|https://github.com/iart-ai/motion-skills|Unconfirmed
+motion-graphics-skills|Motion graphics workflows by charlie947.|https://github.com/charlie947/motion-graphics-skills|Unconfirmed
+Barty-Bart motion graphics|A motion graphics resource for agents.|https://github.com/Barty-Bart/motion-graphics|Unconfirmed
+mattypark motion graphics|An additional motion graphics skill.|https://github.com/mattypark/Motion-graphics-skill|Unconfirmed
+threejs-skills|Agent guidance for Three.js projects.|https://github.com/CloudAI-X/threejs-skills|Unconfirmed
+Three.js Claude skill package|A further Three.js instruction collection.|https://github.com/Impertio-Studio/Three.js-Claude-Skill-Package|Unconfirmed
+awesome-claude-video-skills|A collection of video related agent skills.|https://github.com/zhuyansen/awesome-claude-video-skills|Unconfirmed
+Vox Explainer|Presented as an explainer video workflow. Exact source pending.||Unconfirmed
+Claude Drawing Skill|Presented as a drawing workflow. Exact source pending.||Unconfirmed
+Paint MV Skills|A creative video resource. Detailed capabilities remain unverified.||Unconfirmed
+Hand Drawn Explainer|An illustrated explainer video workflow. Exact source pending.||Unconfirmed
+Anything2Explainer|An explainer video creation workflow. Exact source pending.||Unconfirmed
+Bang Motion|A motion video resource. Exact source pending.||Unconfirmed
+Real estate reel editing skill|A paid Gumroad resource advertised for captions, counters and transitions. Exact listing pending.||Commercial / mixed
+Mobile development skills|App icons, SwiftUI, resizing, device interaction, Siri, touch gestures, localisation, ASO, Apple Search Ads, Expo and Android resources.||Reference
+Code with Beto skills|A source collection referenced in the mobile development post.|https://github.com/Code-with-Beto/skills|Unconfirmed
+Swift iOS skills|An iOS development instruction collection.|https://github.com/dpearson2699/swift-ios-skills|Unconfirmed
+ASO skills|App store optimisation instructions.|https://github.com/appeeky/aso-skills|Unconfirmed
+SwiftUI Agent Skill|SwiftUI guidance for coding agents.|https://github.com/twostraws/SwiftUI-Agent-Skill|Unconfirmed
+Expo skills|Agent resources for Expo development.|https://github.com/expo/skills|Unconfirmed
+Android skills|Agent resources named in the mobile development collection.|https://github.com/android/skills|Unconfirmed
+@Security & research
+ARTEX|An automated security testing system for authorised environments. Not tested here.|https://github.com/BaaRai/ARTEX|Open source
+BlueTeam Tools|Defensive incident response resources. Exact collection source pending.||Unconfirmed
+Cloudflare Security Audit skill|A named audit resource whose exact source is pending.||Unconfirmed
+Application security checklist|Access controls, secrets, payments, validation, rate limits and injection review topics.||Reference
+Vibe-Trading|A trading research project. Exact identity and financial claims remain unverified.||Unconfirmed
+Claude Trading Skills|A trading research workflow. Financial claims have not been verified.||Unconfirmed
+@References
+60fps.design|Examples of interface motion and application interactions.|https://60fps.design/|Reference
+Refero Styles|A design reference resource from the collection.|https://refero.design/|Reference
+Mobbin|Explore application and website interface examples.|https://mobbin.com/|Commercial / mixed
+Httpster|A website design inspiration directory.|https://httpster.net/|Reference
+Land-book|A website design reference collection.|https://land-book.com/|Reference
+Component Gallery|Examples and patterns for interface components.|https://component.gallery/|Reference
+Portfolio inspiration collection|References included aarya.wtf, huyml.co, markys11.co.uk, bohdan.design, odama.io and alejandromejias.com.au. Some extra links were gated.||Reference
+Second portfolio collection|References included Siddhant Baghel, monasalminen.fi, 6g-studio, lottie-portfolio, justinesoulie.fr and haoqi.design. Some addresses remain incomplete.||Reference
+Launch video presets|Seventeen examples including product fly throughs, floating UI, card glides, kinetic headlines and logo clouds.||Reference
+Camera move prompts|Eighteen references including pan, tilt, orbit, tracking, dolly zoom, rack focus and top down shots.||Reference
+Pixel art camera animation|Pixel artwork combined with camera moves. The resource link was gated.||Reference
+Background design inspiration|Dots, textures, tiles, gingham, soft shadows and animal print, with a Canva template promotion.||Reference
+Bloom a Business|A Skool promotion attached to the Blender workflow post. Exact listing pending.||Commercial / mixed
+Unnamed AI design resources|Six advertised resources whose names were not recoverable from the reviewed material.||Unconfirmed
+Unnamed interactive website resources|Four advertised resources whose exact names remain unresolved.||Unconfirmed
+CLI application control resource|A repository promoted for controlling software through a command line. Exact name pending.||Unconfirmed
+ANYTHING desktop control resource|A desktop agent control promotion associated with Pyre AI. Repository pending.||Unconfirmed
+MAP resource|A caption offered a MAP link without enough information to identify the tool.||Unconfirmed
+Phone access for Claude|A service claim whose underlying provider remains unresolved.||Unconfirmed
+Other advertised application alternatives|Unnamed motion editing, mobile video, meeting notes, task management and AI employee resources.||Unconfirmed

@@ -1,0 +1,14 @@
+Bitbobbin UI Review 0.1.0
+
+The detector in upstream/detect.cjs is copied unchanged from Unslop Anything
+4.0.0, skills/unslop-anything/scripts/detect.js, by Erkam Yaman.
+Source: https://github.com/erkamyaman/unslop-anything
+Original copyright and MIT licence: upstream/LICENSE
+Detector SHA256: 2113c453963d27d7d213c9a138145bfc9f89ad4c9c8dd90e5ce67d32ecc67c94
+
+Bitbobbin additions: CLI wrapper, standalone HTML report, tests and skill guide.
+These additions are MIT licensed. This is an independent derivative of the
+detector, not an official upstream release or an upstream endorsement.
+No upstream trademark rights are transferred.
+
+No Rust application, upstream installer, hosted service, or binary is included.

@@ -1,0 +1,29 @@
+Bitbobbin Tools
+Copyright (c) 2026 Bitbobbin
+
+Directory application: original Bitbobbin code, MIT licensed. See LICENSE.txt.
+
+Brand: the Bitbobbin name, logo and favicon belong to Bitbobbin. Their inclusion
+in this source release does not grant a trademark licence or permission to
+represent a different project as an official Bitbobbin product.
+
+Font: Hanken Grotesk, Copyright 2021 The Hanken Grotesk Project Authors.
+Distributed under the SIL Open Font License 1.1. See assets/Hanken-OFL.txt.
+Font project: https://github.com/marcologous/hanken-grotesk
+The font and Bitbobbin brand artwork were obtained from bitbobbin.com.
+
+Third party listings: project names, trademarks, original source repositories,
+software and downloads belong to their respective authors. Bitbobbin is a
+curator and is not the original author of these tools. The directory's MIT
+licence does not apply to those projects or change their distribution terms.
+Links point to upstream publishers; no third party installer is mirrored.
+
+Bitbobbin forks: any separately released derivative must retain applicable
+upstream copyright, licence and NOTICE files. A branded fork does not imply
+upstream endorsement. Fork links are published only after source review.
+
+Testing: only Unslop Anything, Agentation, FFmpeg and Remotion have recorded
+local sample tests in the initial catalogue. Listed means discovered, not
+security audited or approved for all production uses.
+
+Updated: 22 December 2026

@@ -1,0 +1,39 @@
+# Bitbobbin Tools
+
+A searchable directory of creative, development and business tools, branded for Bitbobbin.
+
+## Run locally
+
+```sh
+python3 -m http.server 4333 --bind 127.0.0.1 --directory dist
+```
+
+Open http://127.0.0.1:4333. No npm installation or build step is required.
+
+## Update the catalogue
+
+Edit `catalog.txt`, then run `python3 scripts/build-catalog.py`. Entries use four fields separated by a vertical bar: name, description, official URL, licence label, with category lines beginning with `@`. The current script uses the documented four sample test results.
+
+Search, category and licence filters, test status, sorting, tool details, local saved lists and CSV export run in the browser. Entries without a confirmed source have no download button. No private messages or user account data are included.
+
+Run `node --test tests/core.test.mjs` for the catalogue and search checks.
+
+## Open source and attribution
+
+Original directory code is MIT licensed. Bitbobbin brand artwork is reserved. The font retains the SIL Open Font License. See `LICENSE`, `dist/NOTICE.txt` and `dist/assets/Hanken-OFL.txt`.
+
+Third party tools retain their original authors and licences. The directory is not a licence grant for those tools. Separate forks must preserve required notices and identify their upstream. No third party binary is redistributed here.
+
+Hosting configuration is in `.openai/hosting.json`. Site identity is excluded from the downloadable source archives. Site credentials are never stored in the repository.
+
+## Bitbobbin editions
+
+The first release is `editions/bitbobbin-ui-review`. It is an MIT licensed detector derivative with original upstream credits and Bitbobbin HTML reporting. See its README and NOTICE for scope. Run `node --test editions/bitbobbin-ui-review/test/*.test.mjs` and `python3 scripts/package-releases.py` to build the downloadable source archives.
+
+## Contributing
+
+Open an issue or pull request with a clear source link, a plain description, and licence evidence. Keep unknown entries labelled as unconfirmed. Do not add private messages, credentials, invented test results or redistributed installers. Run the directory and edition tests before submitting changes.
+
+Public repository: https://github.com/ranazeeshanh/bitbobbin-tools
+
+Tool edition: https://github.com/ranazeeshanh/bitbobbin-ui-review

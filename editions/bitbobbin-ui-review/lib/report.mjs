@@ -1,0 +1,12 @@
+export const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, character => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[character]));
+
+export function createReport(result) {
+  const esc = escapeHtml;
+  const findings = Array.isArray(result.findings) ? result.findings : [];
+  const incomplete = !result.filesScanned || result.unreadable?.length;
+  return `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bitbobbin UI Review</title><style>
+  *{box-sizing:border-box}body{margin:0;background:#f8f7f3;color:#241038;font:16px/1.6 system-ui,sans-serif}header{background:#241038;color:#fff;padding:40px 24px}main,header>div{max-width:960px;margin:auto}main{padding:24px}h1{font-size:36px;line-height:1.2;margin:12px 0}h2{font-size:21px;line-height:1.4}header strong{color:#fff064}article{background:white;border:1px solid #ded8e7;padding:24px;margin:20px 0;border-radius:12px}code{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px}.location{color:#645a6f;overflow-wrap:anywhere}.severity{font-weight:700;color:#6335ad}a{color:inherit}footer{margin:32px 0}p{margin:10px 0}.notice{padding:20px;background:#ede7f6;border-radius:10px}@media(max-width:500px){h1{font-size:30px}article{padding:16px}}
+  </style><header><div><strong>Bitbobbin</strong><h1>UI Review</h1><p>${esc(findings.length)} source findings across ${esc(result.filesScanned ?? 0)} ${result.filesScanned===1?'file':'files'}.</p></div></header><main><div class="notice"><strong>${incomplete ? 'Scan incomplete' : findings.length ? 'Review these findings in context' : 'No findings in the scanned files'}</strong><p>This report examines source code. It does not establish runtime usability, accessibility, performance or security.</p>${result.unreadable?.length ? `<p>Unreadable: ${esc(result.unreadable.join(', '))}</p>` : ''}${!result.filesScanned ? `<p>${esc(result.message || 'No supported files were scanned.')}</p>` : ''}</div>
+  ${findings.map(f => `<article><span class="severity">${esc(f.severity)}</span><h2>${esc(f.rule)}</h2><p class="location">${esc(f.file)}:${esc(f.line)}</p><p>${esc(f.message)}</p><p><strong>Suggested change</strong><br>${esc(f.fix)}</p><details><summary>Source excerpt</summary><code>${esc(f.snippet)}</code></details></article>`).join('')}
+  <footer>Bitbobbin UI Review 0.1.0. Detector from <a href="https://github.com/erkamyaman/unslop-anything">Unslop Anything</a> by Erkam Yaman, MIT licensed. Independent Bitbobbin edition.</footer></main></html>`;
+}
