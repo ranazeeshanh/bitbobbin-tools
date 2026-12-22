@@ -1,0 +1,71 @@
+/* Bitbobbin product cards. The sculpted artwork is the main visual focus. */
+.tool-grid{gap:30px 24px;align-items:stretch}
+.tool-card{padding:9px 9px 0;border:1px solid #e8dff0;border-radius:22px;background:#fff;box-shadow:0 3px 5px #32164e03,0 13px 32px #32164e05;transition:box-shadow .22s,border-color .22s}
+.tool-card:hover{border-color:#c5a9de;box-shadow:0 5px 12px #32164e06,0 18px 36px #32164e0c}
+.tool-card:focus-within{border-color:#b48cd2}
+.cover-wrap{aspect-ratio:1;border:0;border-radius:15px;background:#e1cdf2;isolation:isolate}
+.tool-card:not(.is-edition) .cover-wrap{aspect-ratio:1}
+.cover-button{border-radius:inherit}
+.cover-button:focus-visible{outline-offset:-4px;outline-color:var(--yellow)}
+.cover-image,.cover-art{transition:transform .45s cubic-bezier(.2,.7,.3,1)}
+.cover-button:hover .cover-image,.cover-button:hover .cover-art{transform:none}
+.edition-seal{position:absolute;top:12px;left:12px;display:flex;align-items:center;gap:6px;padding:5px 9px 5px 5px;border:1px solid #ffffff50;background:#ffffffdf;backdrop-filter:blur(10px);border-radius:7px;font-size:11px;font-weight:700;color:#432252;pointer-events:none}
+.edition-seal img{width:19px;height:19px;border-radius:5px}
+.preview-type{position:absolute;bottom:13px;left:14px;background:#32164edb;border:1px solid #ffffff20;backdrop-filter:blur(8px);padding:5px 9px;border-radius:6px;color:#fff;font-size:12px;font-weight:550;pointer-events:none}
+.save-button{right:12px;top:12px;width:35px;height:35px;border-radius:50%;border-color:#ffffff80;background:#ffffffde;color:#633a80;box-shadow:0 3px 9px #32164e0a;backdrop-filter:blur(10px)}
+.save-button[aria-pressed=true]{background:var(--yellow);border-color:#fff7b1;color:var(--deep)}
+.card-body{padding:20px 13px 0}
+.card-type{margin-bottom:8px;color:#806191;font-size:13px;font-weight:550}
+.card-type>span:last-child{font-size:inherit;padding:0;border:0;white-space:normal}
+.card-heading{gap:10px;margin-bottom:12px}
+.tool-card h3{font-size:24px;letter-spacing:-.035em;font-weight:750;line-height:1.16}
+.card-description{color:#74637f;font-size:16px;line-height:1.55;min-height:74px;-webkit-line-clamp:3;margin-bottom:22px}
+.edition-card-actions{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;margin: auto 0 0}
+.edition-card-actions:has(a:only-child){grid-template-columns:1fr}
+.edition-card-actions a{width:auto;min-height:46px;padding:12px 13px;border-radius:9px;font-size:14px;font-weight:650}
+.edition-card-actions .primary{background:#6f38a7;border-color:#6f38a7;box-shadow:0 1px 0 #ffffff20 inset;gap:7px}
+.edition-card-actions .primary:hover{background:#552480;border-color:#552480}
+.edition-card-actions .primary small{font-size:11px;font-weight:500;opacity:.8;white-space:nowrap}
+.edition-card-actions .secondary{background:#f1e8fa;border:1px solid #eadcf4;font-size:13px;color:#653784;padding-inline:12px}
+.edition-card-actions .secondary:hover{background:#e7d8f4}
+.card-footer{border-top:0;padding:15px 0 17px;min-height:54px;margin-top:0}
+.tool-card:not(.is-edition) .card-footer{margin-top:auto;border-top:1px solid #eee5f5}
+.badge.source-included{padding:0;background:none;color:#90769e;font-size:12px;font-weight:450}
+.badge.limited{font-size:12px;padding:3px 6px}
+.details-link{font-size:13px;font-weight:600;color:#704a89;min-height:28px}
+.cover-kind{font-size:11px;left:12px;bottom:12px;padding:3px 7px;background:#ffffffed;border-radius:5px}
+.detail-cover{height:310px;background:#e7d3f5}
+.detail-cover:has(.edition-artwork){height:340px;background:#e9d9f5;display:flex;align-items:center;justify-content:center}
+.detail-cover .edition-artwork{width:340px;height:340px;flex-shrink:0;object-fit:contain;background:transparent}
+.detail-cover .cover-kind{background:#ffffffe8;color:#7b5c8b;font-size:12px;bottom:16px;left:19px}
+.detail-main{padding:30px 36px 34px}
+.detail-heading h2{font-size:34px;font-weight:750}
+.detail-actions .primary{border-radius:9px;background:#6f38a7;border-color:#6f38a7;padding-inline:19px;min-height:47px}
+.detail-actions .secondary{border-radius:9px;background:#f4edfa;border-color:#e6d5f2;min-height:47px}
+@media(min-width:1750px){.tool-grid{gap:30px}}
+@media(max-width:1250px){.tool-grid{gap:25px 18px}.tool-card{padding:8px 8px 0;border-radius:19px}.cover-wrap{border-radius:12px;aspect-ratio:1}.card-body{padding:18px 9px 0}.tool-card h3{font-size:22px}.card-description{font-size:15px;min-height:70px}.edition-seal{font-size:10px;left:10px;top:10px;padding-right:7px}.edition-seal img{width:16px;height:16px}.save-button{top:10px;right:10px;width:31px;height:31px}.preview-type{left:10px;bottom:10px;font-size:11px}.edition-card-actions{grid-template-columns:1fr;gap:7px}.edition-card-actions a{min-height:43px}.card-footer{padding-bottom:15px}.details-link{font-size:12px}}
+@media(max-width:1000px){.cover-wrap{aspect-ratio:1}.tool-card h3{font-size:24px}.card-body{padding-inline:13px}.edition-card-actions{grid-template-columns:minmax(0,1fr) auto}.card-description{font-size:16px;min-height:74px}.edition-seal{font-size:11px}.edition-seal img{width:18px;height:18px}.save-button{width:34px;height:34px}}
+@media(max-width:700px){.tool-grid{gap:24px 16px}.card-body{padding:18px 10px 0}.tool-card h3{font-size:23px}.card-description{font-size:16px}.edition-card-actions{grid-template-columns:1fr}.preview-type{font-size:11px}.detail-cover:has(.edition-artwork){height:280px}.detail-cover .edition-artwork{width:280px;height:280px}.detail-main{padding:24px}.detail-heading h2{font-size:29px}.detail-cover .cover-kind{bottom:12px;left:13px;font-size:11px}.detail-actions>a,.detail-actions>button{font-size:14px}.card-footer{padding-block:13px 16px}}
+@media(max-width:480px){.tool-grid{gap:27px}.tool-card{padding:9px 9px 0;border-radius:21px}.cover-wrap{aspect-ratio:1;border-radius:14px}.card-body{padding:20px 13px 0}.tool-card h3{font-size:26px}.card-type{font-size:14px}.card-description{min-height:0;margin-bottom:24px}.edition-card-actions{grid-template-columns:minmax(0,1fr) auto}.edition-card-actions a{min-height:46px}.edition-card-actions .primary small{font-size:11px}.edition-card-actions .secondary{font-size:13px}.edition-seal{font-size:11px;left:12px;top:12px}.edition-seal img{width:19px;height:19px}.save-button{width:36px;height:36px;right:12px;top:12px}.preview-type{font-size:12px;left:12px;bottom:12px}.details-link{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.tool-card,.cover-image,.cover-art{transition:none}.cover-button:hover .cover-image,.cover-button:hover .cover-art{transform:none}}
+/* Full artwork in every view. Controls sit outside the image. */
+.card-topline{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:1px 4px 10px;min-height:44px}
+.card-topline .edition-seal{position:static;background:none;border:0;border-radius:0;backdrop-filter:none;padding:0;font-size:12px;color:#735585;gap:7px}
+.card-topline .edition-seal img{width:21px;height:21px;border-radius:5px}
+.card-topline .save-button{position:static;flex-shrink:0;background:#f7f2fb;border:1px solid #e8ddf0;box-shadow:none;backdrop-filter:none;width:32px;height:32px;border-radius:8px}
+.card-topline .save-button[aria-pressed=true]{background:var(--yellow);border-color:#e0d04d}
+.publisher-category{font-size:13px;color:#806191;padding-left:5px}
+.tool-card .cover-wrap,.tool-card:not(.is-edition) .cover-wrap{aspect-ratio:1;border-radius:14px}
+.tool-card .cover-wrap{background:#f2eaf9}
+.card-type{gap:10px}
+.card-type .card-format{color:#9a7cae;font-size:12px;font-weight:450}
+.cover-button .cover-image{object-fit:contain;padding:0;background:#f5f0fa}
+.cover-button:hover .cover-image,.cover-button:hover .cover-art{transform:none}
+.cover-image,.cover-art{transition:none}
+.detail-cover .cover-image{object-fit:contain!important;background:#f2eaf9;padding:0}
+.detail-cover:has(.edition-artwork){height:340px}
+.detail-cover .edition-artwork{width:340px;height:340px}
+.detail-cover .cover-kind{position:static;align-self:flex-end;margin:0 0 12px 13px;z-index:2}
+.detail-cover:has(.edition-artwork) .cover-kind{position:absolute;bottom:12px;left:15px;margin:0}
+@media(max-width:700px){.detail-cover:has(.edition-artwork){height:280px}.detail-cover .edition-artwork{width:280px;height:280px}.card-topline{min-height:42px}.card-type .card-format{font-size:12px}}
+.detail-cover .edition-artwork{max-width:100%;height:auto;aspect-ratio:1}

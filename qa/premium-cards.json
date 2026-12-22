@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-22",
+  "siteDesignVersion": "0.5.2",
+  "browser": "Chrome",
+  "views": [
+    "Desktop",
+    "390 x 844 mobile",
+    "320 x 740 narrow mobile"
+  ],
+  "editionCovers": 28,
+  "distinctRenderedMappings": 28,
+  "checks": {
+    "completeImageFraming": "pass",
+    "originalProjectContain": "pass",
+    "hoverZoomDisabled": "pass",
+    "saveAndRemove": "pass",
+    "details": "pass",
+    "search": "pass",
+    "showAllEditions": "pass",
+    "horizontalPageOverflow": false,
+    "nodeChecks": 11,
+    "browserErrors": 0,
+    "browserWarnings": 0
+  },
+  "optimizedArtworkBytes": 467098,
+  "scope": "Card presentation and imagery. Existing edition archives are unchanged."
+}

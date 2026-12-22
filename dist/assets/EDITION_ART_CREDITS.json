@@ -1,0 +1,20 @@
+{
+  "created": "2026-12-22",
+  "creator": "Bitbobbin, with AI generated artwork",
+  "purpose": "Individual illustrative covers for released Bitbobbin editions",
+  "palette": [
+    "#32164e",
+    "#7945bc",
+    "#c8afe4",
+    "#fff064"
+  ],
+  "artworkIsApplicationScreenshot": false,
+  "uniqueEditionCovers": 28,
+  "mapping": "../edition-art.mjs",
+  "assets": [
+    "edition-objects.webp",
+    "skill-objects-1.webp",
+    "skill-objects-2.webp",
+    "skill-objects-3.webp"
+  ]
+}
