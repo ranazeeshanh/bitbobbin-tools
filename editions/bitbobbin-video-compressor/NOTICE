@@ -1,0 +1,5 @@
+Bitbobbin Video Compressor 0.1.0
+Original helper code: Copyright 2026 Bitbobbin, MIT.
+Uses a separately installed FFmpeg command line program.
+FFmpeg source and licence: https://ffmpeg.org/legal.html
+No third party binary is redistributed in this archive.

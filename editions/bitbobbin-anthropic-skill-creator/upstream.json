@@ -1,0 +1,15 @@
+{
+  "source_repo": "anthropics/skills",
+  "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+  "licence": "Apache-2.0",
+  "licence_url": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/skill-creator/LICENSE.txt",
+  "archive_url": "https://codeload.github.com/anthropics/skills/tar.gz/c82f95bc9d46711013adb11f692bcd915f559ce0",
+  "licence_text_sha256": "bc6b3af2f331cbc7fb0da1344efb2cbe5877a31498b4d70dbc7000f3405a1362",
+  "catalog_id": "anthropic-skill-creator",
+  "skill_paths": [
+    "skills/skill-creator/SKILL.md"
+  ],
+  "files": 19,
+  "scope": "Licensed skill source with a Bitbobbin router. No external runtimes bundled.",
+  "changes": "Added Bitbobbin routing and project workflow. Upstream source retained unchanged."
+}

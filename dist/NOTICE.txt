@@ -36,3 +36,10 @@ fast loading without changing the depicted project.
 
 Category artwork: generated for Bitbobbin as illustrations. These are labelled
 as category artwork and are not presented as actual product screenshots.
+
+Bitbobbin editions 0.4.0
+27 separate packages include their own NOTICE, upstream licence and README.
+Browser engines: SVG.js (MIT), Anime.js (MIT), Lottie Web (MIT), Three.js (MIT).
+Skills source: scoped MIT and Apache 2.0, plus nested notices.
+FFmpeg is a separate installation and is not bundled.
+See editions.json and licence-audit.json for provenance and scope.

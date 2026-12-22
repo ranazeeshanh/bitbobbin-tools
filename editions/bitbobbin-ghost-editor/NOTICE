@@ -1,0 +1,9 @@
+Bitbobbin Ghost Editor 0.1.0
+Bitbobbin adds the routing skill, project workflow and packaging.
+Original source: https://github.com/kurbaitaev/ghost-editor
+Pinned commit: daff16f62155f4d21877700dcc69c5b0bfb5a48f
+Upstream licence: MIT
+Original files in upstream/ are preserved. See UPSTREAM-LICENSE.txt and nested notices.
+No upstream endorsement is claimed.
+
+Bitbobbin adds paths.py and installation path adapters in its own router and README. Upstream files remain unchanged.

@@ -1,0 +1,15 @@
+{
+  "source_repo": "ychoi-kr/claude-ffmpeg-skill",
+  "commit": "b88cb5ce08337ab55c66c67674100b8de29cf232",
+  "licence": "MIT",
+  "licence_url": "https://github.com/ychoi-kr/claude-ffmpeg-skill/blob/b88cb5ce08337ab55c66c67674100b8de29cf232/LICENSE",
+  "archive_url": "https://codeload.github.com/ychoi-kr/claude-ffmpeg-skill/tar.gz/b88cb5ce08337ab55c66c67674100b8de29cf232",
+  "licence_text_sha256": "51ab4825620bd69b26cad6a88b8a9d1af6f0014ca97c6945cdcc8fd5845ee9cd",
+  "catalog_id": "claude-ffmpeg-skill",
+  "skill_paths": [
+    "SKILL.md"
+  ],
+  "files": 5,
+  "scope": "Licensed skill source with a Bitbobbin router. No external runtimes bundled.",
+  "changes": "Added Bitbobbin routing and project workflow. Upstream source retained unchanged."
+}

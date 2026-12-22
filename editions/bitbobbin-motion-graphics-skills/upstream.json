@@ -1,0 +1,29 @@
+{
+  "source_repo": "charlie947/motion-graphics-skills",
+  "commit": "229022ebca76972e119e36ada23a1648d51665ab",
+  "licence": "MIT",
+  "licence_url": "https://github.com/charlie947/motion-graphics-skills/blob/229022ebca76972e119e36ada23a1648d51665ab/LICENSE",
+  "archive_url": "https://codeload.github.com/charlie947/motion-graphics-skills/tar.gz/229022ebca76972e119e36ada23a1648d51665ab",
+  "licence_text_sha256": "ed17713237d18555a34c208bf0cb1ce347faa937731d509e265ce91be660e218",
+  "catalog_id": "motion-graphics-skills",
+  "skill_paths": [
+    "skills/animated-chart/SKILL.md",
+    "skills/apple-launch-film/SKILL.md",
+    "skills/brand-intake/SKILL.md",
+    "skills/launch-video/SKILL.md",
+    "skills/loop-cover/SKILL.md",
+    "skills/milestone-reveal/SKILL.md",
+    "skills/model-showdown/SKILL.md",
+    "skills/motion-brief-writer/SKILL.md",
+    "skills/motion-effects/SKILL.md",
+    "skills/motion-prompt-writer/SKILL.md",
+    "skills/newsletter-promo/SKILL.md",
+    "skills/reel-export/SKILL.md",
+    "skills/reference-to-motion/SKILL.md",
+    "skills/title-sequence-3d/SKILL.md",
+    "skills/vox-explainer/SKILL.md"
+  ],
+  "files": 26,
+  "scope": "Licensed skill source with a Bitbobbin router. No external runtimes bundled.",
+  "changes": "Added Bitbobbin routing and project workflow. Upstream source retained unchanged."
+}

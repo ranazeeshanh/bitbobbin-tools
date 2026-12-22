@@ -1,0 +1,17 @@
+{
+  "source_repo": "oil-oil/oil-ui",
+  "commit": "456e6cf29db8a19c5d709aaedd8f11e5b03448c0",
+  "licence": "MIT",
+  "licence_url": "https://github.com/oil-oil/oil-ui/blob/456e6cf29db8a19c5d709aaedd8f11e5b03448c0/LICENSE",
+  "archive_url": "https://codeload.github.com/oil-oil/oil-ui/tar.gz/456e6cf29db8a19c5d709aaedd8f11e5b03448c0",
+  "licence_text_sha256": "d44a3ca218007a85d3be41a0b76553d746e42336c7a63c6c6687d2619199c3c4",
+  "catalog_id": "oil-ui",
+  "skill_paths": [
+    "SKILL.md",
+    "skills/oil-motion-effect/SKILL.md",
+    "skills/oil-ux/SKILL.md"
+  ],
+  "files": 82,
+  "scope": "Licensed skill source with a Bitbobbin router. No external runtimes bundled.",
+  "changes": "Added Bitbobbin routing and project workflow. Upstream source retained unchanged."
+}

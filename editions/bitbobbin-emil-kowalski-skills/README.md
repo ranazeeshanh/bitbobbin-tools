@@ -1,0 +1,21 @@
+# Bitbobbin Emil Kowalski skills
+
+A downloadable Bitbobbin project skill bundle based on `emilkowalski/skills` at `82d613b20ae1ef6e8c1951232d8f8edabf784f95`.
+
+## Use
+
+Unzip the archive. Place this entire `bitbobbin-emil-kowalski-skills` folder inside your coding agent's project skill directory, or ask your agent to read its `SKILL.md`. The Bitbobbin entry skill routes to the original guides and keeps their relative resources intact. Check your agent's installation instructions; downloading this ZIP does not install a personal skill.
+
+## Included
+
+23 original skill guides, their selected resources, a Bitbobbin router and workflow, pinned source information, and original licence files. The upstream files are unchanged.
+
+## Verification
+
+Source revision, archive structure, entry points and licence inclusion are checked. The upstream scripts and every external runtime have not been executed. Review a guide's requirements before using it.
+
+
+
+## Licence
+
+Bitbobbin additions: MIT. Upstream: MIT, with nested licences preserved. Keep `NOTICE`, `UPSTREAM-LICENSE.txt` and all scoped notices in redistributed copies. Third party dependencies and paid services have separate terms.

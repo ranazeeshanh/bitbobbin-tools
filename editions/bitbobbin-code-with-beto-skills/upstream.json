@@ -1,0 +1,24 @@
+{
+  "source_repo": "Code-with-Beto/skills",
+  "commit": "246e0c74d8e5752987cf84f3f54b7c92a40f2218",
+  "licence": "MIT",
+  "licence_url": "https://github.com/Code-with-Beto/skills/blob/246e0c74d8e5752987cf84f3f54b7c92a40f2218/LICENSE",
+  "archive_url": "https://codeload.github.com/Code-with-Beto/skills/tar.gz/246e0c74d8e5752987cf84f3f54b7c92a40f2218",
+  "licence_text_sha256": "be07f83eb89808be3db6bd134568c44af94595a0ceadad76b240371497d1714b",
+  "catalog_id": "code-with-beto-skills",
+  "skill_paths": [
+    "plugins/code-with-beto/skills/app-icon/SKILL.md",
+    "plugins/code-with-beto/skills/cwb-ai-image-flow/SKILL.md",
+    "plugins/code-with-beto/skills/cwb-app-launch/SKILL.md",
+    "plugins/code-with-beto/skills/cwb-local-first/SKILL.md",
+    "plugins/code-with-beto/skills/cwb-mobile-ui/SKILL.md",
+    "plugins/code-with-beto/skills/cwb-monetization/SKILL.md",
+    "plugins/code-with-beto/skills/cwb-onboarding/SKILL.md",
+    "plugins/code-with-beto/skills/cwb-ship-coach/SKILL.md",
+    "plugins/code-with-beto/skills/local-build/SKILL.md",
+    "plugins/code-with-beto/skills/theming/SKILL.md"
+  ],
+  "files": 12,
+  "scope": "Licensed skill source with a Bitbobbin router. No external runtimes bundled.",
+  "changes": "Added Bitbobbin routing and project workflow. Upstream source retained unchanged."
+}

@@ -1,0 +1,24 @@
+{
+  "source_repo": "iart-ai/motion-skills",
+  "commit": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+  "licence": "MIT",
+  "licence_url": "https://github.com/iart-ai/motion-skills/blob/eaa73411fc299ef205c89ada88f0d74f018378d1/LICENSE",
+  "archive_url": "https://codeload.github.com/iart-ai/motion-skills/tar.gz/eaa73411fc299ef205c89ada88f0d74f018378d1",
+  "licence_text_sha256": "33d6cd35a20903b5e968a76a1e584a7aeae2c83e3e58ea58ecc50b889b83e668",
+  "catalog_id": "motion-skills",
+  "skill_paths": [
+    "skills/animated-infographic/SKILL.md",
+    "skills/animation-principles/SKILL.md",
+    "skills/chart-animation/SKILL.md",
+    "skills/explainer-video/SKILL.md",
+    "skills/javascript-animation/SKILL.md",
+    "skills/lower-thirds/SKILL.md",
+    "skills/motion-art-direction/SKILL.md",
+    "skills/remotion-video/SKILL.md",
+    "skills/repo-launch-video/SKILL.md",
+    "skills/talking-head-b-roll/SKILL.md"
+  ],
+  "files": 74,
+  "scope": "Licensed skill source with a Bitbobbin router. No external runtimes bundled.",
+  "changes": "Added Bitbobbin routing and project workflow. Upstream source retained unchanged."
+}

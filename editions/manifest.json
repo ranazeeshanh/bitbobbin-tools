@@ -1,0 +1,501 @@
+{
+  "version": "0.4.0",
+  "released": "2026-12-22",
+  "editions": [
+    {
+      "id": "bitbobbin-ui-review",
+      "name": "Bitbobbin UI Review",
+      "catalogIds": [
+        "unslop-anything"
+      ],
+      "version": "0.1.0",
+      "kind": "cli",
+      "description": "Review interface source and create a readable local HTML report.",
+      "requirements": "Node.js 18 or newer.",
+      "verification": "Five automated edition tests passed. Sample report generated.",
+      "upstream": "Erkam Yaman / Unslop Anything",
+      "licence": "MIT",
+      "folder": "bitbobbin-ui-review",
+      "archive": "Bitbobbin_UI_Review_0.1.0_Source.zip"
+    },
+    {
+      "id": "bitbobbin-vector-studio",
+      "name": "Bitbobbin Vector Studio",
+      "catalogIds": [
+        "svg-js"
+      ],
+      "version": "0.1.0",
+      "kind": "browser",
+      "description": "Create shapes and text, edit layers, undo changes and export SVG graphics.",
+      "requirements": "A modern browser. Works locally after download.",
+      "verification": "Validation tests passed. Browser editing, undo, redo and SVG download checked.",
+      "upstream": "SVG.js 3.2.12",
+      "licence": "MIT",
+      "folder": "bitbobbin-vector-studio",
+      "archive": "bitbobbin-vector-studio-0.1.0.zip"
+    },
+    {
+      "id": "bitbobbin-motion-studio",
+      "name": "Bitbobbin Motion Studio",
+      "catalogIds": [
+        "anime-js"
+      ],
+      "version": "0.1.0",
+      "kind": "browser",
+      "description": "Tune animation presets and export reusable settings or CSS.",
+      "requirements": "A modern browser. Works locally after download.",
+      "verification": "Validation tests passed. Browser presets, playback and CSS download checked.",
+      "upstream": "Anime.js 5.1.0",
+      "licence": "MIT",
+      "folder": "bitbobbin-motion-studio",
+      "archive": "bitbobbin-motion-studio-0.1.0.zip"
+    },
+    {
+      "id": "bitbobbin-lottie-player",
+      "name": "Bitbobbin Lottie Player",
+      "catalogIds": [
+        "lottie"
+      ],
+      "version": "0.1.0",
+      "kind": "browser",
+      "description": "Preview vector Lottie animations, scrub frames and export a still SVG.",
+      "requirements": "A modern browser. Vector JSON only; no fonts, expressions or external media.",
+      "verification": "Validation tests passed. Sample playback, scrubbing and SVG download checked.",
+      "upstream": "Lottie Web 5.13.0",
+      "licence": "MIT",
+      "folder": "bitbobbin-lottie-player",
+      "archive": "bitbobbin-lottie-player-0.1.0.zip"
+    },
+    {
+      "id": "bitbobbin-3d-studio",
+      "name": "Bitbobbin 3D Studio",
+      "catalogIds": [
+        "three-js"
+      ],
+      "version": "0.1.0",
+      "kind": "browser",
+      "description": "Shape and style 3D objects. Export PNG images, STL geometry and settings.",
+      "requirements": "A modern browser with WebGL. STL is geometry only.",
+      "verification": "WebGL rendering, shape changes, scale, PNG and STL download checked in Chrome.",
+      "upstream": "Three.js 0.188.0",
+      "licence": "MIT",
+      "folder": "bitbobbin-3d-studio",
+      "archive": "bitbobbin-3d-studio-0.1.0.zip"
+    },
+    {
+      "id": "bitbobbin-video-compressor",
+      "name": "Bitbobbin Video Compressor",
+      "catalogIds": [
+        "ffmpeg"
+      ],
+      "version": "0.1.0",
+      "kind": "cli",
+      "description": "Compress a video to MP4 and verify the finished file with a decode check.",
+      "requirements": "Python 3.9 or newer and separately installed FFmpeg with ffprobe and libx264.",
+      "verification": "Real encode, probe and full decode passed. Overwrite protection checked.",
+      "upstream": "Uses a separately installed FFmpeg engine; no FFmpeg binary is bundled.",
+      "licence": "MIT",
+      "folder": "bitbobbin-video-compressor",
+      "archive": "bitbobbin-video-compressor-0.1.0.zip"
+    },
+    {
+      "id": "bitbobbin-interface-design",
+      "name": "Bitbobbin Interface Design",
+      "catalogIds": [
+        "interface-design"
+      ],
+      "version": "0.1.0",
+      "kind": "skills",
+      "licence": "MIT",
+      "description": "A Bitbobbin project skill bundle with 1 original guide, a routing skill and preserved source credits.",
+      "requirements": "A compatible coding agent. External runtimes are separate.",
+      "verification": "Package structure, pinned source and licences checked. Runtime workflows are not all executed.",
+      "upstream": "Dammyjay93/interface-design",
+      "sourceCommit": "2f9be3206855bcb2d1d0af262c8bae25cba6658d",
+      "licenceUrl": "https://github.com/Dammyjay93/interface-design/blob/2f9be3206855bcb2d1d0af262c8bae25cba6658d/LICENSE",
+      "guideCount": 1,
+      "folder": "bitbobbin-interface-design",
+      "archive": "bitbobbin-interface-design-0.1.0.zip"
+    },
+    {
+      "id": "bitbobbin-oil-ui",
+      "name": "Bitbobbin Oil UI",
+      "catalogIds": [
+        "oil-ui"
+      ],
+      "version": "0.1.0",
+      "kind": "skills",
+      "licence": "MIT",
+      "description": "A Bitbobbin project skill bundle with 3 original guides, a routing skill and preserved source credits.",
+      "requirements": "A compatible coding agent. External runtimes are separate.",
+      "verification": "Package structure, pinned source and licences checked. Runtime workflows are not all executed.",
+      "upstream": "oil-oil/oil-ui",
+      "sourceCommit": "456e6cf29db8a19c5d709aaedd8f11e5b03448c0",
+      "licenceUrl": "https://github.com/oil-oil/oil-ui/blob/456e6cf29db8a19c5d709aaedd8f11e5b03448c0/LICENSE",
+      "guideCount": 3,
+      "folder": "bitbobbin-oil-ui",
+      "archive": "bitbobbin-oil-ui-0.1.0.zip"
+    },
+    {
+      "id": "bitbobbin-emil-kowalski-skills",
+      "name": "Bitbobbin Emil Kowalski skills",
+      "catalogIds": [
+        "emil-kowalski-skills"
+      ],
+      "version": "0.1.0",
+      "kind": "skills",
+      "licence": "MIT",
+      "description": "A Bitbobbin project skill bundle with 23 original guides, a routing skill and preserved source credits.",
+      "requirements": "A compatible coding agent. External runtimes are separate.",
+      "verification": "Package structure, pinned source and licences checked. Runtime workflows are not all executed.",
+      "upstream": "emilkowalski/skills",
+      "sourceCommit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "licenceUrl": "https://github.com/emilkowalski/skills/blob/82d613b20ae1ef6e8c1951232d8f8edabf784f95/LICENSE",
+      "guideCount": 23,
+      "folder": "bitbobbin-emil-kowalski-skills",
+      "archive": "bitbobbin-emil-kowalski-skills-0.1.0.zip"
+    },
+    {
+      "id": "bitbobbin-impeccable",
+      "name": "Bitbobbin Impeccable",
+      "catalogIds": [
+        "impeccable"
+      ],
+      "version": "0.1.0",
+      "kind": "skills",
+      "licence": "Apache-2.0",
+      "description": "A Bitbobbin project skill bundle with 1 original guide, a routing skill and preserved source credits.",
+      "requirements": "A compatible coding agent. External runtimes are separate.",
+      "verification": "Package structure, pinned source and licences checked. Runtime workflows are not all executed.",
+      "upstream": "pbakaus/impeccable",
+      "sourceCommit": "863e10a921be9122f24ed11539c09cc093e3e1b6",
+      "licenceUrl": "https://github.com/pbakaus/impeccable/blob/863e10a921be9122f24ed11539c09cc093e3e1b6/LICENSE",
+      "guideCount": 1,
+      "folder": "bitbobbin-impeccable",
+      "archive": "bitbobbin-impeccable-0.1.0.zip"
+    },
+    {
+      "id": "bitbobbin-diagram-design",
+      "name": "Bitbobbin Diagram Design",
+      "catalogIds": [
+        "diagram-design"
+      ],
+      "version": "0.1.0",
+      "kind": "skills",
+      "licence": "MIT",
+      "description": "A Bitbobbin project skill bundle with 1 original guide, a routing skill and preserved source credits.",
+      "requirements": "A compatible coding agent. External runtimes are separate.",
+      "verification": "Package structure, pinned source and licences checked. Runtime workflows are not all executed.",
+      "upstream": "cathrynlavery/diagram-design",
+      "sourceCommit": "70eafe3b5ab4637a3a6fb6a18b5dc1d4f961c3bc",
+      "licenceUrl": "https://github.com/cathrynlavery/diagram-design/blob/70eafe3b5ab4637a3a6fb6a18b5dc1d4f961c3bc/LICENSE",
+      "guideCount": 1,
+      "folder": "bitbobbin-diagram-design",
+      "archive": "bitbobbin-diagram-design-0.1.0.zip"
+    },
+    {
+      "id": "bitbobbin-corey-haines-marketing-skills",
+      "name": "Bitbobbin Marketing Skills",
+      "catalogIds": [
+        "corey-haines-marketing-skills"
+      ],
+      "version": "0.1.0",
+      "kind": "skills",
+      "licence": "MIT",
+      "description": "A Bitbobbin project skill bundle with 53 original guides, a routing skill and preserved source credits.",
+      "requirements": "A compatible coding agent. External runtimes are separate.",
+      "verification": "Package structure, pinned source and licences checked. Runtime workflows are not all executed.",
+      "upstream": "coreyhaines31/marketingskills",
+      "sourceCommit": "52e78c716af775e50b80f72025413872aa0b09b5",
+      "licenceUrl": "https://github.com/coreyhaines31/marketingskills/blob/52e78c716af775e50b80f72025413872aa0b09b5/LICENSE",
+      "guideCount": 53,
+      "folder": "bitbobbin-corey-haines-marketing-skills",
+      "archive": "bitbobbin-corey-haines-marketing-skills-0.1.0.zip"
+    },
+    {
+      "id": "bitbobbin-anthropic-skill-creator",
+      "name": "Bitbobbin Skill Creator",
+      "catalogIds": [
+        "anthropic-skill-creator"
+      ],
+      "version": "0.1.0",
+      "kind": "skills",
+      "licence": "Apache-2.0",
+      "description": "A Bitbobbin project skill bundle with 1 original guide, a routing skill and preserved source credits.",
+      "requirements": "A compatible coding agent. External runtimes are separate.",
+      "verification": "Package structure, pinned source and licences checked. Runtime workflows are not all executed.",
+      "upstream": "anthropics/skills",
+      "sourceCommit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "licenceUrl": "https://github.com/anthropics/skills/blob/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/skill-creator/LICENSE.txt",
+      "guideCount": 1,
+      "folder": "bitbobbin-anthropic-skill-creator",
+      "archive": "bitbobbin-anthropic-skill-creator-0.1.0.zip"
+    },
+    {
+      "id": "bitbobbin-ffmpeg-skill",
+      "name": "Bitbobbin FFmpeg Workflow",
+      "catalogIds": [
+        "ffmpeg-skill"
+      ],
+      "version": "0.1.0",
+      "kind": "skills",
+      "licence": "MIT",
+      "description": "A Bitbobbin project skill bundle with 1 original guide, a routing skill and preserved source credits.",
+      "requirements": "A compatible coding agent. External runtimes are separate.",
+      "verification": "Package structure, pinned source and licences checked. Runtime workflows are not all executed.",
+      "upstream": "kajisho5/ffmpeg-skill",
+      "sourceCommit": "6e452fe4f3f1d15787a02c061e4a7736bf1fa2b6",
+      "licenceUrl": "https://github.com/kajisho5/ffmpeg-skill/blob/6e452fe4f3f1d15787a02c061e4a7736bf1fa2b6/LICENSE",
+      "guideCount": 1,
+      "folder": "bitbobbin-ffmpeg-skill",
+      "archive": "bitbobbin-ffmpeg-skill-0.1.0.zip"
+    },
+    {
+      "id": "bitbobbin-claude-ffmpeg-skill",
+      "name": "Bitbobbin Video Editing Skills",
+      "catalogIds": [
+        "claude-ffmpeg-skill"
+      ],
+      "version": "0.1.0",
+      "kind": "skills",
+      "licence": "MIT",
+      "description": "A Bitbobbin project skill bundle with 1 original guide, a routing skill and preserved source credits.",
+      "requirements": "A compatible coding agent. External runtimes are separate.",
+      "verification": "Package structure, pinned source and licences checked. Runtime workflows are not all executed.",
+      "upstream": "ychoi-kr/claude-ffmpeg-skill",
+      "sourceCommit": "b88cb5ce08337ab55c66c67674100b8de29cf232",
+      "licenceUrl": "https://github.com/ychoi-kr/claude-ffmpeg-skill/blob/b88cb5ce08337ab55c66c67674100b8de29cf232/LICENSE",
+      "guideCount": 1,
+      "folder": "bitbobbin-claude-ffmpeg-skill",
+      "archive": "bitbobbin-claude-ffmpeg-skill-0.1.0.zip"
+    },
+    {
+      "id": "bitbobbin-claude-shorts",
+      "name": "Bitbobbin Shorts Skills",
+      "catalogIds": [
+        "claude-shorts"
+      ],
+      "version": "0.1.0",
+      "kind": "skills",
+      "licence": "MIT",
+      "description": "A Bitbobbin project skill bundle with 1 original guide, a routing skill and preserved source credits.",
+      "requirements": "A compatible coding agent. External runtimes are separate.",
+      "verification": "Package structure, pinned source and licences checked. Runtime workflows are not all executed.",
+      "upstream": "AgriciDaniel/claude-shorts",
+      "sourceCommit": "a369fad9d84287edbb8fa3ab515f268e770f683b",
+      "licenceUrl": "https://github.com/AgriciDaniel/claude-shorts/blob/a369fad9d84287edbb8fa3ab515f268e770f683b/LICENSE",
+      "guideCount": 1,
+      "folder": "bitbobbin-claude-shorts",
+      "archive": "bitbobbin-claude-shorts-0.1.0.zip"
+    },
+    {
+      "id": "bitbobbin-ghost-editor",
+      "name": "Bitbobbin Ghost Editor",
+      "catalogIds": [
+        "ghost-editor"
+      ],
+      "version": "0.1.0",
+      "kind": "skills",
+      "licence": "MIT",
+      "description": "A Bitbobbin project skill bundle with 2 original guides, a routing skill and preserved source credits.",
+      "requirements": "A compatible coding agent. External runtimes are separate.",
+      "verification": "Package structure, pinned source and licences checked. Runtime workflows are not all executed.",
+      "upstream": "kurbaitaev/ghost-editor",
+      "sourceCommit": "daff16f62155f4d21877700dcc69c5b0bfb5a48f",
+      "licenceUrl": "https://github.com/kurbaitaev/ghost-editor/blob/daff16f62155f4d21877700dcc69c5b0bfb5a48f/LICENSE",
+      "guideCount": 2,
+      "folder": "bitbobbin-ghost-editor",
+      "archive": "bitbobbin-ghost-editor-0.1.0.zip"
+    },
+    {
+      "id": "bitbobbin-motion-skills",
+      "name": "Bitbobbin motion-skills",
+      "catalogIds": [
+        "motion-skills"
+      ],
+      "version": "0.1.0",
+      "kind": "skills",
+      "licence": "MIT",
+      "description": "A Bitbobbin project skill bundle with 10 original guides, a routing skill and preserved source credits.",
+      "requirements": "A compatible coding agent. External runtimes are separate.",
+      "verification": "Package structure, pinned source and licences checked. Runtime workflows are not all executed.",
+      "upstream": "iart-ai/motion-skills",
+      "sourceCommit": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+      "licenceUrl": "https://github.com/iart-ai/motion-skills/blob/eaa73411fc299ef205c89ada88f0d74f018378d1/LICENSE",
+      "guideCount": 10,
+      "folder": "bitbobbin-motion-skills",
+      "archive": "bitbobbin-motion-skills-0.1.0.zip"
+    },
+    {
+      "id": "bitbobbin-motion-graphics-skills",
+      "name": "Bitbobbin motion-graphics-skills",
+      "catalogIds": [
+        "motion-graphics-skills"
+      ],
+      "version": "0.1.0",
+      "kind": "skills",
+      "licence": "MIT",
+      "description": "A Bitbobbin project skill bundle with 15 original guides, a routing skill and preserved source credits.",
+      "requirements": "A compatible coding agent. External runtimes are separate.",
+      "verification": "Package structure, pinned source and licences checked. Runtime workflows are not all executed.",
+      "upstream": "charlie947/motion-graphics-skills",
+      "sourceCommit": "229022ebca76972e119e36ada23a1648d51665ab",
+      "licenceUrl": "https://github.com/charlie947/motion-graphics-skills/blob/229022ebca76972e119e36ada23a1648d51665ab/LICENSE",
+      "guideCount": 15,
+      "folder": "bitbobbin-motion-graphics-skills",
+      "archive": "bitbobbin-motion-graphics-skills-0.1.0.zip"
+    },
+    {
+      "id": "bitbobbin-barty-bart-motion-graphics",
+      "name": "Bitbobbin Barty-Bart motion graphics",
+      "catalogIds": [
+        "barty-bart-motion-graphics"
+      ],
+      "version": "0.1.0",
+      "kind": "skills",
+      "licence": "MIT",
+      "description": "A Bitbobbin project skill bundle with 6 original guides, a routing skill and preserved source credits.",
+      "requirements": "A compatible coding agent. External runtimes are separate.",
+      "verification": "Package structure, pinned source and licences checked. Runtime workflows are not all executed.",
+      "upstream": "Barty-Bart/motion-graphics",
+      "sourceCommit": "3d83d987d658601d8a1269eb691622bdcd427335",
+      "licenceUrl": "https://github.com/Barty-Bart/motion-graphics/blob/3d83d987d658601d8a1269eb691622bdcd427335/LICENSE",
+      "guideCount": 6,
+      "folder": "bitbobbin-barty-bart-motion-graphics",
+      "archive": "bitbobbin-barty-bart-motion-graphics-0.1.0.zip"
+    },
+    {
+      "id": "bitbobbin-threejs-skills",
+      "name": "Bitbobbin Three.js Skills",
+      "catalogIds": [
+        "threejs-skills"
+      ],
+      "version": "0.1.0",
+      "kind": "skills",
+      "licence": "MIT",
+      "description": "A Bitbobbin project skill bundle with 18 original guides, a routing skill and preserved source credits.",
+      "requirements": "A compatible coding agent. External runtimes are separate.",
+      "verification": "Package structure, pinned source and licences checked. Runtime workflows are not all executed.",
+      "upstream": "CloudAI-X/threejs-skills",
+      "sourceCommit": "208aaaf983468db1eb9d110ad3cb53afbd0039eb",
+      "licenceUrl": "https://github.com/CloudAI-X/threejs-skills/blob/208aaaf983468db1eb9d110ad3cb53afbd0039eb/LICENSE",
+      "guideCount": 18,
+      "folder": "bitbobbin-threejs-skills",
+      "archive": "bitbobbin-threejs-skills-0.1.0.zip"
+    },
+    {
+      "id": "bitbobbin-three-js-claude-skill-package",
+      "name": "Bitbobbin Three.js Development Skills",
+      "catalogIds": [
+        "three-js-claude-skill-package"
+      ],
+      "version": "0.1.0",
+      "kind": "skills",
+      "licence": "MIT",
+      "description": "A Bitbobbin project skill bundle with 24 original guides, a routing skill and preserved source credits.",
+      "requirements": "A compatible coding agent. External runtimes are separate.",
+      "verification": "Package structure, pinned source and licences checked. Runtime workflows are not all executed.",
+      "upstream": "Impertio-Studio/Three.js-Claude-Skill-Package",
+      "sourceCommit": "6c190f0db95d6e4b77d7843d181c6d3325c09d0e",
+      "licenceUrl": "https://github.com/Impertio-Studio/Three.js-Claude-Skill-Package/blob/6c190f0db95d6e4b77d7843d181c6d3325c09d0e/LICENSE",
+      "guideCount": 24,
+      "folder": "bitbobbin-three-js-claude-skill-package",
+      "archive": "bitbobbin-three-js-claude-skill-package-0.1.0.zip"
+    },
+    {
+      "id": "bitbobbin-code-with-beto-skills",
+      "name": "Bitbobbin Code with Beto skills",
+      "catalogIds": [
+        "code-with-beto-skills"
+      ],
+      "version": "0.1.0",
+      "kind": "skills",
+      "licence": "MIT",
+      "description": "A Bitbobbin project skill bundle with 10 original guides, a routing skill and preserved source credits.",
+      "requirements": "A compatible coding agent. External runtimes are separate.",
+      "verification": "Package structure, pinned source and licences checked. Runtime workflows are not all executed.",
+      "upstream": "Code-with-Beto/skills",
+      "sourceCommit": "246e0c74d8e5752987cf84f3f54b7c92a40f2218",
+      "licenceUrl": "https://github.com/Code-with-Beto/skills/blob/246e0c74d8e5752987cf84f3f54b7c92a40f2218/LICENSE",
+      "guideCount": 10,
+      "folder": "bitbobbin-code-with-beto-skills",
+      "archive": "bitbobbin-code-with-beto-skills-0.1.0.zip"
+    },
+    {
+      "id": "bitbobbin-aso-skills",
+      "name": "Bitbobbin ASO skills",
+      "catalogIds": [
+        "aso-skills"
+      ],
+      "version": "0.1.0",
+      "kind": "skills",
+      "licence": "MIT",
+      "description": "A Bitbobbin project skill bundle with 40 original guides, a routing skill and preserved source credits.",
+      "requirements": "A compatible coding agent. External runtimes are separate.",
+      "verification": "Package structure, pinned source and licences checked. Runtime workflows are not all executed.",
+      "upstream": "appeeky/aso-skills",
+      "sourceCommit": "ed3ede48e242866a85b9bb88c5bcdb1771cbc655",
+      "licenceUrl": "https://github.com/appeeky/aso-skills/blob/ed3ede48e242866a85b9bb88c5bcdb1771cbc655/LICENSE",
+      "guideCount": 40,
+      "folder": "bitbobbin-aso-skills",
+      "archive": "bitbobbin-aso-skills-0.1.0.zip"
+    },
+    {
+      "id": "bitbobbin-swiftui-agent-skill",
+      "name": "Bitbobbin SwiftUI Agent Skill",
+      "catalogIds": [
+        "swiftui-agent-skill"
+      ],
+      "version": "0.1.0",
+      "kind": "skills",
+      "licence": "MIT",
+      "description": "A Bitbobbin project skill bundle with 1 original guide, a routing skill and preserved source credits.",
+      "requirements": "A compatible coding agent. External runtimes are separate.",
+      "verification": "Package structure, pinned source and licences checked. Runtime workflows are not all executed.",
+      "upstream": "twostraws/SwiftUI-Agent-Skill",
+      "sourceCommit": "f2920b63995263f57b3e198674e89a602efba6d2",
+      "licenceUrl": "https://github.com/twostraws/SwiftUI-Agent-Skill/blob/f2920b63995263f57b3e198674e89a602efba6d2/LICENSE",
+      "guideCount": 1,
+      "folder": "bitbobbin-swiftui-agent-skill",
+      "archive": "bitbobbin-swiftui-agent-skill-0.1.0.zip"
+    },
+    {
+      "id": "bitbobbin-expo-skills",
+      "name": "Bitbobbin Expo skills",
+      "catalogIds": [
+        "expo-skills"
+      ],
+      "version": "0.1.0",
+      "kind": "skills",
+      "licence": "MIT",
+      "description": "A Bitbobbin project skill bundle with 25 original guides, a routing skill and preserved source credits.",
+      "requirements": "A compatible coding agent. External runtimes are separate.",
+      "verification": "Package structure, pinned source and licences checked. Runtime workflows are not all executed.",
+      "upstream": "expo/skills",
+      "sourceCommit": "759923e0f388dbdab41d014a47fbf87a74bf6621",
+      "licenceUrl": "https://github.com/expo/skills/blob/759923e0f388dbdab41d014a47fbf87a74bf6621/LICENSE",
+      "guideCount": 25,
+      "folder": "bitbobbin-expo-skills",
+      "archive": "bitbobbin-expo-skills-0.1.0.zip"
+    },
+    {
+      "id": "bitbobbin-android-skills",
+      "name": "Bitbobbin Android skills",
+      "catalogIds": [
+        "android-skills"
+      ],
+      "version": "0.1.0",
+      "kind": "skills",
+      "licence": "Apache-2.0",
+      "description": "A Bitbobbin project skill bundle with 44 original guides, a routing skill and preserved source credits.",
+      "requirements": "A compatible coding agent. External runtimes are separate.",
+      "verification": "Package structure, pinned source and licences checked. Runtime workflows are not all executed.",
+      "upstream": "android/skills",
+      "sourceCommit": "8e780adf75c24cefcd8d0f239c4b9cd0a4227724",
+      "licenceUrl": "https://github.com/android/skills/blob/8e780adf75c24cefcd8d0f239c4b9cd0a4227724/LICENSE.txt",
+      "guideCount": 44,
+      "folder": "bitbobbin-android-skills",
+      "archive": "bitbobbin-android-skills-0.1.0.zip"
+    }
+  ]
+}

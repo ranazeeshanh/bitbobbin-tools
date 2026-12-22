@@ -1,0 +1,17 @@
+{
+  "ghost-editor": {
+    "root": "upstream",
+    "variable": "S",
+    "instructions": "Resolve S to the absolute upstream/ directory inside this Bitbobbin bundle. Replace every ~/.claude/skills/ghost-editor reference in the preserved guide with that resolved directory. Skip the original automatic update check and updater: this is a pinned Bitbobbin release. Keep output P in the user's separate project directory."
+  },
+  "claude-shorts": {
+    "root": "upstream",
+    "variable": "SHORTS_ROOT",
+    "instructions": "Set SHORTS_ROOT to the absolute upstream/ directory inside this Bitbobbin bundle. Skip the upstream Pre-Flight discovery loop, because it would overwrite this path with an old installation or an unrelated working directory. Keep SHORTS_TMP separate from the bundle. Check and select an existing compatible Python environment; the legacy home-directory virtual environments are optional examples, not installed dependencies."
+  },
+  "impeccable": {
+    "root": "upstream/plugin/skills/impeccable",
+    "variable": "CLAUDE_SKILL_DIR",
+    "instructions": "For commands from the original guide, explicitly bind CLAUDE_SKILL_DIR to the absolute upstream/plugin/skills/impeccable/ directory inside this bundle, rather than the outer Bitbobbin router directory. Use that same base when replacing skill-base-dir placeholders. Preserve the user's working directory. The launcher may require an external runtime; if unavailable, use the original guide's documented direct-reading fallback. Do not update this pinned source automatically."
+  }
+}

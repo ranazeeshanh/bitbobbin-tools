@@ -5,11 +5,10 @@ A searchable directory of creative, development and business tools, branded for 
 ## Run locally
 
 ```sh
-python3 scripts/package-releases.py
 python3 -m http.server 4333 --bind 127.0.0.1 --directory dist
 ```
 
-Open http://127.0.0.1:4333. No npm installation or framework build is required. The packaging command creates the source download links locally.
+Open http://127.0.0.1:4333. No npm installation or framework build is required. The directory source ZIP contains the catalogue website. Edition ZIPs are separate downloads. Clone the full GitHub repository and run `python3 scripts/package-releases.py` to regenerate every download from source.
 
 ## Update the catalogue
 
@@ -29,7 +28,18 @@ Hosting configuration is in `.openai/hosting.json`. Site identity is excluded fr
 
 ## Bitbobbin editions
 
-The first release is `editions/bitbobbin-ui-review`. It is an MIT licensed detector derivative with original upstream credits and Bitbobbin HTML reporting. See its README and NOTICE for scope. Run `node --test editions/bitbobbin-ui-review/test/*.test.mjs` and `python3 scripts/package-releases.py` to build the downloadable source archives.
+There are 27 edition packages in `editions/manifest.json`: six tools and 21 Skills bundles. Four browser apps run locally by opening their `index.html`, with no CDN or account. UI Review requires Node.js. Video Compressor requires Python and a separately installed FFmpeg. Skills bundles contain guidance and source resources; external runtimes are separate.
+
+Every edition has a README, licence, credits and source provenance. The full repository contains all edition source. See `RELEASE_NOTES.md` for checks and scope. `dist/licence-audit.json` distinguishes reviewed source licences from actual releases.
+
+```sh
+node --test tests/core.test.mjs tests/editions.test.cjs editions/bitbobbin-ui-review/test/*.test.mjs
+python3 -m unittest discover -s tests -p 'test_compressor.py'
+python3 scripts/package-releases.py
+python3 -m unittest discover -s tests -p 'test_packages.py'
+```
+
+The Skill snapshot builder accepts `--sources` pointing to a previously verified snapshot directory with `manifest.json`. Normal users do not need to rerun it: the pinned source is included in the full repository and individual edition ZIPs.
 
 ## Contributing
 

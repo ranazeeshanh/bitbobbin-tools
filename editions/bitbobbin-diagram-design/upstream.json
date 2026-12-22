@@ -1,0 +1,15 @@
+{
+  "source_repo": "cathrynlavery/diagram-design",
+  "commit": "70eafe3b5ab4637a3a6fb6a18b5dc1d4f961c3bc",
+  "licence": "MIT",
+  "licence_url": "https://github.com/cathrynlavery/diagram-design/blob/70eafe3b5ab4637a3a6fb6a18b5dc1d4f961c3bc/LICENSE",
+  "archive_url": "https://codeload.github.com/cathrynlavery/diagram-design/tar.gz/70eafe3b5ab4637a3a6fb6a18b5dc1d4f961c3bc",
+  "licence_text_sha256": "bb7e12e91fecef43024111123ff784cec6c485585561d8b552557c0173b3ed29",
+  "catalog_id": "diagram-design",
+  "skill_paths": [
+    "skills/diagram-design/SKILL.md"
+  ],
+  "files": 648,
+  "scope": "Licensed skill source with a Bitbobbin router. No external runtimes bundled.",
+  "changes": "Added Bitbobbin routing and project workflow. Upstream source retained unchanged."
+}

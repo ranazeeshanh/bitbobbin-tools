@@ -1,0 +1,20 @@
+{
+  "source_repo": "Barty-Bart/motion-graphics",
+  "commit": "3d83d987d658601d8a1269eb691622bdcd427335",
+  "licence": "MIT",
+  "licence_url": "https://github.com/Barty-Bart/motion-graphics/blob/3d83d987d658601d8a1269eb691622bdcd427335/LICENSE",
+  "archive_url": "https://codeload.github.com/Barty-Bart/motion-graphics/tar.gz/3d83d987d658601d8a1269eb691622bdcd427335",
+  "licence_text_sha256": "40a5f89f85b8345b3af943b0e2d28dc7199ff83ddf9d905cded0abcc38431672",
+  "catalog_id": "barty-bart-motion-graphics",
+  "skill_paths": [
+    "skills/explainer-default/SKILL.md",
+    "skills/explainer-engaging/SKILL.md",
+    "skills/explainer-high-energy/SKILL.md",
+    "skills/motion-broll/SKILL.md",
+    "skills/object-separation/SKILL.md",
+    "skills/sound-effects/SKILL.md"
+  ],
+  "files": 152,
+  "scope": "Licensed skill source with a Bitbobbin router. No external runtimes bundled.",
+  "changes": "Added Bitbobbin routing and project workflow. Upstream source retained unchanged."
+}

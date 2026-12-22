@@ -1,0 +1,1 @@
+{"name":"bitbobbin-3d-studio","version":"0.1.0","private":true,"license":"MIT","type":"module","scripts":{"build":"node build.mjs"},"devDependencies":{"esbuild":"0.28.1"}}

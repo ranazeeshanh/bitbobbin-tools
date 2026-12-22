@@ -1,0 +1,32 @@
+{
+  "source_repo": "CloudAI-X/threejs-skills",
+  "commit": "208aaaf983468db1eb9d110ad3cb53afbd0039eb",
+  "licence": "MIT",
+  "licence_url": "https://github.com/CloudAI-X/threejs-skills/blob/208aaaf983468db1eb9d110ad3cb53afbd0039eb/LICENSE",
+  "archive_url": "https://codeload.github.com/CloudAI-X/threejs-skills/tar.gz/208aaaf983468db1eb9d110ad3cb53afbd0039eb",
+  "licence_text_sha256": "d26f12fa1a0e03fd5aa4d3cbf05262a9f1c684672d0864abac78b3bbb12b268c",
+  "catalog_id": "threejs-skills",
+  "skill_paths": [
+    "skills/threejs-animation/SKILL.md",
+    "skills/threejs-asset-pipeline/SKILL.md",
+    "skills/threejs-audio/SKILL.md",
+    "skills/threejs-exporters/SKILL.md",
+    "skills/threejs-fundamentals/SKILL.md",
+    "skills/threejs-geometry/SKILL.md",
+    "skills/threejs-interaction/SKILL.md",
+    "skills/threejs-labels/SKILL.md",
+    "skills/threejs-lighting/SKILL.md",
+    "skills/threejs-loaders/SKILL.md",
+    "skills/threejs-materials/SKILL.md",
+    "skills/threejs-performance/SKILL.md",
+    "skills/threejs-physics/SKILL.md",
+    "skills/threejs-postprocessing/SKILL.md",
+    "skills/threejs-react-three-fiber/SKILL.md",
+    "skills/threejs-shaders/SKILL.md",
+    "skills/threejs-textures/SKILL.md",
+    "skills/threejs-webxr/SKILL.md"
+  ],
+  "files": 20,
+  "scope": "Licensed skill source with a Bitbobbin router. No external runtimes bundled.",
+  "changes": "Added Bitbobbin routing and project workflow. Upstream source retained unchanged."
+}

@@ -1,0 +1,9 @@
+Bitbobbin Impeccable 0.1.0
+Bitbobbin adds the routing skill, project workflow and packaging.
+Original source: https://github.com/pbakaus/impeccable
+Pinned commit: 863e10a921be9122f24ed11539c09cc093e3e1b6
+Upstream licence: Apache-2.0
+Original files in upstream/ are preserved. See UPSTREAM-LICENSE.txt and nested notices.
+No upstream endorsement is claimed.
+Skill includes a launcher for the upstream Impeccable runtime; a branded standalone runtime requires additional build/testing. Keep Apache NOTICE.md.
+Bitbobbin adds paths.py and installation path adapters in its own router and README. Upstream files remain unchanged.

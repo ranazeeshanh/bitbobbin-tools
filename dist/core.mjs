@@ -2,7 +2,7 @@ export const normalize=s=>String(s??'').normalize('NFKD').toLowerCase().replace(
 export function filterTools(tools,state,saved=[]){
  const words=normalize(state.q).split(/\s+/).filter(Boolean);
  return tools.filter(t=>{
-  const hay=normalize([t.name,t.description,t.category,t.licence].join(' '));
+  const hay=normalize([t.name,t.description,t.category,t.licence,t.searchTerms].join(' '));
   return words.every(w=>hay.includes(w))&&(!state.category||t.category===state.category)&&(!state.licence||t.licence===state.licence)&&(!state.saved||saved.includes(t.id))&&(!state.status||(state.status==='tested'?t.tested:state.status==='linked'?!!t.url:!t.url));
  }).sort((a,b)=>state.sort==='name'?a.name.localeCompare(b.name):state.sort==='category'?a.category.localeCompare(b.category)||a.name.localeCompare(b.name):Number(b.featured)-Number(a.featured)||Number(b.tested)-Number(a.tested)||a.name.localeCompare(b.name));
 }

@@ -1,0 +1,11 @@
+{
+  "name": "SVG.js",
+  "package": "@svgdotjs/svg.js",
+  "version": "3.2.12",
+  "repository": "https://github.com/svgdotjs/svg.js",
+  "licence": "MIT",
+  "tarball": "https://registry.npmjs.org/@svgdotjs/svg.js/-/svg.js-3.2.12.tgz",
+  "integrity": "sha512-wrI8oUs6i/T5B0jc4KHEGTuxrDyTRXL00me2FjDLk9x/iLqZNQ5uT0/vipt2hhLjnuu9XQo8jTxsImFZQSsbQg==",
+  "gitHead": null,
+  "changes": "Original engine preserved. Bitbobbin adds the local application, controls, exports and branding."
+}

@@ -1,0 +1,16 @@
+{
+  "source_repo": "kurbaitaev/ghost-editor",
+  "commit": "daff16f62155f4d21877700dcc69c5b0bfb5a48f",
+  "licence": "MIT",
+  "licence_url": "https://github.com/kurbaitaev/ghost-editor/blob/daff16f62155f4d21877700dcc69c5b0bfb5a48f/LICENSE",
+  "archive_url": "https://codeload.github.com/kurbaitaev/ghost-editor/tar.gz/daff16f62155f4d21877700dcc69c5b0bfb5a48f",
+  "licence_text_sha256": "e9c8e07f19177f65e4e35cc16ee2debbfea31833b0a256aa64d765a03869807d",
+  "catalog_id": "ghost-editor",
+  "skill_paths": [
+    "SKILL.md",
+    "skills/zernio/SKILL.md"
+  ],
+  "files": 388,
+  "scope": "Licensed skill source with a Bitbobbin router. No external runtimes bundled.",
+  "changes": "Added Bitbobbin routing and project workflow. Upstream source retained unchanged."
+}

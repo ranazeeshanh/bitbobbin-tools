@@ -1,0 +1,11 @@
+{
+  "name": "Lottie Web",
+  "package": "lottie-web",
+  "version": "5.13.0",
+  "repository": "https://github.com/airbnb/lottie-web",
+  "licence": "MIT",
+  "tarball": "https://registry.npmjs.org/lottie-web/-/lottie-web-5.13.0.tgz",
+  "integrity": "sha512-+gfBXl6sxXMPe8tKQm7qzLnUy5DUPJPKIyRHwtpCpyUEYjHYRJC/5gjUvdkuO2c3JllrPtHXH5UJJK8LRYl5yQ==",
+  "gitHead": "bede03d25d232826e0c9dca1733d542d8a7754fb",
+  "changes": "Original engine preserved. Bitbobbin adds the local application, controls, exports and branding."
+}
