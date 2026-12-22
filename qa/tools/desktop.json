@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-22",
+  "platform": "macOS Apple silicon",
+  "build": "compiled and ad hoc signature verified",
+  "publicInstallerReady": false,
+  "blocker": "No Developer ID signing identity; not notarized",
+  "checks": [
+    {
+      "name": "Native app launches",
+      "status": "passed"
+    },
+    {
+      "name": "Vector add rectangle",
+      "status": "passed"
+    },
+    {
+      "name": "Native Save dialog exports valid SVG",
+      "status": "passed"
+    },
+    {
+      "name": "3D WebGL visible",
+      "status": "passed"
+    },
+    {
+      "name": "Board script loading",
+      "status": "fixed and passed",
+      "fix": "Bundle engine as IIFE for local file operation"
+    },
+    {
+      "name": "Board native PNG save",
+      "status": "passed"
+    },
+    {
+      "name": "Motion playback and pause",
+      "status": "passed"
+    },
+    {
+      "name": "Tool switching preserves Vector layers and undo",
+      "status": "passed"
+    },
+    {
+      "name": "Lottie playback and frame selection",
+      "status": "passed"
+    },
+    {
+      "name": "Native Lottie SVG export",
+      "status": "passed"
+    },
+    {
+      "name": "Native file picker opens saved Board document",
+      "status": "passed"
+    }
+  ],
+  "limitations": [
+    "Development build only, no Developer ID signing or notarization",
+    "Only Apple silicon macOS build tested",
+    "No Windows or Linux desktop build"
+  ]
+}

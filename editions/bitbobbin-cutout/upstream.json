@@ -1,0 +1,22 @@
+{
+  "package": "rembg",
+  "version": "2.0.95",
+  "licence": "MIT",
+  "source": {
+    "Homepage": "https://github.com/danielgatis/rembg",
+    "Repository": "https://github.com/danielgatis/rembg"
+  },
+  "distributions": [
+    {
+      "filename": "rembg-2.0.95-py3-none-any.whl",
+      "sha256": "6132482296383f4c3ceeb017427e62aa954c69ee4da21846de2276a0d6a176c2",
+      "url": "https://files.pythonhosted.org/packages/1c/b1/0cf2b3c786c5a713c9376c7b4a88434c154d53f6f4242b4859ac6fde47f7/rembg-2.0.95-py3-none-any.whl"
+    },
+    {
+      "filename": "rembg-2.0.95.tar.gz",
+      "sha256": "e0afb62aa82acafd8c96c8b6c823347d1a816174c4b08d711b8ba112148c5cb1",
+      "url": "https://files.pythonhosted.org/packages/cf/5b/086957eafde491805c77a29a069b2185128e23ec65e0e06cf50f4f496032/rembg-2.0.95.tar.gz"
+    }
+  ],
+  "scope": "Bitbobbin application source. Engine and dependencies are installed separately from PyPI; binaries and model weights are not redistributed."
+}

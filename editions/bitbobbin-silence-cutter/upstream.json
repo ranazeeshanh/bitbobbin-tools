@@ -1,0 +1,43 @@
+{
+  "package": "auto-editor",
+  "version": "31.13.0",
+  "licence": "Unlicense",
+  "source": {
+    "Bug Tracker": "https://github.com/WyattBlue/auto-editor/issues",
+    "Homepage": "https://auto-editor.com",
+    "Source Code": "https://github.com/WyattBlue/auto-editor"
+  },
+  "distributions": [
+    {
+      "filename": "auto_editor-31.13.0-py3-none-macosx_14_0_arm64.whl",
+      "sha256": "2d25e0fed73b988a6327e594b778cc92aaabf7d72b0204e89df785515ab7ec8b",
+      "url": "https://files.pythonhosted.org/packages/ce/28/6a3057a0606b59b8e905ecba67d593702d3bd811f29e8b987e1421092908/auto_editor-31.13.0-py3-none-macosx_14_0_arm64.whl"
+    },
+    {
+      "filename": "auto_editor-31.13.0-py3-none-manylinux_2_17_armv7l.manylinux2014_armv7l.musllinux_1_1_armv7l.whl",
+      "sha256": "4deac594e6f944f06c52cbb39e695c28705a5d81e492ae80bd2404472220067b",
+      "url": "https://files.pythonhosted.org/packages/dc/b4/844940ee5504b11de63bb0da7b7ab3197f0591a4962a4ba7ac48fc02a204/auto_editor-31.13.0-py3-none-manylinux_2_17_armv7l.manylinux2014_armv7l.musllinux_1_1_armv7l.whl"
+    },
+    {
+      "filename": "auto_editor-31.13.0-py3-none-manylinux_2_38_x86_64.whl",
+      "sha256": "9c6cd57e6ba1da979672b42508b57252724da3708f73850fcfa2aa407417d257",
+      "url": "https://files.pythonhosted.org/packages/b8/cb/fcc279b864ab77c3d09837554ce20817f6eb552c19787a9e295944f7835d/auto_editor-31.13.0-py3-none-manylinux_2_38_x86_64.whl"
+    },
+    {
+      "filename": "auto_editor-31.13.0-py3-none-manylinux_2_39_aarch64.whl",
+      "sha256": "fa5a6af3abd810751c6f7b3920ae5be04ad922db6d5535d3d221cad09cf05fc0",
+      "url": "https://files.pythonhosted.org/packages/12/f0/ae2408498711addf01f688f8c80452f1f54d66c90d90f42b79cca95cf706/auto_editor-31.13.0-py3-none-manylinux_2_39_aarch64.whl"
+    },
+    {
+      "filename": "auto_editor-31.13.0-py3-none-win_amd64.whl",
+      "sha256": "223b9cada2753362cedd6c4872234ad0141962bbd38c761d98406e8aff64eb46",
+      "url": "https://files.pythonhosted.org/packages/db/08/1aecb6fcf4c68416d9263ffb6d969a736bbd8e0889e8daf0ec65ef5353ff/auto_editor-31.13.0-py3-none-win_amd64.whl"
+    },
+    {
+      "filename": "auto_editor-31.13.0-py3-none-win_arm64.whl",
+      "sha256": "859a6cf920e8cc48b125daf0050e2dcc3795c68802b0c3c4144d2c591c7b52d5",
+      "url": "https://files.pythonhosted.org/packages/bb/27/901936711cb2a97e7db5278bc71926dd2819c9825d8dce8360e4b6d5522b/auto_editor-31.13.0-py3-none-win_arm64.whl"
+    }
+  ],
+  "scope": "Bitbobbin application source. Engine and dependencies are installed separately from PyPI; binaries and model weights are not redistributed."
+}

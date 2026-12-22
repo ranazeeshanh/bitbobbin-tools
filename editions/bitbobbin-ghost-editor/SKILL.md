@@ -25,3 +25,7 @@ Apply these installation adaptations before following the original guide. They o
 Resolve S to the absolute upstream/ directory inside this Bitbobbin bundle. Replace every ~/.claude/skills/ghost-editor reference in the preserved guide with that resolved directory. Skip the original automatic update check and updater: this is a pinned Bitbobbin release. Keep output P in the user's separate project directory.
 
 The bundle includes `paths.py`. Run it with Python 3 or read it to locate the correct base directory after moving or unzipping the bundle. It only prints paths; it does not install dependencies or run upstream code.
+
+## Bitbobbin verification
+
+Read [VERIFICATION.md](VERIFICATION.md) before choosing a workflow. It records tested tasks and known limits. Apply [COMPATIBILITY.md](COMPATIBILITY.md) before the original guide when relevant. Do not treat a static validation or an alternative render as proof that the original runtime passed.

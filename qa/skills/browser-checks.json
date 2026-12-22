@@ -1,0 +1,142 @@
+{
+  "date": "2026-12-22",
+  "browser": "Chrome",
+  "cases": {
+    "interface-design": {
+      "status": "passed",
+      "checks": [
+        "Status update changes counters",
+        "No result search state",
+        "Moss search selects matching enquiry",
+        "Desktop layout inspected"
+      ]
+    },
+    "oil-ui": {
+      "status": "passed",
+      "checks": [
+        "Missing date produces error",
+        "Glazing two guests total PKR 9000",
+        "Confirmation does not submit externally",
+        "Desktop layout inspected"
+      ]
+    },
+    "emil": {
+      "status": "passed",
+      "checks": [
+        "Drawer opens",
+        "Sepia save toast",
+        "Saved radio persists on reopen",
+        "Escape closes and focus returns to Settings",
+        "Desktop layout inspected"
+      ]
+    },
+    "impeccable": {
+      "status": "passed_with_limit",
+      "checks": [
+        "Poetry filter shows one item",
+        "Desktop and 390 by 844 layouts inspected"
+      ],
+      "limitations": [
+        "Native engine unavailable; direct reading fallback only"
+      ]
+    },
+    "threejs": {
+      "status": "passed",
+      "checks": [
+        "WebGL lamp visibly rendered",
+        "Brass selection and turn view action",
+        "PNG download completed"
+      ],
+      "limitations": [
+        "Download file examined separately"
+      ]
+    },
+    "diagram": {
+      "status": "passed",
+      "checks": [
+        "Success and rejection diagram visually inspected",
+        "No clipped labels observed"
+      ]
+    },
+    "motion": {
+      "status": "passed_with_limit",
+      "checks": [
+        "HTML play and pause respond",
+        "Reduced motion shows the finished title",
+        "Title preview visually inspected"
+      ],
+      "limitations": [
+        "Native Remotion browser render blocked; video uses Sharp and FFmpeg alternative"
+      ]
+    },
+    "motion-graphics": {
+      "status": "passed",
+      "checks": [
+        "HTML pause responds",
+        "Reduced motion shows final values",
+        "Chart visually inspected"
+      ]
+    },
+    "barty": {
+      "status": "passed_with_limit",
+      "checks": [
+        "HTML playback responds",
+        "Timeline end shows Done at 5 seconds",
+        "Preview visually inspected"
+      ],
+      "limitations": [
+        "Video rendered with Pillow and FFmpeg; original browser pipeline not executed"
+      ]
+    },
+    "swiftui": {
+      "status": "passed",
+      "checks": [
+        "Native app opens",
+        "Five minute preset selected",
+        "Countdown observed at 4:54",
+        "Pause and reset to 5:00",
+        "Reset disabled at initial state"
+      ],
+      "limitations": [
+        "VoiceOver, dark mode and physical sleep cycle not tested"
+      ]
+    },
+    "threejs-development": {
+      "status": "passed",
+      "checks": [
+        "WebGL scene visibly rendered in Chrome",
+        "Pause, speed, reset and reduced motion work",
+        "Desktop and 390 by 844 layouts inspected"
+      ],
+      "limitations": [
+        "One procedural illustration; no real astronomical model, imported assets or browser matrix"
+      ]
+    },
+    "expo": {
+      "status": "passed",
+      "checks": [
+        "Browser add, blank validation, complete and reopen passed",
+        "Active tab contrast fixed and rechecked",
+        "Desktop and 390 by 844 layouts inspected"
+      ],
+      "limitations": [
+        "Native iOS and Android execution not performed",
+        "Task state intentionally resets on reload",
+        "Generated demo dependency audit records 13 findings; no clean dependency audit claimed"
+      ]
+    },
+    "beto": {
+      "status": "passed",
+      "checks": [
+        "Three pages, Dark selection, display name and final summary checked in Chrome",
+        "Reload preserves name, theme and completed setup",
+        "Desktop and 390 by 844 layouts inspected",
+        "Theme radio checked state fixed and confirmed in accessibility tree"
+      ],
+      "limitations": [
+        "Native iOS and Android builds not executed; full Xcode and Android SDK packages unavailable",
+        "Browser local storage only, no native storage or assistive technology device test"
+      ]
+    }
+  }
+}

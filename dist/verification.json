@@ -1,0 +1,678 @@
+{
+  "date": "2026-12-22",
+  "scope": "One representative practical task per Skills bundle. Static checks cover all included guides and Python or Bash scripts. These results do not certify every guide, runtime, platform or external service.",
+  "cases": [
+    {
+      "id": "bitbobbin-interface-design",
+      "case": "interface-design",
+      "status": "sample_passed",
+      "task": "Build a fictional enquiries dashboard",
+      "checks": [
+        "Status updates change counters",
+        "Search and empty results work",
+        "Desktop interface inspected in Chrome"
+      ],
+      "limitations": [
+        "No backend, production data or screen reader test"
+      ],
+      "evidence": [
+        "README.md"
+      ],
+      "name": "Bitbobbin Interface Design",
+      "guideCount": 1,
+      "sourceCommit": "2f9be3206855bcb2d1d0af262c8bae25cba6658d",
+      "evidenceHashes": [
+        {
+          "file": "README.md",
+          "sha256": "2557323df33ed25bfb9e6af48768518c56b5be1e4121291a42fdb8bc6cc0b979"
+        }
+      ]
+    },
+    {
+      "id": "bitbobbin-oil-ui",
+      "case": "oil-ui",
+      "status": "sample_passed",
+      "task": "Build a local pottery workshop booking demo",
+      "checks": [
+        "13 logic checks",
+        "Missing date validation",
+        "Two Glazing guests total PKR 9000",
+        "Local confirmation and desktop layout inspected"
+      ],
+      "limitations": [
+        "No real booking or payment connection"
+      ],
+      "evidence": [
+        "completion.md",
+        "checks.cjs"
+      ],
+      "name": "Bitbobbin Oil UI",
+      "guideCount": 3,
+      "sourceCommit": "456e6cf29db8a19c5d709aaedd8f11e5b03448c0",
+      "evidenceHashes": [
+        {
+          "file": "completion.md",
+          "sha256": "1739c4c9477b96d6cd6dcb0d8cb87dd34fc8e8309736b8fbda11d64df46b956f"
+        },
+        {
+          "file": "checks.cjs",
+          "sha256": "a437f6e3b979044214aae8f2eedd1a3b02faae1502be66fe62213ddd591b6a0a"
+        }
+      ]
+    },
+    {
+      "id": "bitbobbin-emil-kowalski-skills",
+      "case": "emil",
+      "status": "sample_passed",
+      "task": "Build an accessible settings drawer",
+      "checks": [
+        "DOM simulation checks",
+        "Drawer opens and saves Sepia selection",
+        "Toast appears and saved selection persists on reopen",
+        "Escape closes drawer and returns focus"
+      ],
+      "limitations": [
+        "No complete assistive technology or device matrix"
+      ],
+      "evidence": [
+        "README.md",
+        "check.mjs"
+      ],
+      "name": "Bitbobbin Emil Kowalski skills",
+      "guideCount": 23,
+      "sourceCommit": "82d613b20ae1ef6e8c1951232d8f8edabf784f95",
+      "evidenceHashes": [
+        {
+          "file": "README.md",
+          "sha256": "7c7d6232ab53f7fea54e7470e786907365002014b0ab28de372c2f2f4e719b5b"
+        },
+        {
+          "file": "check.mjs",
+          "sha256": "28be7a7bb6becdad66d32e149c18a8ecd258fd2f30bbf070e40b1961d1a9b159"
+        }
+      ]
+    },
+    {
+      "id": "bitbobbin-impeccable",
+      "case": "impeccable",
+      "status": "partial",
+      "task": "Build a fictional independent bookshop page",
+      "checks": [
+        "HTML, filter logic and source contrast checks",
+        "Poetry filter shows one matching book in Chrome",
+        "Documented direct reading fallback used",
+        "Desktop and 390 by 844 layouts visually inspected"
+      ],
+      "limitations": [
+        "Native engine probe exited 127; engine workflow did not run",
+        "Documented direct reading fallback only; no native engine sidecar or complete accessibility review"
+      ],
+      "evidence": [
+        "RUN_REPORT.md"
+      ],
+      "name": "Bitbobbin Impeccable",
+      "guideCount": 1,
+      "sourceCommit": "863e10a921be9122f24ed11539c09cc093e3e1b6",
+      "evidenceHashes": [
+        {
+          "file": "RUN_REPORT.md",
+          "sha256": "1d264c0349a9785b4054ea5f74b4f312b76c9b8b220b422f5c3b0b03d0ae0000"
+        }
+      ]
+    },
+    {
+      "id": "bitbobbin-diagram-design",
+      "case": "diagram",
+      "status": "sample_passed",
+      "task": "Draw a service request flow with success and rejection paths",
+      "checks": [
+        "Geometry checker reported no findings",
+        "SVG and HTML generated",
+        "Parent visual review found no clipped labels"
+      ],
+      "limitations": [
+        "One diagram, not every layout type"
+      ],
+      "evidence": [
+        "run_report.md",
+        "checks.json"
+      ],
+      "name": "Bitbobbin Diagram Design",
+      "guideCount": 1,
+      "sourceCommit": "70eafe3b5ab4637a3a6fb6a18b5dc1d4f961c3bc",
+      "evidenceHashes": [
+        {
+          "file": "run_report.md",
+          "sha256": "afcbf08277b5052702fb231598d1efca5970f34e5e600ba1f1ab4758f56c0d98"
+        },
+        {
+          "file": "checks.json",
+          "sha256": "972377b37a59d9ab462af773fd26f6cc21524d221e44337e41f620f6ffec5ff9"
+        }
+      ]
+    },
+    {
+      "id": "bitbobbin-corey-haines-marketing-skills",
+      "case": "marketing",
+      "status": "sample_passed",
+      "task": "Create landing copy, an SEO brief, an experiment and a measurement plan",
+      "checks": [
+        "Funnel ratios recomputed as 4%, 20% and 0.8%",
+        "Sample sizes and duration arithmetic checked",
+        "Unsupported product and performance claims marked as unknown"
+      ],
+      "limitations": [
+        "No live keyword demand, analytics event delivery or experiment result",
+        "Only relevant guides used from the 53 guide bundle"
+      ],
+      "evidence": [
+        "completion_report.md",
+        "calculations_and_checks.json"
+      ],
+      "name": "Bitbobbin Marketing Skills",
+      "guideCount": 53,
+      "sourceCommit": "52e78c716af775e50b80f72025413872aa0b09b5",
+      "evidenceHashes": [
+        {
+          "file": "completion_report.md",
+          "sha256": "582b324f1c931f116ed7f5dca4a5f04756ad58812df5ba8484be2252a9f75f79"
+        },
+        {
+          "file": "calculations_and_checks.json",
+          "sha256": "ca13ba4f851b53d4cb8394ffe4b76f0416093db038d723e3957d5cf4e678c795"
+        }
+      ]
+    },
+    {
+      "id": "bitbobbin-anthropic-skill-creator",
+      "case": "skill-creator",
+      "status": "sample_passed",
+      "task": "Create and validate a CSV cleaning skill",
+      "checks": [
+        "22 tests passed",
+        "Missing columns fail without creating output",
+        "Original input remains unchanged",
+        "Generated skill passes the validator"
+      ],
+      "limitations": [
+        "Local project skill only; no personal installation or production use"
+      ],
+      "evidence": [
+        "REPORT.md",
+        "validation_results.json"
+      ],
+      "name": "Bitbobbin Skill Creator",
+      "guideCount": 1,
+      "sourceCommit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "evidenceHashes": [
+        {
+          "file": "REPORT.md",
+          "sha256": "f0a19363019cc91d4798598eacac277be8397920e993a21dd695aa034a2aac83"
+        },
+        {
+          "file": "validation_results.json",
+          "sha256": "21eeea6de95626cb2e9054b4e71649a865f2aadce01f686e46ecd31e3052093f"
+        }
+      ]
+    },
+    {
+      "id": "bitbobbin-ffmpeg-skill",
+      "case": "ffmpeg",
+      "status": "sample_passed",
+      "task": "Generate a clip, GIF and still from a synthetic video",
+      "checks": [
+        "Actual FFmpeg commands completed",
+        "Clip duration and dimensions verified with ffprobe",
+        "All video output fully decoded",
+        "Source checksum preserved"
+      ],
+      "limitations": [
+        "Synthetic local media only; no remote or codec matrix"
+      ],
+      "evidence": [
+        "demo_azbnt29_/report.md",
+        "demo_azbnt29_/verification.json"
+      ],
+      "name": "Bitbobbin FFmpeg Workflow",
+      "guideCount": 1,
+      "sourceCommit": "6e452fe4f3f1d15787a02c061e4a7736bf1fa2b6",
+      "evidenceHashes": [
+        {
+          "file": "demo_azbnt29_/report.md",
+          "sha256": "66e4d893ac776c70c1722c7b5dcf071b5b8398568a5ecb69bcc044bef2470cfc"
+        },
+        {
+          "file": "demo_azbnt29_/verification.json",
+          "sha256": "185db3604a2824ddfec62e00b1b2826feb19996beb2d8910e6a6ce7761a92d96"
+        }
+      ]
+    },
+    {
+      "id": "bitbobbin-claude-ffmpeg-skill",
+      "case": "video-editing",
+      "status": "sample_passed",
+      "task": "Edit a titled four second clip and GIF",
+      "checks": [
+        "17 output checks passed",
+        "Video probe and full decode passed",
+        "Title and fades visually reviewed"
+      ],
+      "limitations": [
+        "Installed FFmpeg lacks drawtext; title graphic created with AppKit"
+      ],
+      "evidence": [
+        "report.md",
+        "checks.json"
+      ],
+      "name": "Bitbobbin Video Editing Skills",
+      "guideCount": 1,
+      "sourceCommit": "b88cb5ce08337ab55c66c67674100b8de29cf232",
+      "evidenceHashes": [
+        {
+          "file": "report.md",
+          "sha256": "b255ea687a6a84b27830c40415e28f97f9ea9b1df8a666bcd5599142849ba309"
+        },
+        {
+          "file": "checks.json",
+          "sha256": "4ec8001ec86ae07f9da03cc071b32fc9d6cda3993672405a9145de0db17e96ba"
+        }
+      ]
+    },
+    {
+      "id": "bitbobbin-claude-shorts",
+      "case": "shorts",
+      "status": "blocked",
+      "task": "Create a six second vertical short with captions",
+      "checks": [
+        "Task local preflight adapter works",
+        "Remotion bundle builds",
+        "Separate FFmpeg alternative produces a decoded 360 by 640 video"
+      ],
+      "limitations": [
+        "Original MediaPipe API incompatible with latest package",
+        "Compatible MediaPipe build hits blocked OpenGL context",
+        "Remotion Chrome launch denied by this environment",
+        "Bundled validation uses paste options incompatible with macOS BSD paste",
+        "Alternative video is not a pass for the native Shorts pipeline"
+      ],
+      "evidence": [
+        "report.md",
+        "checks.json"
+      ],
+      "name": "Bitbobbin Shorts Skills",
+      "guideCount": 1,
+      "sourceCommit": "a369fad9d84287edbb8fa3ab515f268e770f683b",
+      "evidenceHashes": [
+        {
+          "file": "report.md",
+          "sha256": "8a873c3347ac6052029df2c81eacdf27266892db7a14d90a79bba50b1dc0fbdc"
+        },
+        {
+          "file": "checks.json",
+          "sha256": "c58d7493bb2be7d562483799a2bfd6f2ae5fbd612690c6485eaddd7ef7f9ac25"
+        }
+      ]
+    },
+    {
+      "id": "bitbobbin-ghost-editor",
+      "case": "ghost",
+      "status": "blocked",
+      "task": "Render a short vertical scene",
+      "checks": [
+        "Preparation, build and standalone lint pass",
+        "Separate FFmpeg alternative passes full decode and original AV validator",
+        "All 395 upstream files remain unchanged"
+      ],
+      "limitations": [
+        "HyperFrames encounters restricted priority and uptime APIs",
+        "Browser snapshot launch is blocked",
+        "Native rendering did not complete; alternative video does not verify it"
+      ],
+      "evidence": [
+        "report.md",
+        "checks.json"
+      ],
+      "name": "Bitbobbin Ghost Editor",
+      "guideCount": 2,
+      "sourceCommit": "daff16f62155f4d21877700dcc69c5b0bfb5a48f",
+      "evidenceHashes": [
+        {
+          "file": "report.md",
+          "sha256": "9f128e51ffa0fc8a6df98286e10f581ba66587b87d0362acc1c28d8436f025c5"
+        },
+        {
+          "file": "checks.json",
+          "sha256": "9f661e40b42ac18a7f35fe2b3168805ac0270f7c6dd3b26bf71db6bfc747cb87"
+        }
+      ]
+    },
+    {
+      "id": "bitbobbin-motion-skills",
+      "case": "motion",
+      "status": "partial",
+      "task": "Create a five second Bitbobbin title animation",
+      "checks": [
+        "Remotion bundle builds",
+        "Same React SVG scene rendered through Sharp and FFmpeg",
+        "150 frames at 1280 by 720 fully decoded",
+        "HTML playback and reduced motion inspected"
+      ],
+      "limitations": [
+        "Native Remotion Chrome render is blocked",
+        "Alternative renderer output is not a native Remotion pass"
+      ],
+      "evidence": [
+        "report.md",
+        "checks.json"
+      ],
+      "name": "Bitbobbin motion-skills",
+      "guideCount": 10,
+      "sourceCommit": "eaa73411fc299ef205c89ada88f0d74f018378d1",
+      "evidenceHashes": [
+        {
+          "file": "report.md",
+          "sha256": "7f92009222e7926cfe743c2d1bd71e1e79a78bf78a11c2e72591bf727e044093"
+        },
+        {
+          "file": "checks.json",
+          "sha256": "32fee5d717581dac1463cb2a5f3274a7cd4da01ffb2172214f2827b97605faec"
+        }
+      ]
+    },
+    {
+      "id": "bitbobbin-motion-graphics-skills",
+      "case": "motion-graphics",
+      "status": "sample_passed",
+      "task": "Animate a fictional three value chart",
+      "checks": [
+        "Five second 1080 by 1350 video with 150 frames",
+        "Full decode and looping frame comparison passed",
+        "HTML playback and reduced motion inspected"
+      ],
+      "limitations": [
+        "Pillow and FFmpeg path tested; other render engines untested"
+      ],
+      "evidence": [
+        "report.md",
+        "checks.json"
+      ],
+      "name": "Bitbobbin motion-graphics-skills",
+      "guideCount": 15,
+      "sourceCommit": "229022ebca76972e119e36ada23a1648d51665ab",
+      "evidenceHashes": [
+        {
+          "file": "report.md",
+          "sha256": "ee0bfab2ed3eae25e970bc0660195997601ed6ccc25154ac36b5d953287e7bd6"
+        },
+        {
+          "file": "checks.json",
+          "sha256": "90f0e93bc694506db3ab0cd030b597ff3bd74683598e3e3db3e6e2735459e4f3"
+        }
+      ]
+    },
+    {
+      "id": "bitbobbin-barty-bart-motion-graphics",
+      "case": "barty",
+      "status": "partial",
+      "task": "Create a five second animated process explainer",
+      "checks": [
+        "Native Pillow and FFmpeg render fully decoded",
+        "150 frames, H264 video and stereo AAC audio verified",
+        "Contact sheet overlap fixed",
+        "HTML playback and timeline end inspected",
+        "All 158 upstream files unchanged"
+      ],
+      "limitations": [
+        "Original browser render pipeline was not executed",
+        "Successful alternative render does not verify original pipeline"
+      ],
+      "evidence": [
+        "report.md",
+        "checks.json"
+      ],
+      "name": "Bitbobbin Barty-Bart motion graphics",
+      "guideCount": 6,
+      "sourceCommit": "3d83d987d658601d8a1269eb691622bdcd427335",
+      "evidenceHashes": [
+        {
+          "file": "report.md",
+          "sha256": "44d8bc6b0bd4759f074281b04374d8844ce4399df95994443f010f2e64675973"
+        },
+        {
+          "file": "checks.json",
+          "sha256": "0d770acee1840a5a6d8d35ba456b095d4da3e10d1e608dae1b696e81fc2ae023"
+        }
+      ]
+    },
+    {
+      "id": "bitbobbin-threejs-skills",
+      "case": "threejs",
+      "status": "sample_passed",
+      "task": "Build a procedural lamp viewer",
+      "checks": [
+        "Geometry, material and syntax checks",
+        "WebGL lamp visibly renders",
+        "Brass selection, turn view and PNG export work in Chrome"
+      ],
+      "limitations": [
+        "One browser and one procedural scene; no imported asset formats tested"
+      ],
+      "evidence": [
+        "RUN_NOTES.md"
+      ],
+      "name": "Bitbobbin Three.js Skills",
+      "guideCount": 18,
+      "sourceCommit": "208aaaf983468db1eb9d110ad3cb53afbd0039eb",
+      "evidenceHashes": [
+        {
+          "file": "RUN_NOTES.md",
+          "sha256": "3f1b48fa16f456dde99d9b445cdca9ee10826f31fe267e8d030a7a3c18621e6e"
+        }
+      ]
+    },
+    {
+      "id": "bitbobbin-three-js-claude-skill-package",
+      "case": "threejs-development",
+      "status": "sample_passed",
+      "task": "Build an illustrated solar system",
+      "checks": [
+        "19 state and geometry checks passed",
+        "Three syntax checks passed",
+        "WebGL scene visibly rendered in Chrome",
+        "Pause, speed, reset and reduced motion work",
+        "Desktop and 390 by 844 layouts inspected"
+      ],
+      "limitations": [
+        "One procedural illustration; no real astronomical model, imported assets or browser matrix"
+      ],
+      "evidence": [
+        "report.md",
+        "checks.json"
+      ],
+      "name": "Bitbobbin Three.js Development Skills",
+      "guideCount": 24,
+      "sourceCommit": "6c190f0db95d6e4b77d7843d181c6d3325c09d0e",
+      "evidenceHashes": [
+        {
+          "file": "report.md",
+          "sha256": "9223786f1586afb5a3cf1285edbb0e09223298fce234e2b7b43b58299f2c961a"
+        },
+        {
+          "file": "checks.json",
+          "sha256": "cb2e2b8b9a0a6813930a12777aee8256545bda474e237f2d02412e7b3fb910ba"
+        }
+      ]
+    },
+    {
+      "id": "bitbobbin-code-with-beto-skills",
+      "case": "beto",
+      "status": "partial",
+      "task": "Build an Expo onboarding and preferences demo",
+      "checks": [
+        "TypeScript checks and 11 state and contrast tests passed",
+        "Expo web export and local HTTP response passed",
+        "Three pages, Dark selection, display name and final summary checked in Chrome",
+        "Reload preserves name, theme and completed setup",
+        "Desktop and 390 by 844 layouts inspected",
+        "Theme radio checked state fixed and confirmed in accessibility tree"
+      ],
+      "limitations": [
+        "Native iOS and Android builds not executed; full Xcode and Android SDK packages unavailable",
+        "Browser local storage only, no native storage or assistive technology device test"
+      ],
+      "evidence": [
+        "RUN_REPORT.md",
+        "README.md"
+      ],
+      "name": "Bitbobbin Code with Beto skills",
+      "guideCount": 10,
+      "sourceCommit": "246e0c74d8e5752987cf84f3f54b7c92a40f2218",
+      "evidenceHashes": [
+        {
+          "file": "RUN_REPORT.md",
+          "sha256": "2910c1da172b86909a75b849b7d38873efe8d327d113d4117e226a9b43a78909"
+        },
+        {
+          "file": "README.md",
+          "sha256": "784ebd4a47e845895228a3f765cc8812a5efbf1c4ed2bd954567aa0576b9ac89"
+        }
+      ]
+    },
+    {
+      "id": "bitbobbin-aso-skills",
+      "case": "aso",
+      "status": "sample_passed",
+      "task": "Prepare fictional app store metadata and a screenshot experiment",
+      "checks": [
+        "50 metadata and scope checks passed",
+        "Official Apple and Google documentation reviewed",
+        "Keywords measured in both characters and UTF8 bytes",
+        "Unsupported demand and ranking claims excluded",
+        "All 58 upstream files unchanged"
+      ],
+      "limitations": [
+        "No live App Store or Play Console action",
+        "Source guide contains outdated platform details; read compatibility notes"
+      ],
+      "evidence": [
+        "report.md",
+        "checks.json"
+      ],
+      "name": "Bitbobbin ASO skills",
+      "guideCount": 40,
+      "sourceCommit": "ed3ede48e242866a85b9bb88c5bcdb1771cbc655",
+      "evidenceHashes": [
+        {
+          "file": "report.md",
+          "sha256": "757153922593c052f51bae308dd3ef0128cd64650be6093891a23dd6c8bc768f"
+        },
+        {
+          "file": "checks.json",
+          "sha256": "11335ad629bcb449aca5a29ae4f1a673a699894e749924085cecaa8d6d568184"
+        }
+      ]
+    },
+    {
+      "id": "bitbobbin-swiftui-agent-skill",
+      "case": "swiftui",
+      "status": "sample_passed",
+      "task": "Build a native Mac focus timer",
+      "checks": [
+        "Strict Swift 6 compilation and 16 model tests passed",
+        "Native app launch, five minute preset, countdown, pause and reset inspected",
+        "Ad hoc signature verified"
+      ],
+      "limitations": [
+        "Used installed macOS 26.5 SDK after 27.3 SDK macro plugin error",
+        "Apple silicon Mac only; no iOS execution",
+        "No notarization, VoiceOver, real sleep cycle or complete accessibility review"
+      ],
+      "evidence": [
+        "report.md",
+        "checks.json"
+      ],
+      "name": "Bitbobbin SwiftUI Agent Skill",
+      "guideCount": 1,
+      "sourceCommit": "f2920b63995263f57b3e198674e89a602efba6d2",
+      "evidenceHashes": [
+        {
+          "file": "report.md",
+          "sha256": "27c7093ecdb85d8ca459e8b3787d1c8d7f19c46d73e61620c370ded8b602cd6d"
+        },
+        {
+          "file": "checks.json",
+          "sha256": "29eeecffccf9b1fb0f6b0a189705fb281646abfe527f42fad3235653f7817ef4"
+        }
+      ]
+    },
+    {
+      "id": "bitbobbin-expo-skills",
+      "case": "expo",
+      "status": "partial",
+      "task": "Build an Expo Inbox and Completed task app",
+      "checks": [
+        "Typecheck, lint and nine domain tests passed",
+        "Web export completed",
+        "Browser add, blank validation, complete and reopen passed",
+        "Active tab contrast fixed and rechecked",
+        "Desktop and 390 by 844 layouts inspected"
+      ],
+      "limitations": [
+        "Native iOS and Android execution not performed",
+        "Task state intentionally resets on reload",
+        "Generated demo dependency audit records 13 findings; no clean dependency audit claimed"
+      ],
+      "evidence": [
+        "report.md",
+        "checks.json"
+      ],
+      "name": "Bitbobbin Expo skills",
+      "guideCount": 25,
+      "sourceCommit": "759923e0f388dbdab41d014a47fbf87a74bf6621",
+      "evidenceHashes": [
+        {
+          "file": "report.md",
+          "sha256": "3381138de3daa6d5542d6dac813957611775227cf5bb5a3355e98802541040f7"
+        },
+        {
+          "file": "checks.json",
+          "sha256": "790a4f5a7c030c7c318056c3214a6faddc9c3406481616e8402119aaf5e7c624"
+        }
+      ]
+    },
+    {
+      "id": "bitbobbin-android-skills",
+      "case": "android",
+      "status": "partial",
+      "task": "Build a Jetpack Compose checklist with state tests",
+      "checks": [
+        "Gradle wrapper runs all 11 Kotlin state tests successfully",
+        "Core line coverage 36 of 36 and branch coverage 50 of 60",
+        "Static manifest, semantics source and contrast checks pass",
+        "Upstream guides unchanged"
+      ],
+      "limitations": [
+        "No Android SDK packages installed; no APK produced",
+        "Android build, lint, three authored Compose UI tests and previews not executed",
+        "No SDK terms accepted"
+      ],
+      "evidence": [
+        "report.md",
+        "checks.json"
+      ],
+      "name": "Bitbobbin Android skills",
+      "guideCount": 44,
+      "sourceCommit": "8e780adf75c24cefcd8d0f239c4b9cd0a4227724",
+      "evidenceHashes": [
+        {
+          "file": "report.md",
+          "sha256": "5d04a5e422e82d66f6d5713af5f1fdafb9ecb1f254583db787727c4546b41b3d"
+        },
+        {
+          "file": "checks.json",
+          "sha256": "3f8be82d0d5f06cf10c05505e6d9fa5609d934f39b2684295885f7002f4b7efe"
+        }
+      ]
+    }
+  ]
+}

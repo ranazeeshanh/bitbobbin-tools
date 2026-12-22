@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-22",
+  "scope": "Local engine adapters, not packaged installers",
+  "checks": [
+    {
+      "check": "Media Fetch byte for byte local download",
+      "status": "passed"
+    },
+    {
+      "check": "Media Fetch overwrite refusal",
+      "status": "passed",
+      "exit": 2
+    },
+    {
+      "check": "Media Fetch non HTTP URL refusal",
+      "status": "passed",
+      "exit": 2
+    },
+    {
+      "check": "Silence Cutter overwrite refusal",
+      "status": "passed",
+      "exit": 2
+    },
+    {
+      "check": "Transcribe overwrite refusal",
+      "status": "passed",
+      "exit": 2
+    },
+    {
+      "check": "Cutout overwrite refusal",
+      "status": "passed",
+      "exit": 2
+    },
+    {
+      "check": "Transcribe actual speech to JSON TXT SRT",
+      "status": "passed",
+      "segments": 2,
+      "fixture": "First six seconds of official openai/whisper v20250625 tests/jfk.flac",
+      "model": "tiny",
+      "torch": "2.9.1"
+    },
+    {
+      "check": "Cutout CPU inference with telemetry disabled",
+      "status": "passed",
+      "output": {
+        "application": "Bitbobbin Cutout",
+        "output": "/private/tmp/bitbobbin-runtime-fixtures/cutout-no-telemetry.png",
+        "size": [
+          2108,
+          1080
+        ],
+        "mode": "RGBA",
+        "alpha_range": [
+          0,
+          255
+        ]
+      }
+    },
+    {
+      "check": "pulses-valid.mp4 full decode",
+      "status": "passed",
+      "sha256": "e9b757d8510e50eacb2baa35151b8ede1b04f1c489fabd3a718f9628343b2ad8"
+    },
+    {
+      "check": "downloaded.mp4 full decode",
+      "status": "passed",
+      "sha256": "e9b757d8510e50eacb2baa35151b8ede1b04f1c489fabd3a718f9628343b2ad8"
+    },
+    {
+      "check": "trimmed.mp4 full decode",
+      "status": "passed",
+      "sha256": "cff75e96d79fd58668205478b8b161d9d7e8c054096d213c34ae80bd103c1381"
+    }
+  ]
+}

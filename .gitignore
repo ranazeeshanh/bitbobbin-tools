@@ -3,3 +3,7 @@
 *.tar.gz
 node_modules/
 __pycache__/
+
+/dist/Bitbobbin_Tools_Source 2.zip
+# Preserve local sync duplicates outside generated releases.
+/dist/editions/**/* 2.*

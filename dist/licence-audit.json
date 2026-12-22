@@ -114,9 +114,9 @@
       "licenceUrl": "https://github.com/excalidraw/excalidraw/blob/9743fa54f920249a594305c9306e8204b6dbeaf7/LICENSE",
       "sourceRepo": "https://github.com/excalidraw/excalidraw",
       "sourceCommit": "9743fa54f920249a594305c9306e8204b6dbeaf7",
-      "release": null,
-      "buildStatus": "not_released",
-      "notes": "Licence eligibility is separate from a working Bitbobbin release. A release still needs scoped dependency/asset notices, original credits, tests and truthful build/version labelling.",
+      "release": "bitbobbin-board",
+      "buildStatus": "browser_released",
+      "notes": "Bitbobbin browser edition built and sample tested. Native Mac development build is not notarized; no public installer released.",
       "requiredNotices": "Preserve copyright and licence text. Keep any upstream NOTICE and third-party licences. Mark Bitbobbin modifications separately. Trademark rights are not granted."
     },
     {

@@ -24,3 +24,7 @@ Apply these installation adaptations before following the original guide. They o
 For commands from the original guide, explicitly bind CLAUDE_SKILL_DIR to the absolute upstream/plugin/skills/impeccable/ directory inside this bundle, rather than the outer Bitbobbin router directory. Use that same base when replacing skill-base-dir placeholders. Preserve the user's working directory. The launcher may require an external runtime; if unavailable, use the original guide's documented direct-reading fallback. Do not update this pinned source automatically.
 
 The bundle includes `paths.py`. Run it with Python 3 or read it to locate the correct base directory after moving or unzipping the bundle. It only prints paths; it does not install dependencies or run upstream code.
+
+## Bitbobbin verification
+
+Read [VERIFICATION.md](VERIFICATION.md) before choosing a workflow. It records tested tasks and known limits. Do not treat a static validation or an alternative render as proof that the original runtime passed.

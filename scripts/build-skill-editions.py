@@ -61,6 +61,22 @@ for item in manifest['entries']:
         for name in ['SKILL.md','README.md']:
             p=dest/name;p.write_text(p.read_text()+section)
         (dest/'paths.py').write_text('from pathlib import Path\nimport json\nroot = Path(__file__).resolve().parent\nprint(json.dumps({'+repr(adapter['variable'])+': str(root / '+repr(adapter['root'])+')}, indent=2))\n')
+    if (dest/'VERIFICATION.md').exists():
+        verification='\n## Bitbobbin verification\n\nRead [VERIFICATION.md](VERIFICATION.md) for tested tasks and limits. '
+        if (dest/'COMPATIBILITY.md').exists():verification+='Apply [COMPATIBILITY.md](COMPATIBILITY.md) when relevant. '
+        verification+='Static validation and alternative renders do not prove the original runtime passed.\n'
+        for name in ['SKILL.md','README.md']:
+            p=dest/name;p.write_text(p.read_text()+verification)
     entries.append({'id':slug,'name':title,'catalogIds':[item['id']],'version':'0.1.0','kind':'skills','licence':item['licence'],'description':'A Bitbobbin project skill bundle with '+str(len(paths))+' original guides, a routing skill and preserved source credits.','requirements':'A compatible coding agent. External runtimes are separate.','verification':'Package structure, pinned source and licences checked. Runtime workflows are not all executed.','upstream':item['source_repo'],'sourceCommit':item['commit'],'licenceUrl':item['licence_url'],'guideCount':len(paths),'folder':slug,'archive':slug+'-0.1.0.zip'})
+results_path=ROOT/'qa/skills/results.json'
+if results_path.exists():
+    results={r['id']:r for r in json.loads(results_path.read_text())['cases']}
+    labels={'sample_passed':'Sample passed','partial':'Limited test','blocked':'Runtime blocked','pending':'In progress'}
+    for entry in entries:
+        result=results.get(entry['id'])
+        if result and (ROOT/'editions'/entry['folder']/'VERIFICATION.md').exists():
+            entry.update({'version':'0.1.1','archive':entry['id']+'-0.1.1.zip','verificationStatus':result['status'],'verificationReport':'verification.html#'+entry['id'],'verification':labels[result['status']]+'. '+result['task']+'. See the report for checks and limits.'})
+            notice=ROOT/'editions'/entry['folder']/'NOTICE'
+            notice.write_text(notice.read_text().replace(' 0.1.0\n',' 0.1.1\n'))
 (ROOT/'editions/skill-editions.json').write_text(json.dumps(entries,indent=2)+'\n')
 print(json.dumps({'packages':len(entries),'guides':sum(e['guideCount'] for e in entries),'source_bytes':sum(p.stat().st_size for e in entries for p in (ROOT/'editions'/e['folder']).rglob('*') if p.is_file())},indent=2))

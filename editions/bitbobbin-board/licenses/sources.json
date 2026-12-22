@@ -1,0 +1,176 @@
+[
+  {
+    "name": "@radix-ui/primitive",
+    "version": "1.1.1",
+    "source": "https://raw.githubusercontent.com/radix-ui/primitives/3c5e05fab070dfa68212230e85baf0879269c57d/LICENSE",
+    "file": "licenses/radix-ui_primitive-1.1.1.txt"
+  },
+  {
+    "name": "@radix-ui/react-arrow",
+    "version": "1.1.2",
+    "source": "https://raw.githubusercontent.com/radix-ui/primitives/e1bdb77ea2445407b239558f2902c2e1950586fe/LICENSE",
+    "file": "licenses/radix-ui_react-arrow-1.1.2.txt"
+  },
+  {
+    "name": "@radix-ui/react-collection",
+    "version": "1.0.1",
+    "source": "https://raw.githubusercontent.com/radix-ui/primitives/e1bdb77ea2445407b239558f2902c2e1950586fe/LICENSE",
+    "file": "licenses/radix-ui_react-collection-1.0.1.txt"
+  },
+  {
+    "name": "@radix-ui/react-compose-refs",
+    "version": "1.1.1",
+    "source": "https://raw.githubusercontent.com/radix-ui/primitives/3c5e05fab070dfa68212230e85baf0879269c57d/LICENSE",
+    "file": "licenses/radix-ui_react-compose-refs-1.1.1.txt"
+  },
+  {
+    "name": "@radix-ui/react-context",
+    "version": "1.1.1",
+    "source": "https://raw.githubusercontent.com/radix-ui/primitives/157415ed1f34c53b5afbf53a047895ed6a7f957f/LICENSE",
+    "file": "licenses/radix-ui_react-context-1.1.1.txt"
+  },
+  {
+    "name": "@radix-ui/react-direction",
+    "version": "1.0.0",
+    "source": "https://raw.githubusercontent.com/radix-ui/primitives/e1bdb77ea2445407b239558f2902c2e1950586fe/LICENSE",
+    "file": "licenses/radix-ui_react-direction-1.0.0.txt"
+  },
+  {
+    "name": "@radix-ui/react-dismissable-layer",
+    "version": "1.1.5",
+    "source": "https://raw.githubusercontent.com/radix-ui/primitives/e1bdb77ea2445407b239558f2902c2e1950586fe/LICENSE",
+    "file": "licenses/radix-ui_react-dismissable-layer-1.1.5.txt"
+  },
+  {
+    "name": "@radix-ui/react-focus-guards",
+    "version": "1.1.1",
+    "source": "https://raw.githubusercontent.com/radix-ui/primitives/157415ed1f34c53b5afbf53a047895ed6a7f957f/LICENSE",
+    "file": "licenses/radix-ui_react-focus-guards-1.1.1.txt"
+  },
+  {
+    "name": "@radix-ui/react-focus-scope",
+    "version": "1.1.2",
+    "source": "https://raw.githubusercontent.com/radix-ui/primitives/e1bdb77ea2445407b239558f2902c2e1950586fe/LICENSE",
+    "file": "licenses/radix-ui_react-focus-scope-1.1.2.txt"
+  },
+  {
+    "name": "@radix-ui/react-id",
+    "version": "1.1.0",
+    "source": "https://raw.githubusercontent.com/radix-ui/primitives/704069ee4c40c3b6f342c104dff5ad873ee39c43/LICENSE",
+    "file": "licenses/radix-ui_react-id-1.1.0.txt"
+  },
+  {
+    "name": "@radix-ui/react-popover",
+    "version": "1.1.6",
+    "source": "https://raw.githubusercontent.com/radix-ui/primitives/e1bdb77ea2445407b239558f2902c2e1950586fe/LICENSE",
+    "file": "licenses/radix-ui_react-popover-1.1.6.txt"
+  },
+  {
+    "name": "@radix-ui/react-popper",
+    "version": "1.2.2",
+    "source": "https://raw.githubusercontent.com/radix-ui/primitives/e1bdb77ea2445407b239558f2902c2e1950586fe/LICENSE",
+    "file": "licenses/radix-ui_react-popper-1.2.2.txt"
+  },
+  {
+    "name": "@radix-ui/react-portal",
+    "version": "1.1.4",
+    "source": "https://raw.githubusercontent.com/radix-ui/primitives/e1bdb77ea2445407b239558f2902c2e1950586fe/LICENSE",
+    "file": "licenses/radix-ui_react-portal-1.1.4.txt"
+  },
+  {
+    "name": "@radix-ui/react-presence",
+    "version": "1.1.2",
+    "source": "https://raw.githubusercontent.com/radix-ui/primitives/3c5e05fab070dfa68212230e85baf0879269c57d/LICENSE",
+    "file": "licenses/radix-ui_react-presence-1.1.2.txt"
+  },
+  {
+    "name": "@radix-ui/react-primitive",
+    "version": "2.0.2",
+    "source": "https://raw.githubusercontent.com/radix-ui/primitives/e1bdb77ea2445407b239558f2902c2e1950586fe/LICENSE",
+    "file": "licenses/radix-ui_react-primitive-2.0.2.txt"
+  },
+  {
+    "name": "@radix-ui/react-roving-focus",
+    "version": "1.0.2",
+    "source": "https://raw.githubusercontent.com/radix-ui/primitives/e1bdb77ea2445407b239558f2902c2e1950586fe/LICENSE",
+    "file": "licenses/radix-ui_react-roving-focus-1.0.2.txt"
+  },
+  {
+    "name": "@radix-ui/react-slot",
+    "version": "1.1.2",
+    "source": "https://raw.githubusercontent.com/radix-ui/primitives/e1bdb77ea2445407b239558f2902c2e1950586fe/LICENSE",
+    "file": "licenses/radix-ui_react-slot-1.1.2.txt"
+  },
+  {
+    "name": "@radix-ui/react-tabs",
+    "version": "1.0.2",
+    "source": "https://raw.githubusercontent.com/radix-ui/primitives/e1bdb77ea2445407b239558f2902c2e1950586fe/LICENSE",
+    "file": "licenses/radix-ui_react-tabs-1.0.2.txt"
+  },
+  {
+    "name": "@radix-ui/react-use-callback-ref",
+    "version": "1.1.0",
+    "source": "https://raw.githubusercontent.com/radix-ui/primitives/704069ee4c40c3b6f342c104dff5ad873ee39c43/LICENSE",
+    "file": "licenses/radix-ui_react-use-callback-ref-1.1.0.txt"
+  },
+  {
+    "name": "@radix-ui/react-use-controllable-state",
+    "version": "1.1.0",
+    "source": "https://raw.githubusercontent.com/radix-ui/primitives/704069ee4c40c3b6f342c104dff5ad873ee39c43/LICENSE",
+    "file": "licenses/radix-ui_react-use-controllable-state-1.1.0.txt"
+  },
+  {
+    "name": "@radix-ui/react-use-escape-keydown",
+    "version": "1.1.0",
+    "source": "https://raw.githubusercontent.com/radix-ui/primitives/704069ee4c40c3b6f342c104dff5ad873ee39c43/LICENSE",
+    "file": "licenses/radix-ui_react-use-escape-keydown-1.1.0.txt"
+  },
+  {
+    "name": "@radix-ui/react-use-layout-effect",
+    "version": "1.1.0",
+    "source": "https://raw.githubusercontent.com/radix-ui/primitives/704069ee4c40c3b6f342c104dff5ad873ee39c43/LICENSE",
+    "file": "licenses/radix-ui_react-use-layout-effect-1.1.0.txt"
+  },
+  {
+    "name": "@radix-ui/react-use-rect",
+    "version": "1.1.0",
+    "source": "https://raw.githubusercontent.com/radix-ui/primitives/704069ee4c40c3b6f342c104dff5ad873ee39c43/LICENSE",
+    "file": "licenses/radix-ui_react-use-rect-1.1.0.txt"
+  },
+  {
+    "name": "@radix-ui/react-use-size",
+    "version": "1.1.0",
+    "source": "https://raw.githubusercontent.com/radix-ui/primitives/704069ee4c40c3b6f342c104dff5ad873ee39c43/LICENSE",
+    "file": "licenses/radix-ui_react-use-size-1.1.0.txt"
+  },
+  {
+    "name": "@radix-ui/rect",
+    "version": "1.1.0",
+    "source": "https://raw.githubusercontent.com/radix-ui/primitives/704069ee4c40c3b6f342c104dff5ad873ee39c43/LICENSE",
+    "file": "licenses/radix-ui_rect-1.1.0.txt"
+  },
+  {
+    "name": "fastdom",
+    "missing": false,
+    "repo": "https://github.com/wilsonpage/fastdom",
+    "ref": "a7b9044d58952b970c8b918dcf0e7c8824ba0ff5",
+    "file": "licenses/fastdom-MIT.txt",
+    "source": "npm package README.md at installed locked version"
+  },
+  {
+    "name": "fuzzy",
+    "missing": false,
+    "repo": "https://github.com/mattyork/fuzzy",
+    "ref": "39e3f256ce44411bc20ee79bc6bbf616ac88d163",
+    "file": "licenses/fuzzy-MIT.txt",
+    "source": "https://raw.githubusercontent.com/mattyork/fuzzy/39e3f256ce44411bc20ee79bc6bbf616ac88d163/LICENSE-MIT"
+  },
+  {
+    "name": "strictdom",
+    "missing": false,
+    "repo": "https://github.com/wilsonpage/strictdom",
+    "ref": "a3bbf19013ecc9c9d165dd4ed89e94757161443e",
+    "file": "licenses/strictdom-MIT.txt",
+    "source": "npm package README.md at installed locked version"
+  }
+]

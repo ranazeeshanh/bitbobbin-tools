@@ -68,3 +68,7 @@ Confirm the requested output and use the project's existing conventions. Keep th
 Use Bitbobbin purple and yellow only when the user requests Bitbobbin branding. Preserve client branding for client work. Original examples, authors and licence notices remain in upstream/.
 
 External tools, models, accounts and libraries described by a guide have their own requirements and licences. This bundle contains guidance and source resources, not those installed runtimes. Do not present an unrun command or an untested dependency as verified.
+
+## Bitbobbin verification
+
+Read [VERIFICATION.md](VERIFICATION.md) before choosing a workflow. It records tested tasks and known limits. Do not treat a static validation or an alternative render as proof that the original runtime passed.

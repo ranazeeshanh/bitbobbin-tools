@@ -21,14 +21,16 @@ for e in manifest['editions']:
  a=archive(release/e['archive'],files);archives.append(a);row={k:v for k,v in e.items() if k!='folder'}
  row.update({'download':'downloads/'+a['file'],'bytes':a['bytes'],'sha256':a['sha256'],'source':'https://github.com/ranazeeshanh/bitbobbin-tools/tree/main/editions/'+e['folder']})
  if e['kind']=='browser':
-  dest=dist/'editions'/e['folder'];shutil.copytree(folder,dest,dirs_exist_ok=True,ignore=shutil.ignore_patterns('node_modules','__pycache__'))
+  dest=dist/'editions'/e['folder']
+  if dest.exists():shutil.rmtree(dest) # Generated browser output, rebuilt from the edition source.
+  shutil.copytree(folder,dest,ignore=shutil.ignore_patterns('node_modules','__pycache__'))
   row['open']='editions/'+e['folder']+'/'
  public.append(row)
 (dist/'editions.json').write_text(json.dumps({'version':manifest['version'],'released':manifest['released'],'editions':public},indent=2)+'\n')
 # The directory source is separate from complete, individually downloadable editions.
 files=[]
 for p in sorted(root.rglob('*')):
- if not include(p):continue
+ if not include(p) or p.is_relative_to(root/'desktop/build'):continue
  rel=p.relative_to(root);s=rel.as_posix()
  if s in {'dist/downloads/releases.json','dist/downloads/SHA256SUMS.txt'} or s.startswith(('editions/','dist/editions/')):continue
  files.append((p,'bitbobbin-tools/'+s))

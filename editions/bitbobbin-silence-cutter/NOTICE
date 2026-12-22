@@ -1,0 +1,5 @@
+Bitbobbin Silence Cutter 0.1.0
+Bitbobbin adds the application interface, file protection, output checking and reporting.
+Uses auto-editor 31.13.0 under Unlicense.
+Engine, dependencies and model weights are separate installations. Their original terms remain applicable.
+No upstream endorsement or transfer of trademarks is claimed.

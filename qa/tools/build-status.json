@@ -1,0 +1,746 @@
+{
+  "date": "2026-12-22",
+  "scope": "Remaining licence eligible candidates; not a promise of completed redistribution review or installable releases.",
+  "tools": [
+    {
+      "id": "penpot",
+      "name": "Penpot",
+      "licence": "MPL-2.0",
+      "sourceRepo": "https://github.com/penpot/penpot",
+      "sourceCommit": "68d44743880993d03861945b349a9c629f03f39b",
+      "licenceUrl": "https://github.com/penpot/penpot/blob/68d44743880993d03861945b349a9c629f03f39b/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "openpencil",
+      "name": "OpenPencil",
+      "licence": "MIT",
+      "sourceRepo": "https://github.com/open-pencil/open-pencil",
+      "sourceCommit": "d230ff065451f525d6681083f3153dbe214ea416",
+      "licenceUrl": "https://github.com/open-pencil/open-pencil/blob/d230ff065451f525d6681083f3153dbe214ea416/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "opendesign",
+      "name": "OpenDesign",
+      "licence": "Apache-2.0",
+      "sourceRepo": "https://github.com/nexu-io/open-design",
+      "sourceCommit": "7f5c0c0d96313388847a0a3aa66a87b7fb6b020d",
+      "licenceUrl": "https://github.com/nexu-io/open-design/blob/7f5c0c0d96313388847a0a3aa66a87b7fb6b020d/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "orbkit",
+      "name": "Orbkit",
+      "licence": "MIT",
+      "sourceRepo": "https://github.com/zzzzshawn/orbkit",
+      "sourceCommit": "5dbd641ee0d08a9135a2c13b75c4685c36b02150",
+      "licenceUrl": "https://github.com/zzzzshawn/orbkit/blob/5dbd641ee0d08a9135a2c13b75c4685c36b02150/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "graphite",
+      "name": "Graphite",
+      "licence": "Apache-2.0",
+      "sourceRepo": "https://github.com/GraphiteEditor/Graphite",
+      "sourceCommit": "4a7fe713bd7b4aa376326c7aa80acd8cd9382641",
+      "licenceUrl": "https://github.com/GraphiteEditor/Graphite/blob/4a7fe713bd7b4aa376326c7aa80acd8cd9382641/LICENSE-APACHE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "krita",
+      "name": "Krita",
+      "licence": "GPL-3.0",
+      "sourceRepo": "https://github.com/KDE/krita",
+      "sourceCommit": "eac2e5e383a17305d84fa41ab6096540acd820dd",
+      "licenceUrl": "https://github.com/KDE/krita/blob/eac2e5e383a17305d84fa41ab6096540acd820dd/COPYING",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "excalidraw",
+      "name": "Excalidraw",
+      "licence": "MIT",
+      "sourceRepo": "https://github.com/excalidraw/excalidraw",
+      "sourceCommit": "9743fa54f920249a594305c9306e8204b6dbeaf7",
+      "licenceUrl": "https://github.com/excalidraw/excalidraw/blob/9743fa54f920249a594305c9306e8204b6dbeaf7/LICENSE",
+      "status": "Browser edition available",
+      "remaining": "Public native installer signing, notarization and broader platform validation."
+    },
+    {
+      "id": "pixelorama",
+      "name": "Pixelorama",
+      "licence": "MIT",
+      "sourceRepo": "https://github.com/Orama-Interactive/Pixelorama",
+      "sourceCommit": "632eaccd63e831745116fd6c43545b3a22178b18",
+      "licenceUrl": "https://github.com/Orama-Interactive/Pixelorama/blob/632eaccd63e831745116fd6c43545b3a22178b18/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "upscayl",
+      "name": "Upscayl",
+      "licence": "AGPL-3.0",
+      "sourceRepo": "https://github.com/upscayl/upscayl",
+      "sourceCommit": "a00d55fee90e0f9435d5eaa86e76700df8199af8",
+      "licenceUrl": "https://github.com/upscayl/upscayl/blob/a00d55fee90e0f9435d5eaa86e76700df8199af8/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "rembg",
+      "name": "rembg",
+      "licence": "MIT",
+      "sourceRepo": "https://github.com/danielgatis/rembg",
+      "sourceCommit": "aee2148942ad6520dcb21a30dccdccee95ab2fb0",
+      "licenceUrl": "https://github.com/danielgatis/rembg/blob/aee2148942ad6520dcb21a30dccdccee95ab2fb0/LICENSE.txt",
+      "status": "Local engine prototype",
+      "remaining": "Desktop interface, bundled dependency and model review, installation packaging, platform testing and signing."
+    },
+    {
+      "id": "visi",
+      "name": "Visi",
+      "licence": "MIT",
+      "sourceRepo": "https://github.com/joshkim456/visi",
+      "sourceCommit": "a33c73865b6911dc2fb98b63017af10dca7442cb",
+      "licenceUrl": "https://github.com/joshkim456/visi/blob/a33c73865b6911dc2fb98b63017af10dca7442cb/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "tweakcn",
+      "name": "tweakcn",
+      "licence": "Apache-2.0",
+      "sourceRepo": "https://github.com/jnsahaj/tweakcn",
+      "sourceCommit": "a3b47b37cba97dd637de517aab52c45ec0f83456",
+      "licenceUrl": "https://github.com/jnsahaj/tweakcn/blob/a3b47b37cba97dd637de517aab52c45ec0f83456/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "shadcn-ui",
+      "name": "shadcn/ui",
+      "licence": "MIT",
+      "sourceRepo": "https://github.com/shadcn-ui/ui",
+      "sourceCommit": "b37b8de86abf8da35698ac8a0249118959330ed6",
+      "licenceUrl": "https://github.com/shadcn-ui/ui/blob/b37b8de86abf8da35698ac8a0249118959330ed6/LICENSE.md",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "motion-primitives",
+      "name": "Motion Primitives",
+      "licence": "MIT",
+      "sourceRepo": "https://github.com/ibelick/motion-primitives",
+      "sourceCommit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+      "licenceUrl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/LICENCE.md",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "magic-ui",
+      "name": "Magic UI",
+      "licence": "MIT",
+      "sourceRepo": "https://github.com/magicuidesign/magicui",
+      "sourceCommit": "2e61cc201b84d3011f607d28859ea0d2eb81793d",
+      "licenceUrl": "https://github.com/magicuidesign/magicui/blob/2e61cc201b84d3011f607d28859ea0d2eb81793d/LICENSE.md",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "mapcn",
+      "name": "mapcn",
+      "licence": "MIT",
+      "sourceRepo": "https://github.com/AnmolSaini16/mapcn",
+      "sourceCommit": "c913ce404e9dbeb4d730cfdf152b6b3e678f2f75",
+      "licenceUrl": "https://github.com/AnmolSaini16/mapcn/blob/c913ce404e9dbeb4d730cfdf152b6b3e678f2f75/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "open-peeps",
+      "name": "Open Peeps",
+      "licence": "CC0-1.0",
+      "sourceRepo": null,
+      "sourceCommit": null,
+      "licenceUrl": "https://www.openpeeps.com/",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "3dicons",
+      "name": "3dicons",
+      "licence": "CC0-1.0; V1 only",
+      "sourceRepo": null,
+      "sourceCommit": null,
+      "licenceUrl": "https://old.3dicons.co/about",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "motion",
+      "name": "Motion",
+      "licence": "MIT",
+      "sourceRepo": "https://github.com/motiondivision/motion",
+      "sourceCommit": "95c12c662dafdc03a923567d930a132b33e585f4",
+      "licenceUrl": "https://github.com/motiondivision/motion/blob/95c12c662dafdc03a923567d930a132b33e585f4/LICENSE.md",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "react-three-fiber",
+      "name": "React Three Fiber",
+      "licence": "MIT",
+      "sourceRepo": "https://github.com/pmndrs/react-three-fiber",
+      "sourceCommit": "d23a8b4b6415ba8df3516a37d379c076c5343e28",
+      "licenceUrl": "https://github.com/pmndrs/react-three-fiber/blob/d23a8b4b6415ba8df3516a37d379c076c5343e28/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "theatre-js",
+      "name": "Theatre.js",
+      "licence": "Apache-2.0",
+      "sourceRepo": "https://github.com/theatre-js/theatre",
+      "sourceCommit": "6ea82b938ea49609489f6377ded693ccc6ee8f5b",
+      "licenceUrl": "https://github.com/theatre-js/theatre/blob/6ea82b938ea49609489f6377ded693ccc6ee8f5b/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "motion-canvas",
+      "name": "Motion Canvas",
+      "licence": "MIT",
+      "sourceRepo": "https://github.com/motion-canvas/motion-canvas",
+      "sourceCommit": "7b91435c301d530351dcf5ebb91dd139c002e405",
+      "licenceUrl": "https://github.com/motion-canvas/motion-canvas/blob/7b91435c301d530351dcf5ebb91dd139c002e405/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "manim",
+      "name": "Manim",
+      "licence": "MIT",
+      "sourceRepo": "https://github.com/ManimCommunity/manim",
+      "sourceCommit": "6c65d5d56c81291bcfc0ac359bda5ebb573bf8c7",
+      "licenceUrl": "https://github.com/ManimCommunity/manim/blob/6c65d5d56c81291bcfc0ac359bda5ebb573bf8c7/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "friction",
+      "name": "Friction",
+      "licence": "GPL-3.0",
+      "sourceRepo": "https://github.com/friction2d/friction",
+      "sourceCommit": "d91bdf40dda07b56979011ea22b84fdf8a2b7053",
+      "licenceUrl": "https://github.com/friction2d/friction/blob/d91bdf40dda07b56979011ea22b84fdf8a2b7053/LICENSE.md",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "hyperframes",
+      "name": "HyperFrames",
+      "licence": "Apache-2.0",
+      "sourceRepo": "https://github.com/heygen-com/hyperframes",
+      "sourceCommit": "2bffc7c9138ccdce94da086310e04de72d84db48",
+      "licenceUrl": "https://github.com/heygen-com/hyperframes/blob/2bffc7c9138ccdce94da086310e04de72d84db48/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "losslesscut",
+      "name": "LosslessCut",
+      "licence": "GPL-2.0",
+      "sourceRepo": "https://github.com/mifi/lossless-cut",
+      "sourceCommit": "89a3d70d40ef6deaae8b7e72c283917b2289374e",
+      "licenceUrl": "https://github.com/mifi/lossless-cut/blob/89a3d70d40ef6deaae8b7e72c283917b2289374e/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "auto-editor",
+      "name": "Auto Editor",
+      "licence": "Unlicense",
+      "sourceRepo": "https://github.com/WyattBlue/auto-editor",
+      "sourceCommit": "8f4e1655fd99a095e969d1be16caeefe9e90a5aa",
+      "licenceUrl": "https://github.com/WyattBlue/auto-editor/blob/8f4e1655fd99a095e969d1be16caeefe9e90a5aa/LICENSE",
+      "status": "Local engine prototype",
+      "remaining": "Desktop interface, bundled dependency and model review, installation packaging, platform testing and signing."
+    },
+    {
+      "id": "whisper",
+      "name": "Whisper",
+      "licence": "MIT",
+      "sourceRepo": "https://github.com/openai/whisper",
+      "sourceCommit": "86098128c0b4f24f0e2aa2994de830614b474227",
+      "licenceUrl": "https://github.com/openai/whisper/blob/86098128c0b4f24f0e2aa2994de830614b474227/LICENSE",
+      "status": "Local engine prototype",
+      "remaining": "Desktop interface, bundled dependency and model review, installation packaging, platform testing and signing."
+    },
+    {
+      "id": "whisperx",
+      "name": "WhisperX",
+      "licence": "BSD-2-Clause",
+      "sourceRepo": "https://github.com/m-bain/whisperX",
+      "sourceCommit": "8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365",
+      "licenceUrl": "https://github.com/m-bain/whisperX/blob/8d8e43bf3698dd1df4b011c0f1a8dd1d468ae365/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "yt-dlp",
+      "name": "yt-dlp",
+      "licence": "Unlicense",
+      "sourceRepo": "https://github.com/yt-dlp/yt-dlp",
+      "sourceCommit": "eee74f0b0f7db58d5c22860ace9a4bce8435f1c2",
+      "licenceUrl": "https://github.com/yt-dlp/yt-dlp/blob/eee74f0b0f7db58d5c22860ace9a4bce8435f1c2/LICENSE",
+      "status": "Local engine prototype",
+      "remaining": "Desktop interface, bundled dependency and model review, installation packaging, platform testing and signing."
+    },
+    {
+      "id": "cap",
+      "name": "Cap",
+      "licence": "AGPL-3.0; selected crates MIT",
+      "sourceRepo": "https://github.com/CapSoftware/Cap",
+      "sourceCommit": "fce92ea480bd4975548b504de373e94167b73841",
+      "licenceUrl": "https://github.com/CapSoftware/Cap/blob/fce92ea480bd4975548b504de373e94167b73841/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "openwhispr",
+      "name": "OpenWhispr",
+      "licence": "MIT",
+      "sourceRepo": "https://github.com/OpenWhispr/openwhispr",
+      "sourceCommit": "a143fead4f7904dc5512ea675790b1f0d0be162f",
+      "licenceUrl": "https://github.com/OpenWhispr/openwhispr/blob/a143fead4f7904dc5512ea675790b1f0d0be162f/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "freevideo",
+      "name": "FreeVideo",
+      "licence": "Apache-2.0",
+      "sourceRepo": "https://github.com/FlashML-org/FreeVideo",
+      "sourceCommit": "c76e224e12ef01ef78be963da2d55932f5675609",
+      "licenceUrl": "https://github.com/FlashML-org/FreeVideo/blob/c76e224e12ef01ef78be963da2d55932f5675609/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "opentoonz",
+      "name": "OpenToonz",
+      "licence": "BSD-3-Clause",
+      "sourceRepo": "https://github.com/opentoonz/opentoonz",
+      "sourceCommit": "c09fc4483c18d1ae985f31ac593c92a156e47e5d",
+      "licenceUrl": "https://github.com/opentoonz/opentoonz/blob/c09fc4483c18d1ae985f31ac593c92a156e47e5d/LICENSE.txt",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "synfig-studio",
+      "name": "Synfig Studio",
+      "licence": "GPL-3.0",
+      "sourceRepo": "https://github.com/synfig/synfig",
+      "sourceCommit": "714deeead952312e56aa57ca4f2020d620d788d0",
+      "licenceUrl": "https://github.com/synfig/synfig/blob/714deeead952312e56aa57ca4f2020d620d788d0/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "pencil2d",
+      "name": "Pencil2D",
+      "licence": "GPL-2.0",
+      "sourceRepo": "https://github.com/pencil2d/pencil",
+      "sourceCommit": "409de755aa59660d2fbe61e22a527e84bd421d10",
+      "licenceUrl": "https://github.com/pencil2d/pencil/blob/409de755aa59660d2fbe61e22a527e84bd421d10/LICENSE.TXT",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "natron",
+      "name": "Natron",
+      "licence": "GPL-2.0",
+      "sourceRepo": "https://github.com/NatronGitHub/Natron",
+      "sourceCommit": "93e031983b12163e504c8eebe0ec726d35937e92",
+      "licenceUrl": "https://github.com/NatronGitHub/Natron/blob/93e031983b12163e504c8eebe0ec726d35937e92/LICENSE.txt",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "effekseer",
+      "name": "Effekseer",
+      "licence": "MIT",
+      "sourceRepo": "https://github.com/effekseer/Effekseer",
+      "sourceCommit": "b5700082b49bc5f919610880dafddc90211a9a4e",
+      "licenceUrl": "https://github.com/effekseer/Effekseer/blob/b5700082b49bc5f919610880dafddc90211a9a4e/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "freemocap",
+      "name": "FreeMoCap",
+      "licence": "AGPL-3.0",
+      "sourceRepo": "https://github.com/freemocap/freemocap",
+      "sourceCommit": "18901a2f4a1007aee25184de8ba37e7c535356b3",
+      "licenceUrl": "https://github.com/freemocap/freemocap/blob/18901a2f4a1007aee25184de8ba37e7c535356b3/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "openvdb",
+      "name": "OpenVDB",
+      "licence": "Apache-2.0",
+      "sourceRepo": "https://github.com/AcademySoftwareFoundation/openvdb",
+      "sourceCommit": "d59cb0cbb4cc48a363d21892ed2ff0f216bdc4af",
+      "licenceUrl": "https://github.com/AcademySoftwareFoundation/openvdb/blob/d59cb0cbb4cc48a363d21892ed2ff0f216bdc4af/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "blender",
+      "name": "Blender",
+      "licence": "GPL-2.0; file-level terms apply",
+      "sourceRepo": "https://github.com/blender/blender",
+      "sourceCommit": "d812e0543394c5b4ad2141769d70d7bdfa3e1eb0",
+      "licenceUrl": "https://github.com/blender/blender/blob/d812e0543394c5b4ad2141769d70d7bdfa3e1eb0/doc/license/GPL-license.txt",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "opengame",
+      "name": "OpenGame",
+      "licence": "Apache-2.0",
+      "sourceRepo": "https://github.com/nexu-io/opengame",
+      "sourceCommit": "93a50d82bc360463602a1680b75ec6ced908ef82",
+      "licenceUrl": "https://github.com/nexu-io/opengame/blob/93a50d82bc360463602a1680b75ec6ced908ef82/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "sellbird",
+      "name": "Sellbird",
+      "licence": "AGPL-3.0",
+      "sourceRepo": "https://github.com/ethanplusai/sellbird",
+      "sourceCommit": "b9787e43dd06f75fb000b42aab8cd611fd93abb4",
+      "licenceUrl": "https://github.com/ethanplusai/sellbird/blob/b9787e43dd06f75fb000b42aab8cd611fd93abb4/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "libredesk",
+      "name": "LibreDesk",
+      "licence": "AGPL-3.0",
+      "sourceRepo": "https://github.com/abhinavxd/libredesk",
+      "sourceCommit": "4304d1f65cd6a202f84009dbdb285f139c8f4eb1",
+      "licenceUrl": "https://github.com/abhinavxd/libredesk/blob/4304d1f65cd6a202f84009dbdb285f139c8f4eb1/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "chatwoot",
+      "name": "Chatwoot",
+      "licence": "MIT; enterprise excluded",
+      "sourceRepo": "https://github.com/chatwoot/chatwoot",
+      "sourceCommit": "d372548ec7fdbe71ca9a31fa50513a2578a28e39",
+      "licenceUrl": "https://github.com/chatwoot/chatwoot/blob/d372548ec7fdbe71ca9a31fa50513a2578a28e39/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "mailflare",
+      "name": "Mailflare",
+      "licence": "AGPL-3.0",
+      "sourceRepo": "https://github.com/coworkinc/mailflare",
+      "sourceCommit": "6bd59fee315775aa9ff8c59474d6c45e390f45d8",
+      "licenceUrl": "https://github.com/coworkinc/mailflare/blob/6bd59fee315775aa9ff8c59474d6c45e390f45d8/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "openwa",
+      "name": "OpenWA",
+      "licence": "MIT",
+      "sourceRepo": "https://github.com/rmyndharis/OpenWA",
+      "sourceCommit": "8d560d911a753898544d323b21832643fe20db4c",
+      "licenceUrl": "https://github.com/rmyndharis/OpenWA/blob/8d560d911a753898544d323b21832643fe20db4c/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "appflowy",
+      "name": "AppFlowy",
+      "licence": "AGPL-3.0",
+      "sourceRepo": "https://github.com/AppFlowy-IO/AppFlowy",
+      "sourceCommit": "8fcee27d9bd93aad4ee0191d5d8d915d6a9a4e93",
+      "licenceUrl": "https://github.com/AppFlowy-IO/AppFlowy/blob/8fcee27d9bd93aad4ee0191d5d8d915d6a9a4e93/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "cal-com-cal-diy",
+      "name": "Cal.com / Cal.diy",
+      "licence": "MIT",
+      "sourceRepo": "https://github.com/calcom/cal.diy",
+      "sourceCommit": "ae027bb70e694e2d2c44569f398d6cbcee0389b1",
+      "licenceUrl": "https://github.com/calcom/cal.diy/blob/ae027bb70e694e2d2c44569f398d6cbcee0389b1/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "openproject",
+      "name": "OpenProject",
+      "licence": "GPL-3.0",
+      "sourceRepo": "https://github.com/opf/openproject",
+      "sourceCommit": "80c24369884751be558d0b19eef84e56b0632f91",
+      "licenceUrl": "https://github.com/opf/openproject/blob/80c24369884751be558d0b19eef84e56b0632f91/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "itsaplan",
+      "name": "Itsaplan",
+      "licence": "AGPL-3.0",
+      "sourceRepo": "https://github.com/croffasia/itsaplan",
+      "sourceCommit": "7dfae850be31cc3ed15be90bae84a1827b3928ad",
+      "licenceUrl": "https://github.com/croffasia/itsaplan/blob/7dfae850be31cc3ed15be90bae84a1827b3928ad/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "every-app-open-seo",
+      "name": "every-app/open-seo",
+      "licence": "MIT",
+      "sourceRepo": "https://github.com/every-app/open-seo",
+      "sourceCommit": "0c8af8d291f42416aa86535eaf107b08538eaae0",
+      "licenceUrl": "https://github.com/every-app/open-seo/blob/0c8af8d291f42416aa86535eaf107b08538eaae0/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "paperclip",
+      "name": "Paperclip",
+      "licence": "MIT",
+      "sourceRepo": "https://github.com/paperclipai/paperclip",
+      "sourceCommit": "1d7354edf5dfeb875bc7893f3d674ff9a29a655c",
+      "licenceUrl": "https://github.com/paperclipai/paperclip/blob/1d7354edf5dfeb875bc7893f3d674ff9a29a655c/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "happier",
+      "name": "Happier",
+      "licence": "MIT",
+      "sourceRepo": "https://github.com/happier-dev/happier",
+      "sourceCommit": "aff2074abfd0087ed3a3da953ccee0d265a194fc",
+      "licenceUrl": "https://github.com/happier-dev/happier/blob/aff2074abfd0087ed3a3da953ccee0d265a194fc/LICENCE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "agent-browser",
+      "name": "agent-browser",
+      "licence": "Apache-2.0",
+      "sourceRepo": "https://github.com/vercel-labs/agent-browser",
+      "sourceCommit": "4afc37cda839e2b6c6811c8967cfea98e8193492",
+      "licenceUrl": "https://github.com/vercel-labs/agent-browser/blob/4afc37cda839e2b6c6811c8967cfea98e8193492/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "json-render",
+      "name": "json-render",
+      "licence": "Apache-2.0",
+      "sourceRepo": "https://github.com/vercel-labs/json-render",
+      "sourceCommit": "0e1893d47fe889fdf0e31c567e81675104aaab00",
+      "licenceUrl": "https://github.com/vercel-labs/json-render/blob/0e1893d47fe889fdf0e31c567e81675104aaab00/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "reverse-api-engineer",
+      "name": "Reverse API Engineer",
+      "licence": "MIT",
+      "sourceRepo": "https://github.com/kalil0321/reverse-api-engineer",
+      "sourceCommit": "328823bebceb6a199b29fe28f2536619d6706b47",
+      "licenceUrl": "https://github.com/kalil0321/reverse-api-engineer/blob/328823bebceb6a199b29fe28f2536619d6706b47/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "api-anything",
+      "name": "API Anything",
+      "licence": "MIT",
+      "sourceRepo": "https://github.com/goodnight000/api-anything",
+      "sourceCommit": "cc78d67140623abdb1193f998cbcc040edb27449",
+      "licenceUrl": "https://github.com/goodnight000/api-anything/blob/cc78d67140623abdb1193f998cbcc040edb27449/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "phone-harness",
+      "name": "phone-harness",
+      "licence": "MIT",
+      "sourceRepo": "https://github.com/phone-harness/phone-harness",
+      "sourceCommit": "8f1e0ffb6adbceab5c869fb0e8922cbfbf7319a0",
+      "licenceUrl": "https://github.com/phone-harness/phone-harness/blob/8f1e0ffb6adbceab5c869fb0e8922cbfbf7319a0/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "mobile-agent-testers",
+      "name": "Mobile Agent Testers",
+      "licence": "MIT",
+      "sourceRepo": "https://github.com/pierridotite/mobile-agent-testers",
+      "sourceCommit": "47bbfc9613c8a47052cb48f904cf4a670932c560",
+      "licenceUrl": "https://github.com/pierridotite/mobile-agent-testers/blob/47bbfc9613c8a47052cb48f904cf4a670932c560/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "fingerprintjs",
+      "name": "FingerprintJS",
+      "licence": "MIT",
+      "sourceRepo": "https://github.com/fingerprintjs/fingerprintjs",
+      "sourceCommit": "b123d590c5ce32205505c1e76f718f629679a058",
+      "licenceUrl": "https://github.com/fingerprintjs/fingerprintjs/blob/b123d590c5ce32205505c1e76f718f629679a058/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "obscura",
+      "name": "Obscura",
+      "licence": "Apache-2.0",
+      "sourceRepo": "https://github.com/h4ckf0r0day/obscura",
+      "sourceCommit": "0f9348591242e319a7c08f20ac55f96d58a403dc",
+      "licenceUrl": "https://github.com/h4ckf0r0day/obscura/blob/0f9348591242e319a7c08f20ac55f96d58a403dc/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "magnitude",
+      "name": "Magnitude",
+      "licence": "Apache-2.0",
+      "sourceRepo": "https://github.com/magnitudedev/magnitude",
+      "sourceCommit": "0db32981877ffe1b3c43e1a54e061568d1c84f7f",
+      "licenceUrl": "https://github.com/magnitudedev/magnitude/blob/0db32981877ffe1b3c43e1a54e061568d1c84f7f/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "locally-uncensored",
+      "name": "Locally Uncensored",
+      "licence": "AGPL-3.0",
+      "sourceRepo": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "sourceCommit": "ba642b285351d7d1c83e5051047af5f4c587a3f6",
+      "licenceUrl": "https://github.com/PurpleDoubleD/locally-uncensored/blob/ba642b285351d7d1c83e5051047af5f4c587a3f6/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "ollama",
+      "name": "Ollama",
+      "licence": "MIT",
+      "sourceRepo": "https://github.com/ollama/ollama",
+      "sourceCommit": "587e5b47c83ac2a273595f3040d0cac7b8e4f475",
+      "licenceUrl": "https://github.com/ollama/ollama/blob/587e5b47c83ac2a273595f3040d0cac7b8e4f475/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "minimind",
+      "name": "MiniMind",
+      "licence": "Apache-2.0",
+      "sourceRepo": "https://github.com/jingyaogong/minimind",
+      "sourceCommit": "6c774d858ac7069e89c45c9968420438df8d0bb8",
+      "licenceUrl": "https://github.com/jingyaogong/minimind/blob/6c774d858ac7069e89c45c9968420438df8d0bb8/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "openmaic",
+      "name": "OpenMAIC",
+      "licence": "MIT",
+      "sourceRepo": "https://github.com/THU-MAIC/OpenMAIC",
+      "sourceCommit": "66af81bcc9877fdf03874d7d6572218886a2e6c8",
+      "licenceUrl": "https://github.com/THU-MAIC/OpenMAIC/blob/66af81bcc9877fdf03874d7d6572218886a2e6c8/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "localsend",
+      "name": "LocalSend",
+      "licence": "Apache-2.0",
+      "sourceRepo": "https://github.com/localsend/localsend",
+      "sourceCommit": "c9c3e3fc01fbf96a835838b067a30f51787344bc",
+      "licenceUrl": "https://github.com/localsend/localsend/blob/c9c3e3fc01fbf96a835838b067a30f51787344bc/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "scrcpy",
+      "name": "scrcpy",
+      "licence": "Apache-2.0",
+      "sourceRepo": "https://github.com/Genymobile/scrcpy",
+      "sourceCommit": "3d624f8bab1295f3e8afc104296024128f62189a",
+      "licenceUrl": "https://github.com/Genymobile/scrcpy/blob/3d624f8bab1295f3e8afc104296024128f62189a/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "arcane",
+      "name": "Arcane",
+      "licence": "BSD-3-Clause",
+      "sourceRepo": "https://github.com/getarcaneapp/arcane",
+      "sourceCommit": "65980cd8bcf8db7b9dd9db116276480e6bd289a8",
+      "licenceUrl": "https://github.com/getarcaneapp/arcane/blob/65980cd8bcf8db7b9dd9db116276480e6bd289a8/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "clearcam",
+      "name": "ClearCam",
+      "licence": "GPL-3.0",
+      "sourceRepo": "https://github.com/roryclear/clearcam",
+      "sourceCommit": "1ce752df9628656fe7a52d8a7899ba080d82152e",
+      "licenceUrl": "https://github.com/roryclear/clearcam/blob/1ce752df9628656fe7a52d8a7899ba080d82152e/LICENSE.md",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "ruview",
+      "name": "RuView",
+      "licence": "MIT",
+      "sourceRepo": "https://github.com/ruvnet/RuView",
+      "sourceCommit": "ac573401e290f894bae13bf01d4b7cbda71b5995",
+      "licenceUrl": "https://github.com/ruvnet/RuView/blob/ac573401e290f894bae13bf01d4b7cbda71b5995/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "hop",
+      "name": "Hop",
+      "licence": "MIT",
+      "sourceRepo": "https://github.com/Arjun-Ingole/hop",
+      "sourceCommit": "0c168a445629f05745f7316860cb10cf226c462f",
+      "licenceUrl": "https://github.com/Arjun-Ingole/hop/blob/0c168a445629f05745f7316860cb10cf226c462f/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    },
+    {
+      "id": "mimik",
+      "name": "Mimik",
+      "licence": "MIT",
+      "sourceRepo": "https://github.com/westpoint-io/mimik",
+      "sourceCommit": "aafb84eb6595991cc4e9a97eaefef9bd0acc3a9c",
+      "licenceUrl": "https://github.com/westpoint-io/mimik/blob/aafb84eb6595991cc4e9a97eaefef9bd0acc3a9c/LICENSE",
+      "status": "Not built",
+      "remaining": "Branding implementation, scoped dependency and asset review, build, functional tests and release packaging."
+    }
+  ]
+}

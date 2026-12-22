@@ -22,15 +22,15 @@ Run `node --test tests/core.test.mjs` for the catalogue and search checks.
 
 Original directory code is MIT licensed. Bitbobbin brand artwork is reserved. The font retains the SIL Open Font License. See `LICENSE`, `dist/NOTICE.txt` and `dist/assets/Hanken-OFL.txt`.
 
-Third party tools retain their original authors and licences. The directory is not a licence grant for those tools. Separate forks must preserve required notices and identify their upstream. No third party binary is redistributed here.
+Third party tools retain their original authors and licences. The directory is not a licence grant for those tools. Separate forks must preserve required notices and identify their upstream. No third party native installer is redistributed here. Browser editions include licensed JavaScript libraries and fonts.
 
 Hosting configuration is in `.openai/hosting.json`. Site identity is excluded from the downloadable source archives. Site credentials are never stored in the repository.
 
 ## Bitbobbin editions
 
-There are 27 edition packages in `editions/manifest.json`: six tools and 21 Skills bundles. Four browser apps run locally by opening their `index.html`, with no CDN or account. UI Review requires Node.js. Video Compressor requires Python and a separately installed FFmpeg. Skills bundles contain guidance and source resources; external runtimes are separate.
+There are 28 edition packages in `editions/manifest.json`: seven tools and 21 Skills bundles. Five browser apps run locally by opening their `index.html`, with no CDN or account. UI Review requires Node.js. Video Compressor requires Python and a separately installed FFmpeg. Skills bundles contain guidance and source resources; external runtimes are separate.
 
-Every edition has a README, licence, credits and source provenance. The full repository contains all edition source. See `RELEASE_NOTES.md` for checks and scope. `dist/licence-audit.json` distinguishes reviewed source licences from actual releases.
+Every edition has a README, licence, credits and source provenance. The full repository contains all edition source. See `RELEASE_NOTES.md` for checks and scope. Detailed Skills results are in `qa/skills/results.json` and the site’s `verification.html`. The remaining tool build queue is in `qa/tools/build-status.json`. `dist/licence-audit.json` distinguishes reviewed source licences from actual releases.
 
 ```sh
 node --test tests/core.test.mjs tests/editions.test.cjs editions/bitbobbin-ui-review/test/*.test.mjs

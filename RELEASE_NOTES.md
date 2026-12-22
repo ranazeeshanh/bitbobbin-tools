@@ -1,26 +1,29 @@
-# Bitbobbin Tools 0.4.0
+# Bitbobbin Tools 0.5.0
 
-27 downloadable Bitbobbin editions are available from the site. Original licences and credits are retained.
+28 downloadable editions: seven tools and 21 Skills bundles. This release adds Bitbobbin Board and practical Skills verification reports. It does not complete the remaining large branded applications.
 
-## Working tools
+## New working edition
 
-* UI Review: source inspection and local HTML reporting, based on the Unslop Anything detector.
-* Vector Studio: SVG shapes, text, layers, undo and export, using SVG.js.
-* Motion Studio: animation presets, playback, settings and CSS export, using Anime.js.
-* Lottie Player: vector animation playback, frame selection and SVG export, using Lottie Web.
-* 3D Studio: shape and material editing, orbit controls, PNG and STL export, using Three.js.
-* Video Compressor: Python command line helper with overwrite protection and a full decode check, using a separately installed FFmpeg.
+Bitbobbin Board uses Excalidraw with a Bitbobbin interface, local drafts, editable board files and PNG export. It runs on the site and from the downloaded folder. Browser save and export, native development app loading, board import and native PNG export were exercised. Original engine, dependency and font notices are included. A local file loading failure was fixed by producing a single IIFE bundle.
 
-The four browser apps also run directly on the site. The ZIPs include their source and local libraries. No account or API key is required for these four apps.
+The previous six editions remain: UI Review, Vector Studio, Motion Studio, Lottie Player, 3D Studio and Video Compressor. The five browser apps include their local libraries; the two command line tools have separate runtime requirements.
 
-## Skills bundles
+## Skills verification
 
-21 project skill packages contain 281 original guides, a new Bitbobbin routing skill per package, selected supporting resources, pinned source information and original notices. These are guidance and source bundles. Their external services, dependencies and full runtime workflows have not all been executed. Each download explains its scope.
+All 21 entry routers, 281 nested guides and 345 Python or Bash scripts passed recorded structure or syntax checks. Each bundle has a representative practical task result and a VERIFICATION.md report. Version 0.1.1 adds these reports and relevant compatibility notes while retaining upstream source and notices unchanged.
 
-## Verification and limits
+The online test results page distinguishes successful samples, limited tests and blocked native runtimes. Shorts and Ghost did not complete their native render workflows. Alternative FFmpeg renders are labelled as alternatives. Expo and Beto web output does not establish native iOS or Android compatibility. Android state tests passed, but no APK was built without SDK packages. SwiftUI's Mac sample compiled with the installed compatible SDK and passed native timer checks.
 
-Catalogue and edition unit tests, video encode/decode integration, ZIP integrity, checksums, entry points, licence inclusion and router links were checked. Browser editing, motion playback, Lottie scrubbing, WebGL rendering and download actions were exercised in Chrome. Changing animation presets now clears the preceding transform.
+## Desktop and prototype work
 
-This release does not make every catalogue item a Bitbobbin fork. Other permissively licensed and copyleft applications remain unbuilt. Restricted and unresolved projects have no redistributed edition. The published licence audit separates source licence evidence from release readiness. A root source licence does not establish every dependency, model, asset or trademark right.
+The source now includes a native Apple silicon Mac Studio shell containing the five browser tools. It compiles, launches and passes representative tool switching, rendering, file import and export checks. It has only an ad hoc development signature. No Developer ID identity is available, and no notarized public installer is released.
 
-The directory source ZIP contains the catalogue website only. Download editions separately, or clone the full GitHub repository for the complete source collection.
+Four additional source prototypes use separately installed engines for media download, silence cutting, background removal and transcription. Local engine checks passed, including output decoding and overwrite protection. These are not advertised as ready installable apps or added to the 28 public edition downloads.
+
+Of the 74 candidates in the remaining build queue, one now has a browser edition, four have local engine prototypes and 69 are not built. Blender, Krita, Penpot, LocalSend and other large apps still need branding implementation, scoped dependency and asset review, builds and functional tests. Signing alone will not finish them. Restricted and unresolved licences remain excluded from redistribution.
+
+## Release checks
+
+Catalogue, edition validation and UI Review checks passed. Video Compressor encode and decode integration passed. ZIP integrity, checksums, executable script modes, licences, source links and report inclusion are checked during packaging. Browser and native observations are recorded in qa/.
+
+The website source ZIP excludes edition source. Individual edition ZIPs and the full GitHub repository supply that source separately. Existing 0.1.0 Skills download URLs remain available for compatibility; the current manifest uses 0.1.1.

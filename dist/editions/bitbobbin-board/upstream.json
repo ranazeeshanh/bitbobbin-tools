@@ -1,0 +1,22 @@
+{
+  "version": "0.18.1",
+  "gitHead": null,
+  "repository": {
+    "url": "git+https://github.com/excalidraw/excalidraw.git",
+    "type": "git"
+  },
+  "license": "MIT",
+  "dist": {
+    "shasum": "fd6ad752807c814698c5f51dab778845b7e4bba7",
+    "tarball": "https://registry.npmjs.org/@excalidraw/excalidraw/-/excalidraw-0.18.1.tgz",
+    "fileCount": 1029,
+    "integrity": "sha512-6i5Gt7IDTOH//qa0Z315Ly5iVRhjWpu2whrlQFqkuwrkKUWgRsMk0P5qdE7bpyDpai7jeLeWYkyj1eVAfni1lw==",
+    "signatures": [
+      {
+        "sig": "MEYCIQDBeR2Fl6JNTKTNRcqDv4NPNVN5qNb4tjH04oRqPnl/uwIhAIimYSDbiOyhQby5szOq7LveMGclr+Ak0hVNHE/fHyHh",
+        "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+      }
+    ],
+    "unpackedSize": 46802783
+  }
+}

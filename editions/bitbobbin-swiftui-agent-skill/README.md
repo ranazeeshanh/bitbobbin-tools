@@ -19,3 +19,7 @@ Source revision, archive structure, entry points and licence inclusion are check
 ## Licence
 
 Bitbobbin additions: MIT. Upstream: MIT, with nested licences preserved. Keep `NOTICE`, `UPSTREAM-LICENSE.txt` and all scoped notices in redistributed copies. Third party dependencies and paid services have separate terms.
+
+## Bitbobbin verification
+
+Read [VERIFICATION.md](VERIFICATION.md) before choosing a workflow. It records tested tasks and known limits. Apply [COMPATIBILITY.md](COMPATIBILITY.md) before the original guide when relevant. Do not treat a static validation or an alternative render as proof that the original runtime passed.

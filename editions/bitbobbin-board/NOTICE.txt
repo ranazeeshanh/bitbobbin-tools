@@ -1,0 +1,9 @@
+Bitbobbin Board 0.1.0
+Bitbobbin adds the branded local whiteboard interface, open/save/export controls and browser draft storage.
+Drawing engine: Excalidraw 0.18.1, MIT, copyright its original contributors.
+React and React DOM 18.3.1, MIT, copyright Meta Platforms, Inc. and affiliates.
+See licenses/, THIRD_PARTY_NOTICES.json and app.js.LEGAL.txt for bundled dependency licences.
+Fonts retain their own licences. See assets/fonts and brand/Hanken-OFL.txt.
+No upstream endorsement or transfer of trademark rights is claimed.
+
+The legacy Liberation font asset is replaced with unmodified Hanken Grotesk under the OFL. Font internal names remain unchanged.

@@ -1,5 +1,5 @@
 {
-  "version": "0.4.0",
+  "version": "0.5.0",
   "released": "2026-12-22",
   "archives": [
     {
@@ -33,114 +33,119 @@
       "sha256": "9e8dacb3209003affa452b589d2cd18ddb239c5b23f158306ef7682261866f6a"
     },
     {
-      "file": "bitbobbin-interface-design-0.1.0.zip",
-      "bytes": 42836,
-      "sha256": "a4a58f79382c486f63f38f62762fc22a45813fadc3c9b56c78569dd2db4f109a"
+      "file": "bitbobbin-board-0.1.0.zip",
+      "bytes": 15995526,
+      "sha256": "fd83ff4eb5949acf1f6d24646edfed696313f1c7a6c3dad35c0b4f316de63c3b"
     },
     {
-      "file": "bitbobbin-oil-ui-0.1.0.zip",
-      "bytes": 2013739,
-      "sha256": "d15cd6baafa154a190f3d9aa362b3722c253b553715340f7588f3f4c65e6beab"
+      "file": "bitbobbin-interface-design-0.1.1.zip",
+      "bytes": 43842,
+      "sha256": "5d79c450611af06a283531ee78539b5ec107e177cf388299883f80cae495afa3"
     },
     {
-      "file": "bitbobbin-emil-kowalski-skills-0.1.0.zip",
-      "bytes": 187431,
-      "sha256": "ecc81cae1ab75769fcf67a18314e7e55bcb2861a05e7c4a2ed288fee5f9387f6"
+      "file": "bitbobbin-oil-ui-0.1.1.zip",
+      "bytes": 2014744,
+      "sha256": "6e8bc0c94c71e668ae1d18b2832034a9730376f9061b0b886ae29b7ee0c472ed"
     },
     {
-      "file": "bitbobbin-impeccable-0.1.0.zip",
-      "bytes": 916844,
-      "sha256": "294ad6cb6cc7970eec4343204474924f2eb9142fd7bda8462a2095042babcc62"
+      "file": "bitbobbin-emil-kowalski-skills-0.1.1.zip",
+      "bytes": 188484,
+      "sha256": "dd32b48499583a4bcad8d7a98b83d586a1cda7ea015c361ac6f6db5e24a4075b"
     },
     {
-      "file": "bitbobbin-diagram-design-0.1.0.zip",
-      "bytes": 9117090,
-      "sha256": "91b0e2b069f6a73c24b6c50324613e627b0372ca3dcabcbf7033a340497c07ad"
+      "file": "bitbobbin-impeccable-0.1.1.zip",
+      "bytes": 917937,
+      "sha256": "25836c675433e012f5f895072c1a52d5124f5384c3babee3ef82671e54b25738"
     },
     {
-      "file": "bitbobbin-corey-haines-marketing-skills-0.1.0.zip",
-      "bytes": 2774034,
-      "sha256": "164cbcda16e3665ea88dc3cc56595f37534ceaa933f0bf90734a90ad334b9d92"
+      "file": "bitbobbin-diagram-design-0.1.1.zip",
+      "bytes": 9118111,
+      "sha256": "789c063699569f2a3d7394ac5bc149177245f0b419a1d718280c3ff191cfa94b"
     },
     {
-      "file": "bitbobbin-anthropic-skill-creator-0.1.0.zip",
-      "bytes": 84965,
-      "sha256": "e3295e8125f874c1e12d46af0af4ba138bf2cc2faa5f72bcb33f5b5002aaf0d8"
+      "file": "bitbobbin-corey-haines-marketing-skills-0.1.1.zip",
+      "bytes": 2775162,
+      "sha256": "70b5b825a9c5d076962350ebd2a1c905c443cd3514c07ecf2f4ea54d893b1ba1"
     },
     {
-      "file": "bitbobbin-ffmpeg-skill-0.1.0.zip",
-      "bytes": 19314570,
-      "sha256": "bcef53d79b566b51eda9c0b27700a931683f7bbddf0f606ac778dd62eebdb328"
+      "file": "bitbobbin-anthropic-skill-creator-0.1.1.zip",
+      "bytes": 86005,
+      "sha256": "db4143dea5f23db5095578a4f50c021aa31d328fce8ed8b3f9922450970eca15"
     },
     {
-      "file": "bitbobbin-claude-ffmpeg-skill-0.1.0.zip",
-      "bytes": 17488,
-      "sha256": "27408f15c02184df53033d222e8705bb824dd2ae9a4a05b8c56071b02fa2680a"
+      "file": "bitbobbin-ffmpeg-skill-0.1.1.zip",
+      "bytes": 19315609,
+      "sha256": "266078983025149bf6ea3aab8e0dd26c4243197aef800647ad82372feddd8f47"
     },
     {
-      "file": "bitbobbin-claude-shorts-0.1.0.zip",
-      "bytes": 962574,
-      "sha256": "d21d6bdeae3e5839a315307f744a638ad5e2f6d652ec042f40e15449381f7de9"
+      "file": "bitbobbin-claude-ffmpeg-skill-0.1.1.zip",
+      "bytes": 18512,
+      "sha256": "910be0970e22dfe45bdee4732f5a6e90a28fbfa1730940c8c220dd790465da64"
     },
     {
-      "file": "bitbobbin-ghost-editor-0.1.0.zip",
-      "bytes": 12629077,
-      "sha256": "19859da2e87c4c88805221d1580fb12e3667e10e7550ddb44c6b4c0086f47ac2"
+      "file": "bitbobbin-claude-shorts-0.1.1.zip",
+      "bytes": 964463,
+      "sha256": "cfb9dd7687540de4c61a11a197739915ab77df295123bba3aab21f216920e39b"
     },
     {
-      "file": "bitbobbin-motion-skills-0.1.0.zip",
-      "bytes": 1666472,
-      "sha256": "ac72479933a36ba3c0f2373d79636ddee156d0283aea1959a2d87751e0851a0b"
+      "file": "bitbobbin-ghost-editor-0.1.1.zip",
+      "bytes": 12630704,
+      "sha256": "df97afaec5cc960a5115bbd65eb30e2351d028bfcadacc18e68a9d664cd4b005"
     },
     {
-      "file": "bitbobbin-motion-graphics-skills-0.1.0.zip",
-      "bytes": 62490,
-      "sha256": "291682102f9ff6333f5ccdc179431deb1134efc90232cdf4edb91dd8a0bec739"
+      "file": "bitbobbin-motion-skills-0.1.1.zip",
+      "bytes": 1667540,
+      "sha256": "accf247ab7db30efcc879ed3842e50fd91eca95bfbece777d455b24b8d383d6e"
     },
     {
-      "file": "bitbobbin-barty-bart-motion-graphics-0.1.0.zip",
-      "bytes": 2516609,
-      "sha256": "74d2dec7ed0b86d38d2554f4aa6d30484240e97908e41a0f2ed16a71e9bb2fb5"
+      "file": "bitbobbin-motion-graphics-skills-0.1.1.zip",
+      "bytes": 63553,
+      "sha256": "0c685880e96113beec5f727b69737ad9e774f6330aaedf92a7313c2ee54ab6cf"
     },
     {
-      "file": "bitbobbin-threejs-skills-0.1.0.zip",
-      "bytes": 139277,
-      "sha256": "b3f604650386bfc81ca4ca240e32e4860d5e09862ff0926becb6d9ed6d107cf7"
+      "file": "bitbobbin-barty-bart-motion-graphics-0.1.1.zip",
+      "bytes": 2517739,
+      "sha256": "62a1e434feaa786e965e7fa7e486e67b2d49d67341a06d4ec6d64f71eda595e0"
     },
     {
-      "file": "bitbobbin-three-js-claude-skill-package-0.1.0.zip",
-      "bytes": 348615,
-      "sha256": "8465b899936fd7a48974c0df577b8feedae2801c3eda30293d406f739d88daf1"
+      "file": "bitbobbin-threejs-skills-0.1.1.zip",
+      "bytes": 140300,
+      "sha256": "c8f913baeb5f934836e6710df36c99d5090cf2a7152fb7b41a2ca5c281836b63"
     },
     {
-      "file": "bitbobbin-code-with-beto-skills-0.1.0.zip",
-      "bytes": 19445,
-      "sha256": "1e711959a705e761c2d800063acf75b5949c987b716b8d2fb03d690317f09170"
+      "file": "bitbobbin-three-js-claude-skill-package-0.1.1.zip",
+      "bytes": 349735,
+      "sha256": "19f9e5f7f17343c92c3a15bd84e6a818fa0371f961cc850121fcc75ead76d83d"
     },
     {
-      "file": "bitbobbin-aso-skills-0.1.0.zip",
-      "bytes": 160652,
-      "sha256": "7f9b9c90ce9b800304aa3324b363b571f631b3a6f639be92879c4313fb541db1"
+      "file": "bitbobbin-code-with-beto-skills-0.1.1.zip",
+      "bytes": 21320,
+      "sha256": "d571602e058d56a8cd43e458cdd1028e6c013c68503adb5e7b154d399ff49e55"
     },
     {
-      "file": "bitbobbin-swiftui-agent-skill-0.1.0.zip",
-      "bytes": 47942,
-      "sha256": "ed2f8d43a1a0168ec9010555852931afe3d2e3259a3a77e224ca4618207dfc61"
+      "file": "bitbobbin-aso-skills-0.1.1.zip",
+      "bytes": 162608,
+      "sha256": "cd6720a739d8b4ab9e6058492a9fc90d285d358e7f97f07fefc31d6ddd1320fc"
     },
     {
-      "file": "bitbobbin-expo-skills-0.1.0.zip",
-      "bytes": 417998,
-      "sha256": "96738408c97fac5c6b34290263d3a895bb1c94858963cabc547a1ea5477cc8c4"
+      "file": "bitbobbin-swiftui-agent-skill-0.1.1.zip",
+      "bytes": 49668,
+      "sha256": "3a1ae05101bb4f50b75608657981055072dc31e76a94c49ae5fd09709527997f"
     },
     {
-      "file": "bitbobbin-android-skills-0.1.0.zip",
-      "bytes": 1648890,
-      "sha256": "960ac6bc2e17f75f35f18440afa3cb2ab7064a9c5c2ff6da35877a1f6808b4b8"
+      "file": "bitbobbin-expo-skills-0.1.1.zip",
+      "bytes": 419789,
+      "sha256": "d4f42ba89ebfc18827c240b480eba655d9a60ac101137d30f541527f5d3e59c8"
+    },
+    {
+      "file": "bitbobbin-android-skills-0.1.1.zip",
+      "bytes": 1650501,
+      "sha256": "709c8c21b1b962ad94c1f58773c5d4f3eb2f04250fbd8afc9b39445a90690d3c"
     },
     {
       "file": "Bitbobbin_Tools_Source.zip",
-      "bytes": 20150414,
-      "sha256": "297b770d4ed92c8f75db86534627262ba551dafe8991ebdc09e5fe0ee1dff42f"
+      "bytes": 20217129,
+      "sha256": "e8dd64e6bd89f4b0497e01cbcc7e83375ac942ce77abc3d2ee384cd45c7eb4f6"
     }
   ]
 }
