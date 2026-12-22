@@ -2,6 +2,10 @@
 
 [Browse Bitbobbin Tools](https://bitbobbin.com/tools/) for free browser apps, project files and source downloads.
 
+[Read all 15 guides](https://bitbobbin.com/tools/guides/) · [Watch the one minute walkthrough](https://youtu.be/iBom6hoF6T0)
+
+[![Reviewing sample invoice BB 510 in Bitbobbin Document Sorter](docs/examples/document-sorter.jpg)](https://bitbobbin.com/tools/pdf-invoice-to-csv/)
+
 ## Five examples to try
 
 1. [Document Sorter](https://bitbobbin.com/tools/document-sorter/)  Check the total on sample invoice BB-510 and compare your export with [register.csv](docs/examples/register.csv).

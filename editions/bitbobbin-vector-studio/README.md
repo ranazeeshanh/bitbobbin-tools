@@ -17,3 +17,13 @@ If your browser restricts local files, run `python3 -m http.server 8080 --bind 1
 Bitbobbin application code: MIT. Original engine: MIT in `vendor/LICENSE.txt`. See `upstream.json` for the exact package version, archive URL and integrity value. Keep all licence and notice files with redistributed copies.
 
 The included source can be edited directly. No background account connection, upload or analytics is used.
+
+## Guides and examples
+
+1. [How to create an SVG badge with editable text](https://bitbobbin.com/tools/create-svg-badge/)
+
+2. [SVG or project JSON for a graphic you need to edit later?](https://bitbobbin.com/tools/svg-or-project-json/)
+
+3. [How to fix hidden text and overlapping shapes in an SVG](https://bitbobbin.com/tools/svg-layer-order/)
+
+![Bitbobbin vector studio example](../../docs/examples/vector-studio.jpg)

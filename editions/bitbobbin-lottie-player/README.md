@@ -17,3 +17,13 @@ If your browser restricts local files, run `python3 -m http.server 8080 --bind 1
 Bitbobbin application code: MIT. Original engine: MIT in `vendor/LICENSE.txt`. See `upstream.json` for the exact package version, archive URL and integrity value. Keep all licence and notice files with redistributed copies.
 
 The included source can be edited directly. No background account connection, upload or analytics is used.
+
+## Guides and examples
+
+1. [How to export a single Lottie frame as SVG](https://bitbobbin.com/tools/lottie-to-svg/)
+
+2. [How to find a Lottie frame by time](https://bitbobbin.com/tools/lottie-frame-rate/)
+
+3. [Why a Lottie JSON file may fail to open](https://bitbobbin.com/tools/lottie-json-wont-open/)
+
+![Bitbobbin lottie player example](../../docs/examples/lottie-player.jpg)

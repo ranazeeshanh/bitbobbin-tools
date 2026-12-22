@@ -17,3 +17,13 @@ If your browser restricts local files, run `python3 -m http.server 8080 --bind 1
 Bitbobbin application code: MIT. Original engine: MIT in `vendor/LICENSE.txt`. See `upstream.json` for the exact package version, archive URL and integrity value. Keep all licence and notice files with redistributed copies.
 
 The included source can be edited directly. No background account connection, upload or analytics is used.
+
+## Guides and examples
+
+1. [How to generate CSS keyframes for a sliding label](https://bitbobbin.com/tools/generate-css-keyframes/)
+
+2. [CSS or Anime.js for the same animation?](https://bitbobbin.com/tools/css-vs-animejs-easing/)
+
+3. [How to test reduced motion in exported CSS](https://bitbobbin.com/tools/reduced-motion-css/)
+
+![Bitbobbin motion studio example](../../docs/examples/motion-studio.jpg)

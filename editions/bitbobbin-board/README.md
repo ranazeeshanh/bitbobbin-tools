@@ -27,3 +27,13 @@ Use Node.js, run `npm ci --ignore-scripts`, then `npm run build`. Package versio
 Bitbobbin application code uses MIT. Excalidraw and dependencies retain their own notices and licences. Font licences are separate. See NOTICE.txt and THIRD_PARTY_NOTICES.json. Bitbobbin adds the application shell, local file controls and draft storage; the drawing engine remains credited to its authors.
 
 The build is a single browser script and also runs in the Bitbobbin Mac desktop shell. The local HTTP command is useful for browser preview. Excalidraw 0.18.1 and its dependency notices are retained under licenses/ and THIRD_PARTY_NOTICES.json.
+
+## Guides and examples
+
+1. [How to draw a flowchart online without a login](https://bitbobbin.com/tools/online-whiteboard-no-login/)
+
+2. [How to export an Excalidraw board as PNG](https://bitbobbin.com/tools/excalidraw-to-png/)
+
+3. [How to save a whiteboard and reopen it on another device](https://bitbobbin.com/tools/save-and-reopen-whiteboard/)
+
+![Bitbobbin board example](../../docs/examples/board.jpg)

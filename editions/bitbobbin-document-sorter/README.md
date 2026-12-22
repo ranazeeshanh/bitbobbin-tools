@@ -41,3 +41,13 @@ CSV cells that could start spreadsheet formulas receive a leading apostrophe. JS
 Run `node --test tests/*.test.cjs` with Node.js 22 or newer. For real browser reader tests, start the server and visit `/tests/browser.html`. Its fixtures are fictional, including intentionally damaged and oversized page count PDFs. The report on the Bitbobbin tools site distinguishes browser checks, automated checks and unverified platforms.
 
 Application code uses MIT. Bundled reader components use Apache-2.0 and accompanying permissive notices; Hanken Grotesk uses SIL OFL. See `NOTICE`, `vendor/licenses/`, PDF font/WASM notices and `brand/Hanken-OFL.txt`. Bitbobbin brand artwork is reserved and does not grant endorsement or impersonation rights.
+
+## Guides and examples
+
+1. [How to turn a PDF invoice into a CSV register](https://bitbobbin.com/tools/pdf-invoice-to-csv/)
+
+2. [How to read a scanned invoice with free OCR](https://bitbobbin.com/tools/scanned-invoice-ocr/)
+
+3. [How to review an invoice with two different totals](https://bitbobbin.com/tools/conflicting-invoice-totals/)
+
+![Bitbobbin document sorter example](../../docs/examples/document-sorter.jpg)
