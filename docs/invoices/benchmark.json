@@ -1,0 +1,563 @@
+{
+ "version": "1.0",
+ "date": "2026-12-23",
+ "application": "Bitbobbin Document Sorter 0.2.0",
+ "browser": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36",
+ "description": "Eight fictional documents. Each was read as text and as three white PNGs with dark Arial lettering. No client files were used. An empty expected field means the safer action was to leave that field blank.",
+ "fields": [
+  "Type",
+  "Reference",
+  "Supplier",
+  "Document date",
+  "Currency",
+  "Total"
+ ],
+ "items": [
+  [
+   "Invoice number",
+   "INVOICE\nInvoice no: BB-510\nSupplier: Cedar Paper\nDate: 2026-11-07\nTotal: PKR 12,500.00",
+   [
+    "Invoice",
+    "BB-510",
+    "Cedar Paper",
+    "2026-11-07",
+    "PKR",
+    "12500.00"
+   ]
+  ],
+  [
+   "Leading zeros",
+   "INVOICE\nReference: 00042\nSupplier: Eastgate Print\nInvoice date: November 9, 2026\nTotal: USD 84.20",
+   [
+    "Invoice",
+    "00042",
+    "Eastgate Print",
+    "2026-11-09",
+    "USD",
+    "84.20"
+   ]
+  ],
+  [
+   "Quote",
+   "QUOTATION\nQuotation no: Q-710\nVendor: Stone Lane\nDate: 13/11/2026\nGrand total: EUR 185.00",
+   [
+    "Quote",
+    "Q-710",
+    "Stone Lane",
+    "2026-11-13",
+    "EUR",
+    "185.00"
+   ]
+  ],
+  [
+   "Credit note",
+   "CREDIT NOTE\nReference: CN-408\nSupplier: Oak Studio\nDate: 2026-11-22\nTotal: GBP -32.00",
+   [
+    "Credit note",
+    "CN-408",
+    "Oak Studio",
+    "2026-11-22",
+    "GBP",
+    "-32.00"
+   ]
+  ],
+  [
+   "Due date",
+   "TAX INVOICE\nReference: TX-391\nIssued by: Cedar Paper\nIssue date: 18 Nov 2026\nDue date: 18 Dec 2026\nInvoice total: USD 1,400.05",
+   [
+    "Invoice",
+    "TX-391",
+    "Cedar Paper",
+    "2026-11-18",
+    "USD",
+    "1400.05"
+   ]
+  ],
+  [
+   "Two amounts",
+   "INVOICE\nReference: BB-822\nSupplier: Eastgate Print\nDate: 2026-11-21\nTotal: USD 500.00\nBalance due: USD 300.00",
+   [
+    "Invoice",
+    "BB-822",
+    "Eastgate Print",
+    "2026-11-21",
+    "",
+    ""
+   ]
+  ],
+  [
+   "Ambiguous date",
+   "INVOICE\nReference: IN-563\nSupplier: Stone Lane\nDate: 03/04/2026\nTotal: EUR 91.39",
+   [
+    "Invoice",
+    "IN-563",
+    "Stone Lane",
+    "",
+    "EUR",
+    "91.39"
+   ]
+  ],
+  [
+   "Currency unclear",
+   "INVOICE\nReference: RX-327\nSupplier: Oak Studio\nDate: 2026-12-13\nTotal: $ 850.10",
+   [
+    "Invoice",
+    "RX-327",
+    "Oak Studio",
+    "2026-12-13",
+    "",
+    ""
+   ]
+  ]
+ ],
+ "outputs": [
+  {
+   "label": "Invoice number",
+   "mode": "text",
+   "method": "Text",
+   "actual": [
+    "Invoice",
+    "BB-510",
+    "Cedar Paper",
+    "2026-11-07",
+    "PKR",
+    "12500.00"
+   ],
+   "raw": "INVOICE\nInvoice no: BB-510\nSupplier: Cedar Paper\nDate: 2026-11-07\nTotal: PKR 12,500.00"
+  },
+  {
+   "label": "Leading zeros",
+   "mode": "text",
+   "method": "Text",
+   "actual": [
+    "Invoice",
+    "00042",
+    "Eastgate Print",
+    "2026-11-09",
+    "USD",
+    "84.20"
+   ],
+   "raw": "INVOICE\nReference: 00042\nSupplier: Eastgate Print\nInvoice date: November 9, 2026\nTotal: USD 84.20"
+  },
+  {
+   "label": "Quote",
+   "mode": "text",
+   "method": "Text",
+   "actual": [
+    "Quote",
+    "Q-710",
+    "Stone Lane",
+    "2026-11-13",
+    "EUR",
+    "185.00"
+   ],
+   "raw": "QUOTATION\nQuotation no: Q-710\nVendor: Stone Lane\nDate: 13/11/2026\nGrand total: EUR 185.00"
+  },
+  {
+   "label": "Credit note",
+   "mode": "text",
+   "method": "Text",
+   "actual": [
+    "Credit note",
+    "CN-408",
+    "Oak Studio",
+    "2026-11-22",
+    "GBP",
+    "-32.00"
+   ],
+   "raw": "CREDIT NOTE\nReference: CN-408\nSupplier: Oak Studio\nDate: 2026-11-22\nTotal: GBP -32.00"
+  },
+  {
+   "label": "Due date",
+   "mode": "text",
+   "method": "Text",
+   "actual": [
+    "Invoice",
+    "TX-391",
+    "Cedar Paper",
+    "2026-11-18",
+    "USD",
+    "1400.05"
+   ],
+   "raw": "TAX INVOICE\nReference: TX-391\nIssued by: Cedar Paper\nIssue date: 18 Nov 2026\nDue date: 18 Dec 2026\nInvoice total: USD 1,400.05"
+  },
+  {
+   "label": "Two amounts",
+   "mode": "text",
+   "method": "Text",
+   "actual": [
+    "Invoice",
+    "BB-822",
+    "Eastgate Print",
+    "2026-11-21",
+    "",
+    ""
+   ],
+   "raw": "INVOICE\nReference: BB-822\nSupplier: Eastgate Print\nDate: 2026-11-21\nTotal: USD 500.00\nBalance due: USD 300.00"
+  },
+  {
+   "label": "Ambiguous date",
+   "mode": "text",
+   "method": "Text",
+   "actual": [
+    "Invoice",
+    "IN-563",
+    "Stone Lane",
+    "",
+    "EUR",
+    "91.39"
+   ],
+   "raw": "INVOICE\nReference: IN-563\nSupplier: Stone Lane\nDate: 03/04/2026\nTotal: EUR 91.39"
+  },
+  {
+   "label": "Currency unclear",
+   "mode": "text",
+   "method": "Text",
+   "actual": [
+    "Invoice",
+    "RX-327",
+    "Oak Studio",
+    "2026-12-13",
+    "",
+    ""
+   ],
+   "raw": "INVOICE\nReference: RX-327\nSupplier: Oak Studio\nDate: 2026-12-13\nTotal: $ 850.10"
+  },
+  {
+   "label": "Invoice number",
+   "mode": "28",
+   "method": "Image OCR",
+   "actual": [
+    "Invoice",
+    "BB-510",
+    "Cedar Paper",
+    "2026-11-07",
+    "PKR",
+    "12500.00"
+   ],
+   "raw": "INVOICE\n\nInvoice no: BB-510\nSupplier: Cedar Paper\nDate: 2026-11-07\nTotal: PKR 12,500.00\n"
+  },
+  {
+   "label": "Leading zeros",
+   "mode": "28",
+   "method": "Image OCR",
+   "actual": [
+    "Invoice",
+    "00042",
+    "Eastgate Print",
+    "2026-11-09",
+    "USD",
+    "84.20"
+   ],
+   "raw": "INVOICE\n\nReference: 00042\n\nSupplier: Eastgate Print\n\nInvoice date: November 9, 2026\nTotal: USD 84.20\n"
+  },
+  {
+   "label": "Quote",
+   "mode": "28",
+   "method": "Image OCR",
+   "actual": [
+    "Quote",
+    "Q-710",
+    "Stone Lane",
+    "2026-11-13",
+    "EUR",
+    "185.00"
+   ],
+   "raw": "QUOTATION\n\nQuotation no: Q-710\nVendor: Stone Lane\nDate: 13/11/2026\n\nGrand total: EUR 185.00\n"
+  },
+  {
+   "label": "Credit note",
+   "mode": "28",
+   "method": "Image OCR",
+   "actual": [
+    "Credit note",
+    "CN-408",
+    "Oak Studio",
+    "2026-11-22",
+    "GBP",
+    "-32.00"
+   ],
+   "raw": "CREDIT NOTE\nReference: CN-408\nSupplier: Oak Studio\nDate: 2026-11-22\nTotal: GBP -32.00\n"
+  },
+  {
+   "label": "Due date",
+   "mode": "28",
+   "method": "Image OCR",
+   "actual": [
+    "Invoice",
+    "TX-391",
+    "Cedar Paper",
+    "2026-11-18",
+    "USD",
+    "1400.05"
+   ],
+   "raw": "TAX INVOICE\n\nReference: TX-391\n\nIssued by: Cedar Paper\nIssue date: 18 Nov 2026\nDue date: 18 Dec 2026\nInvoice total: USD 1,400.05\n"
+  },
+  {
+   "label": "Two amounts",
+   "mode": "28",
+   "method": "Image OCR",
+   "actual": [
+    "Invoice",
+    "BB-822",
+    "Eastgate Print",
+    "2026-11-21",
+    "",
+    ""
+   ],
+   "raw": "INVOICE\n\nReference: BB-822\nSupplier: Eastgate Print\nDate: 2026-11-21\n\nTotal: USD 500.00\nBalance due: USD 300.00\n"
+  },
+  {
+   "label": "Ambiguous date",
+   "mode": "28",
+   "method": "Image OCR",
+   "actual": [
+    "Invoice",
+    "IN-563",
+    "Stone Lane",
+    "",
+    "EUR",
+    "91.39"
+   ],
+   "raw": "INVOICE\n\nReference: IN-563\nSupplier: Stone Lane\nDate: 03/04/2026\nTotal: EUR 91.39\n"
+  },
+  {
+   "label": "Currency unclear",
+   "mode": "28",
+   "method": "Image OCR",
+   "actual": [
+    "Invoice",
+    "RX-327",
+    "Oak Studio",
+    "2026-12-13",
+    "",
+    ""
+   ],
+   "raw": "INVOICE\nReference: RX-327\nSupplier: Oak Studio\nDate: 2026-12-13\nTotal: $ 850.10\n"
+  },
+  {
+   "label": "Invoice number",
+   "mode": "12",
+   "method": "Image OCR",
+   "actual": [
+    "Invoice",
+    "BB-510",
+    "Cedar Paper",
+    "2026-11-07",
+    "PKR",
+    "12500.00"
+   ],
+   "raw": "INVOICE\n\nInvoice no: BB-510\nSupplier: Cedar Paper\nDate: 2026-11-07\nTotal: PKR 12,500.00\n"
+  },
+  {
+   "label": "Leading zeros",
+   "mode": "12",
+   "method": "Image OCR",
+   "actual": [
+    "Invoice",
+    "00042",
+    "Eastgate Print",
+    "2026-11-09",
+    "USD",
+    "84.20"
+   ],
+   "raw": "INVOICE\n\nReference: 00042\n\nSupplier: Eastgate Print\nInvoice date: November 9, 2026\nTotal: USD 84.20\n"
+  },
+  {
+   "label": "Quote",
+   "mode": "12",
+   "method": "Image OCR",
+   "actual": [
+    "Quote",
+    "",
+    "Stone Lane",
+    "2026-11-13",
+    "EUR",
+    "185.00"
+   ],
+   "raw": "QUOTATION\n\n‘Quotation no: 2-710\nVendor: Stone Lane\nDate: 13/11/2026\n\nGrand total: EUR 185.00\n"
+  },
+  {
+   "label": "Credit note",
+   "mode": "12",
+   "method": "Image OCR",
+   "actual": [
+    "Credit note",
+    "CN-408",
+    "Oak Studio",
+    "2026-11-22",
+    "GBP",
+    "-32.00"
+   ],
+   "raw": "CREDIT NOTE\nReference: CN-408\nSupplier: Oak Studio\nDate: 2026-11-22\nTotal: GBP -32.00\n"
+  },
+  {
+   "label": "Due date",
+   "mode": "12",
+   "method": "Image OCR",
+   "actual": [
+    "Invoice",
+    "TX-391",
+    "Cedar Paper",
+    "2026-11-18",
+    "USD",
+    "1400.05"
+   ],
+   "raw": "TAX INVOICE\n\nReference: TX-391\n\nIssued by: Cedar Paper\nIssue date: 18 Nov 2026\nDue date: 18 Dec 2026\nInvoice total: USD 1,400.05\n"
+  },
+  {
+   "label": "Two amounts",
+   "mode": "12",
+   "method": "Image OCR",
+   "actual": [
+    "Invoice",
+    "BB-822",
+    "Eastgate Print",
+    "2026-11-21",
+    "",
+    ""
+   ],
+   "raw": "INVOICE\n\nReference: BB-822\nSupplier: Eastgate Print\nDate: 2026-11-21\n\nTotal: USD 500.00\nBalance due: USD 300.00\n"
+  },
+  {
+   "label": "Ambiguous date",
+   "mode": "12",
+   "method": "Image OCR",
+   "actual": [
+    "Invoice",
+    "",
+    "Stone Lane",
+    "",
+    "EUR",
+    "91.39"
+   ],
+   "raw": "INVOICE\nReference: IN-563,\nSupplier: Stone Lane\nDate: 03/04/2026\nTotal: EUR 91.39\n"
+  },
+  {
+   "label": "Currency unclear",
+   "mode": "12",
+   "method": "Image OCR",
+   "actual": [
+    "Invoice",
+    "RX-327",
+    "Oak Studio",
+    "2026-12-13",
+    "",
+    ""
+   ],
+   "raw": "INVOICE\nReference: RX-327\nSupplier: Oak Studio\nDate: 2026-12-13\nTotal: $ 850.10\n"
+  },
+  {
+   "label": "Invoice number",
+   "mode": "9",
+   "method": "Image OCR",
+   "actual": [
+    "Invoice",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "raw": "INVOICE\n\nInve no: 88-510\n‘Supper: Cader Paper\nate: 2026-17-07\n“Tota PAR 12,500.00,\n"
+  },
+  {
+   "label": "Leading zeros",
+   "mode": "9",
+   "method": "Image OCR",
+   "actual": [
+    "Invoice",
+    "00042",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "raw": "INVOICE\n\nReference: 00042\n\n‘Supper: Eastgate Prt\nInvoice dat: November 9, 2026\n“ota USD 84 20\n"
+  },
+  {
+   "label": "Quote",
+   "mode": "9",
+   "method": "Image OCR",
+   "actual": [
+    "Quote",
+    "",
+    "Stone Lane",
+    "",
+    "",
+    ""
+   ],
+   "raw": "QuoTATION\n\nQuotaton no: 0-710,\nVendor: Stone Lane\nDate: 197112026,\n‘Gran total EUR 185.0\n"
+  },
+  {
+   "label": "Credit note",
+   "mode": "9",
+   "method": "Image OCR",
+   "actual": [
+    "",
+    "C408",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "raw": "‘OREDIT NOTE\nReference: C408\n‘Supper: Oak Studio\nate: 2026-19-22\nTota: C8P 22.00\n"
+  },
+  {
+   "label": "Due date",
+   "mode": "9",
+   "method": "Image OCR",
+   "actual": [
+    "",
+    "",
+    "Cedar Paper",
+    "",
+    "",
+    ""
+   ],
+   "raw": "TAXINVOICE\n\nReternce: TX201\nIssued by: Cedar Paper\nIssue dat: 18 Nov 2026\nue date: 18 Dee 2026\nInve tot USD 1,409.08\n"
+  },
+  {
+   "label": "Two amounts",
+   "mode": "9",
+   "method": "Image OCR",
+   "actual": [
+    "Invoice",
+    "88-422",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "raw": "INVOICE\n\nReference: 88-422\n‘Supper: Eastgate Prt\nate: 2026-11-21\n\n“ota USD 500.09\nBalance dv: USD 300.00,\n"
+  },
+  {
+   "label": "Ambiguous date",
+   "mode": "9",
+   "method": "Image OCR",
+   "actual": [
+    "Invoice",
+    "INS",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "raw": "INVOICE\nReference INS\n‘Supper: Stone Lane\nte: 0210472026\n“ota: EUR 91.39\n"
+  },
+  {
+   "label": "Currency unclear",
+   "mode": "9",
+   "method": "Image OCR",
+   "actual": [
+    "Invoice",
+    "R227",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "raw": "INVOICE\nReference: R227\n‘Supper: Oak Sto\nate: 2026-1243\nTota $860.10\n"
+  }
+ ]
+}

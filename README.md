@@ -6,6 +6,12 @@
 
 [![Reviewing sample invoice BB 510 in Bitbobbin Document Sorter](docs/examples/document-sorter.jpg)](https://bitbobbin.com/tools/pdf-invoice-to-csv/)
 
+## Invoice review tools
+
+[Check for duplicate invoices](https://bitbobbin.com/tools/duplicate-invoice-checker/) with [eight example records](docs/invoices/sample-register.csv), or use the [blank register](https://bitbobbin.com/tools/invoice-register-template/) to prepare a CSV. [Estimate the cost of review](https://bitbobbin.com/tools/invoice-processing-cost-calculator/) with your own numbers.
+
+[Repeat our 32 OCR tests](https://bitbobbin.com/tools/invoice-ocr-benchmark/) and inspect the [raw results and offline tools](docs/invoices/). The smallest images produced four wrong references. The sample is synthetic and the method is public.
+
 ## Five examples to try
 
 1. [Document Sorter](https://bitbobbin.com/tools/document-sorter/)  Check the total on sample invoice BB-510 and compare your export with [register.csv](docs/examples/register.csv).

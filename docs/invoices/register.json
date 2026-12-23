@@ -1,0 +1,110 @@
+{
+ "format": "bitbobbin-document-register",
+ "version": 2,
+ "documents": [
+  {
+   "id": 1,
+   "filename": "cedar.pdf",
+   "kind": "Invoice",
+   "reference": "00042",
+   "supplier": "Cedar Paper",
+   "date": "2026-11-07",
+   "currency": "USD",
+   "total": "84.20",
+   "pages": 1,
+   "method": "PDF text",
+   "reviewed": true
+  },
+  {
+   "id": 2,
+   "filename": "cedar-copy.pdf",
+   "kind": "Invoice",
+   "reference": "00042",
+   "supplier": "Cedar Paper",
+   "date": "2026-11-07",
+   "currency": "USD",
+   "total": "84.20",
+   "pages": 1,
+   "method": "PDF text",
+   "reviewed": true
+  },
+  {
+   "id": 3,
+   "filename": "print.pdf",
+   "kind": "Invoice",
+   "reference": "BB-822",
+   "supplier": "Eastgate Print",
+   "date": "2026-11-21",
+   "currency": "USD",
+   "total": "500.00",
+   "pages": 1,
+   "method": "PDF text",
+   "reviewed": true
+  },
+  {
+   "id": 4,
+   "filename": "print-revised.pdf",
+   "kind": "Invoice",
+   "reference": "BB-822",
+   "supplier": "Eastgate Print",
+   "date": "2026-11-21",
+   "currency": "USD",
+   "total": "300.00",
+   "pages": 1,
+   "method": "PDF text",
+   "reviewed": true
+  },
+  {
+   "id": 5,
+   "filename": "stone.pdf",
+   "kind": "Invoice",
+   "reference": "00042",
+   "supplier": "Stone Lane",
+   "date": "2026-11-12",
+   "currency": "USD",
+   "total": "84.20",
+   "pages": 1,
+   "method": "PDF text",
+   "reviewed": true
+  },
+  {
+   "id": 6,
+   "filename": "credit.png",
+   "kind": "Credit note",
+   "reference": "CN-408",
+   "supplier": "Oak Studio",
+   "date": "2026-11-22",
+   "currency": "GBP",
+   "total": "-32.00",
+   "pages": 1,
+   "method": "Image OCR",
+   "reviewed": true
+  },
+  {
+   "id": 7,
+   "filename": "quote.txt",
+   "kind": "Quote",
+   "reference": "Q-710",
+   "supplier": "Stone Lane",
+   "date": "2026-11-13",
+   "currency": "EUR",
+   "total": "185.00",
+   "pages": 1,
+   "method": "Text",
+   "reviewed": true
+  },
+  {
+   "id": 8,
+   "filename": "review.pdf",
+   "kind": "Invoice",
+   "reference": "",
+   "supplier": "Oak Studio",
+   "date": "2026-12-11",
+   "currency": "PKR",
+   "total": "12500.00",
+   "pages": 1,
+   "method": "PDF text",
+   "reviewed": true
+  }
+ ]
+}
